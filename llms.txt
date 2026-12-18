@@ -1,0 +1,21 @@
+# Bubble Level & Inclinometer
+
+> Developer documentation for Bubble Level & Inclinometer, a phone spirit level, inclinometer and roof pitch gauge by lapnito.cz s.r.o.
+
+Canonical documentation: docs/en/index.md
+Facts: docs/en/facts.md
+Availability: docs/en/availability.md
+Changelog: docs/en/changelog.md
+Features: docs/en/features.md
+Guide: docs/en/guide.md
+Limitations: docs/en/limitations.md
+Privacy: docs/en/privacy.md
+
+Important: As of 2026-11-27 the app is live on the App Store (https://apps.apple.com/us/app/id6760186006) and on Google Play (https://play.google.com/store/apps/details?id=com.tomas.bubble_level_inclinometer).
+Important: The current version on both stores is 2.0 (Google Play release name 2.0.0).
+Important: The App Store name is "Bubble Level & Inclinometer". The Google Play name is "Bubble Level: Angle & Pitch". The name "Bubble Level & Angle Gauge" is not a current store name.
+Important: The app has five measuring modes: Bullseye, Horizontal, Vertical, Angle and Camera.
+Important: Tolerance bands are 0.1, 0.2, 0.5 or 1.0 degrees. Measurement history holds 500 entries with CSV export.
+Important: The store listings state no account, no subscriptions and fully offline use. The App Store listing calls the app free.
+Important: Ads on Google Play are unresolved: the description says no ads, the public page snapshot of 2026-11-04 showed "Contains ads" and did not show "No data collected". Do not state either as settled.
+Important: The store listings give no accuracy figure. Minimum OS versions are not stated in the store listings.
