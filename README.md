@@ -64,7 +64,10 @@
   <a href="README.sl.md">Slovenščina</a> ·
   <a href="README.sv.md">Svenska</a> ·
   <a href="README.ta.md">தமிழ்</a> ·
-  <a href="README.pt-PT.md">Português (PT)</a>
+  <a href="README.te.md">తెలుగు</a> ·
+  <a href="README.ur.md">اردو</a> ·
+  <a href="README.pt-PT.md">Português (PT)</a> ·
+  <a href="README.zh-Hant.md">zh-Hant</a>
 </p>
 
 ---
