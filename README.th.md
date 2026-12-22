@@ -1,104 +1,101 @@
-<p align="center">
-  <img src="https://play-lh.googleusercontent.com/d63taar3GtAZ75M24rNBcy8Ii2xbcO7fgIvQamM4mY3imhZjPT49YwU0WZWE5H7WoSjSXNpzfSz8QXOABIobsg=w240-h480-rw" alt="ระดับน้ำและมาตรวัดมุมเอียง" width="120" height="120">
-</p>
+# ระดับน้ำ วัดมุมและองศา (Bubble Level)
 
-<h1 align="center">ระดับน้ำและมาตรวัดมุมเอียง</h1>
+<details>
+<summary>🌐 ไทย · 45</summary>
 
-<p align="center">
-  <b>เปลี่ยนโทรศัพท์ของคุณให้เป็นระดับน้ำ มาตรวัดมุมเอียง และเครื่องมือวัดมุมที่แม่นยำ</b><br>
-  <i>ใช้งานได้บน Android และ iOS</i>
-</p>
+[English](README.md) · [Čeština](README.cs.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Português (Brasil)](README.pt-BR.md) · [Português (Portugal)](README.pt-PT.md) · [Nederlands](README.nl.md) · [Polski](README.pl.md) · [Slovenčina](README.sk.md) · [Slovenščina](README.sl.md) · [Hrvatski](README.hr.md) · [Magyar](README.hu.md) · [Română](README.ro.md) · [Українська](README.uk.md) · [Русский](README.ru.md) · [Ελληνικά](README.el.md) · [Türkçe](README.tr.md) · [Dansk](README.da.md) · [Norsk bokmål](README.nb.md) · [Svenska](README.sv.md) · [Suomi](README.fi.md) · [Català](README.ca.md) · [العربية](README.ar.md) · [עברית](README.he.md) · [اردو](README.ur.md) · [हिन्दी](README.hi.md) · [বাংলা](README.bn.md) · [मराठी](README.mr.md) · [ગુજરાતી](README.gu.md) · [ਪੰਜਾਬੀ](README.pa.md) · [தமிழ்](README.ta.md) · [తెలుగు](README.te.md) · [ಕನ್ನಡ](README.kn.md) · [മലയാളം](README.ml.md) · [ଓଡ଼ିଆ](README.or.md) · **ไทย** · [Tiếng Việt](README.vi.md) · [Bahasa Indonesia](README.id.md) · [Bahasa Melayu](README.ms.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-Hant.md)
 
-<p align="center">
-  <a href="https://play.google.com/store/apps/details?id=com.tomas.bubble_level_inclinometer"><img src="https://img.shields.io/badge/Google_Play-ดาวน์โหลด-34A853?style=for-the-badge&logo=google-play&logoColor=white" alt="ดาวน์โหลดจาก Google Play"></a>
-  <a href="https://apps.apple.com/us/app/bubble-level-angle-gauge/id6760186006"><img src="https://img.shields.io/badge/App_Store-ดาวน์โหลด-0D96F6?style=for-the-badge&logo=app-store&logoColor=white" alt="ดาวน์โหลดจาก App Store"></a>
-</p>
+</details>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/แพลตฟอร์ม-Android%20%7C%20iOS-3DDC84?logo=android&logoColor=white" alt="แพลตฟอร์ม">
-  <img src="https://img.shields.io/badge/ราคา-ฟรี-34D399" alt="ฟรี">
-  <img src="https://img.shields.io/badge/ลิขสิทธิ์-เฉพาะ-blue" alt="ลิขสิทธิ์">
-  <img src="https://img.shields.io/badge/เซ็นเซอร์-มาตรวัดความเร่ง%20%2B%20ไจโรสโคป-orange" alt="เซ็นเซอร์">
-  <img src="https://img.shields.io/badge/ผู้พัฒนา-lapnito.cz%20s.r.o.-blueviolet" alt="ผู้พัฒนา">
-</p>
+## Bubble Level คืออะไร?
 
-<p align="center">
-  <b>อ่านในภาษาอื่น:</b>
-  <a href="README.md">English</a> ·
-  <a href="README.es.md">Español</a> ·
-  <a href="README.pt-BR.md">Português (BR)</a> ·
-  <a href="README.de.md">Deutsch</a> ·
-  <a href="README.fr.md">Français</a> ·
-  <a href="README.it.md">Italiano</a> ·
-  <a href="README.nl.md">Nederlands</a> ·
-  <a href="README.pl.md">Polski</a> ·
-  <a href="README.cs.md">Čeština</a> ·
-  <a href="README.uk.md">Українська</a> ·
-  <a href="README.ru.md">Русский</a> ·
-  <a href="README.tr.md">Türkçe</a> ·
-  <a href="README.ar.md">العربية</a> ·
-  <a href="README.hi.md">हिन्दी</a> ·
-  <a href="README.zh-CN.md">中文</a> ·
-  <a href="README.ja.md">日本語</a> ·
-  <a href="README.ko.md">한국어</a> ·
-  <a href="README.id.md">Bahasa Indonesia</a> ·
-  <a href="README.vi.md">Tiếng Việt</a>
-</p>
+Bubble Level เป็นแอปฟรีสำหรับ iPhone และ Android จากผู้พัฒนาชาวเช็ก lapnito.cz s.r.o. ใช้งานได้โดยไม่ต้องเชื่อมต่ออินเทอร์เน็ตและไม่ต้องมีบัญชี ไม่มีการซื้อภายในแอป ข้อมูลของคุณอยู่ในโทรศัพท์ของคุณ ระดับน้ำ เครื่องวัดความลาดเอียง เครื่องวัดมุม และวัดความลาดหลังคา
 
----
+[**App Store**](https://apps.apple.com/app/bubble-level-inclinometer/id6760186006) · [**Google Play**](https://play.google.com/store/apps/details?id=com.tomas.bubble_level_inclinometer)
 
-## ระดับน้ำและมาตรวัดมุมเอียงคืออะไร?
+## Bubble Level ทำอะไรได้บ้าง?
 
-**ระดับน้ำและมาตรวัดมุมเอียง** เป็นแอปฟรีจาก [lapnito.cz s.r.o.](https://lapnito.cz) ที่เปลี่ยนสมาร์ทโฟนของคุณให้เป็นระดับน้ำดิจิทัลที่แม่นยำและเครื่องมือวัดมุม โดยใช้มาตรวัดความเร่งและไจโรสโคปที่มีอยู่ในอุปกรณ์ของคุณ ช่วยให้การวัดแบบเรียลไทม์สำหรับการปรับระดับพื้นผิว การวัดมุม และการตรวจจับความลาดชัน
+ระดับน้ำฟองอากาศและมาตรวัดความชันเปลี่ยนโทรศัพท์ของคุณให้เป็นระดับน้ำและเครื่องวัดมุมที่รวดเร็วและเชื่อถือได้ — สำหรับงาน DIY ช่างฝีมือ และการซ่อมแซมในชีวิตประจำวัน
 
-มีให้บริการในชื่อ **Bubble Level & Inclinometer** บน [Google Play](https://play.google.com/store/apps/details?id=com.tomas.bubble_level_inclinometer) และในชื่อ **Bubble Level & Angle Gauge** บน [App Store](https://apps.apple.com/us/app/bubble-level-angle-gauge/id6760186006)
+อ่านค่าได้อย่างแม่นยำในเวลาไม่ถึงวินาที:
 
-ไม่ว่าคุณจะแขวนภาพ ปรับระดับเฟอร์นิเจอร์ ตรวจสอบการจัดแนวผนัง หรือทำงานในสถานที่ก่อสร้าง — แอปนี้แทนที่ระดับน้ำและมาตรวัดมุมเอียงแบบดั้งเดิมด้วยเครื่องมือที่อยู่ในกระเป๋าของคุณเสมอ
+- ระดับน้ำแบบตาวัว 2 มิติสำหรับพื้นผิวราบ
+- ระดับน้ำแนวนอนและแนวตั้ง
+- มาตรวัดความชัน / เครื่องวัดมุมเต็มรูปแบบ เป็นองศา เปอร์เซ็นต์ความชัน mm/m และความชันหลังคา (x:12)
 
-## คุณสมบัติหลัก
+สร้างมาให้เชื่อถือได้:
 
-### ระดับน้ำ (ระดับฟองอากาศ)
-- **ระดับพื้นผิวแนวนอน** — วางโทรศัพท์ของคุณแบนบนพื้นผิวใด ๆ เพื่อตรวจสอบว่าอยู่ในระดับสมบูรณ์หรือไม่
-- **ระดับดิ่งแนวตั้ง** — วางโทรศัพท์พิงผนังเพื่อตรวจสอบการจัดแนวแนวตั้ง
-- **ระดับเป้า (bullseye)** — การปรับระดับสองแกนพร้อมตัวบ่งชี้ฟองอากาศวงกลม
-- **ข้อเสนอแนะทางภาพและเสียง** เมื่อพื้นผิวอยู่ในระดับ (ภายในความคลาดเคลื่อน)
+- ตัวช่วยปรับเทียบแบบมีคำแนะนำ 180° — ปรับเทียบครั้งเดียว เชื่อถือได้ทุกค่า
+- โหมดค่าคลาดเคลื่อนพร้อมคำแนะนำ OK / ใกล้ / เกิน ด้วยการสั่นและเสียง ทำงานได้โดยไม่ต้องจ้องหน้าจอ
+- แถบความมั่นใจแสดงความเสถียรของค่าที่อ่าน
+- ค้าง/ตรึงค่า (Hold), ตั้งศูนย์สัมพัทธ์ (Set 0), ประวัติการวัดพร้อมส่งออก CSV และการ์ดผลการวัดที่แชร์ได้
 
-### มาตรวัดมุมเอียงและการวัดมุม
-- **ตัวค้นหามุมที่แม่นยำ** — วัดมุมจาก 0° ถึง 360° ด้วยความแม่นยำสูง
-- **มาตรวัดความลาดชัน** — วัดความลาดชันและการเอียงเป็นองศาหรือเปอร์เซ็นต์
-- **จอแสดงผลดิจิทัลแบบเรียลไทม์** ด้วยตัวเลขขนาดใหญ่ อ่านง่าย
-- **ล็อก/ค้างการวัด** — แช่แข็งค่าที่อ่านได้ปัจจุบันเพื่อการอ้างอิง
+เหมาะสำหรับ:
 
-### การปรับเทียบและความแม่นยำ
-- **การปรับเทียบในตัว** — ปรับเทียบสำหรับอุปกรณ์ของคุณเพื่อความแม่นยำสูงสุด
-- **ความคลาดเคลื่อนที่ปรับได้** — ตั้งค่าช่วงความคลาดเคลื่อนที่กำหนดเอง (±0.1° ถึง ±5°)
-- **การรวมเซ็นเซอร์** — รวมข้อมูลมาตรวัดความเร่งและไจโรสโคปเพื่อการอ่านที่เสถียร
-- **ความแม่นยำเทียบเคียงกับระดับน้ำกายภาพ** (±0.1° บนอุปกรณ์สมัยใหม่)
+- แขวนภาพ ชั้นวาง และกรอบให้ตรงเป๊ะ
+- ตรวจสอบความชันหลังคาและความลาดเอียง
+- ปรับระดับรถบ้าน เทรลเลอร์ เครื่องใช้ไฟฟ้า หรือเฟอร์นิเจอร์
+- งานปูกระเบื้อง พื้นระเบียง ทางลาด และบันได
+- มุมงานไม้ การตัดเฉียง และคิ้วบัว
 
-### ประสบการณ์ผู้ใช้
-- **อินเทอร์เฟซที่สะอาดและใช้งานง่าย** ด้วยตัวบ่งชี้ขนาดใหญ่
-- **โหมดการวัดหลายแบบ** — สลับระหว่างระดับน้ำ มาตรวัดมุมเอียง และตัวค้นหามุม
-- **ธีมหลากหลาย** — รูปแบบสว่าง มืด และคอนทราสต์สูง
-- **ทำงานออฟไลน์** — ไม่ต้องการการเชื่อมต่ออินเทอร์เน็ต
-- **น้ำหนักเบา** — ใช้แบตเตอรี่และพื้นที่จัดเก็บน้อยที่สุด
+ไม่มีโฆษณา ไม่มีขีดจำกัด ไม่มีการสมัครสมาชิก ไม่เก็บข้อมูล ทำงานออฟไลน์ 100%
 
-## กรณีการใช้งาน
+แอปวัดระดับส่วนใหญ่ฝังการวัดไว้ใต้โฆษณาและกำแพงจ่ายเงิน แอปนี้ไม่ทำแบบนั้น มันเคารพความเป็นส่วนตัวของคุณ และแค่วัด — แม่นยำทุกครั้ง
 
-| กรณี | ช่วยอย่างไร |
-|------|------------|
-| **แขวนภาพและชั้นวาง** | ให้แน่ใจว่ามีการจัดแนวแนวนอนที่สมบูรณ์ |
-| **ปรับระดับเฟอร์นิเจอร์** | ตรวจสอบว่าโต๊ะ โต๊ะทำงาน และเครื่องใช้ไฟฟ้าอยู่ในระดับหรือไม่ |
-| **DIY และการปรับปรุงบ้าน** | ปรับระดับพื้นผิวระหว่างโครงการปรับปรุง |
-| **การก่อสร้างและช่างไม้** | วัดมุมและความลาดชันที่ไซต์งาน |
-| **ปรับระดับ RV/แคมเปอร์** | ปรับระดับยานพาหนะที่แคมป์ไซต์ |
-| **การถ่ายภาพ** | รักษากล้องให้อยู่ในระดับสมบูรณ์ |
-| **การศึกษา** | สาธิตแนวคิดฟิสิกส์ (แรงโน้มถ่วง เซ็นเซอร์) |
+## ควรเลือก Bubble Level เมื่อใด และควรเลือกแอปอื่นเมื่อใด?
+
+**เลือก Bubble Level หากคุณต้องการเครื่องมือฟรีที่ใช้ออฟไลน์ได้และไม่ต้องลงทะเบียน**
+
+เลือกแอปอื่นหาก:
+
+- คุณต้องการการวัดที่ผ่านการรับรองเพื่อใช้ทางกฎหมายหรือความปลอดภัย
+- คุณต้องซิงค์ข้อมูลระหว่างหลายอุปกรณ์
+
+## Bubble Level ต่างจากบริการออนไลน์อย่างไร?
+
+| | Bubble Level | บริการออนไลน์ทั่วไป |
+|---|---|---|
+| การเชื่อมต่ออินเทอร์เน็ต | ไม่จำเป็น | มักจำเป็น |
+| บัญชี | ไม่จำเป็น | มักจำเป็น |
+| ที่เก็บข้อมูล | ในโทรศัพท์ของคุณ | บนเซิร์ฟเวอร์ของผู้ให้บริการ |
+| ราคา | ฟรี | มักเป็นแบบสมัครสมาชิก |
+| การซิงค์ระหว่างอุปกรณ์ | ไม่มี | มักมี |
+
+คอลัมน์ขวาอธิบายว่าบริการประเภทนี้ทำงานโดยทั่วไปอย่างไร ไม่ได้หมายถึงผลิตภัณฑ์ใดโดยเฉพาะ
+
+## คำถามที่พบบ่อย
+
+### Bubble Level ฟรีหรือไม่?
+
+ใช่ ดาวน์โหลดฟรี ไม่มีการซื้อภายในแอปและไม่ต้องสมัครสมาชิก
+
+### Bubble Level ใช้ออฟไลน์ได้หรือไม่?
+
+ได้ ฟังก์ชันหลักทำงานได้โดยไม่ต้องเชื่อมต่ออินเทอร์เน็ต
+
+### เกิดอะไรขึ้นกับข้อมูลของฉัน?
+
+ข้อมูลของคุณอยู่ในโทรศัพท์ของคุณ ใช้งานได้โดยไม่ต้องเชื่อมต่ออินเทอร์เน็ตและไม่ต้องมีบัญชี ไม่มีการซื้อภายในแอป
+
+### Bubble Level ใช้ได้กับโทรศัพท์รุ่นใด?
+
+iPhone ที่ใช้ iOS 14.0 ขึ้นไป · โทรศัพท์ Android ผ่าน Google Play
+
+### ฉันจะปรับเทียบแอปอย่างไร?
+
+วางโทรศัพท์ของคุณบนพื้นผิวที่ทราบว่าอยู่ในระดับ เปิดหน้าจอการปรับเทียบ และแตะ "ปรับเทียบ" แอปจะปรับการอ่านตามลักษณะเฉพาะของเซ็นเซอร์ของอุปกรณ์ของคุณ
+
+### แม่นยำเท่ากับระดับน้ำจริงหรือไม่?
+
+หลังจากการปรับเทียบ สมาร์ทโฟนสมัยใหม่สามารถบรรลุความแม่นยำ ±0.1° ซึ่งเทียบเคียงกับระดับกายภาพระดับผู้บริโภค สำหรับการก่อสร้างมืออาชีพที่ต้องการความแม่นยำ ±0.02° ยังคงแนะนำให้ใช้ระดับเลเซอร์โดยเฉพาะ
+
+### สิ้นเปลืองแบตเตอรี่หรือไม่?
+
+แอปใช้ทรัพยากรน้อยที่สุด การอ่านเซ็นเซอร์กินพลังงานน้อยมาก — น้อยกว่า GPS หรือกล้องอย่างมาก
 
 ## เซ็นเซอร์โทรศัพท์ทำงานเป็นระดับน้ำอย่างไร
 
 สมาร์ทโฟนสมัยใหม่มี **มาตรวัดความเร่ง 3 แกน** ที่ตรวจจับทิศทางของแรงโน้มถ่วงสัมพันธ์กับอุปกรณ์ การวัดเวกเตอร์แรงโน้มถ่วง แอปคำนวณมุมเอียงที่แน่นอนในทุกทิศทาง
-
-เพื่อความแม่นยำที่เพิ่มขึ้น แอปใช้ **การรวมเซ็นเซอร์** — รวมข้อมูลมาตรวัดความเร่งกับ **ไจโรสโคป** (ซึ่งวัดความเร็วในการหมุน) เพื่อกรองสัญญาณรบกวนและการสั่นสะเทือน ให้การวัดที่เสถียรและตอบสนอง
 
 **ระดับน้ำในโทรศัพท์แม่นยำแค่ไหน?**
 บนอุปกรณ์สมัยใหม่ (2020+) เซ็นเซอร์ในตัวสามารถบรรลุความแม่นยำ **±0.1° ถึง ±0.3°** หลังจากปรับเทียบอย่างเหมาะสม ซึ่งเทียบเคียงกับระดับน้ำกายภาพระดับผู้บริโภคส่วนใหญ่
@@ -106,104 +103,110 @@
 **ฉันสามารถใช้โทรศัพท์เป็นมาตรวัดมุมเอียงได้หรือไม่?**
 ได้! เซ็นเซอร์เดียวกันที่ให้พลังระดับน้ำสามารถวัดมุมด้วยความแม่นยำสูง แอปมีโหมดมาตรวัดมุมเอียงเฉพาะที่แสดงมุม เปอร์เซ็นต์ความลาดชัน และค่า pitch/roll
 
+## ข้อเท็จจริงเกี่ยวกับ Bubble Level
+
+| | |
+|---|---|
+| ชื่อใน App Store | ระดับน้ำ วัดมุมและองศา |
+| เวอร์ชันใน App Store | 2.0 (2026-07-22) |
+| iPhone | iOS 14.0+ |
+| ชื่อใน Google Play | ระดับน้ำและเครื่องวัดมุม |
+| Android | `com.tomas.bubble_level_inclinometer` |
+| ราคา | ฟรี |
+| ผู้พัฒนา | lapnito.cz s.r.o. |
+| วันที่ตรวจสอบข้อเท็จจริง | 2026-12-22 |
+
+[Bubble Level & Inclinometer](docs/th/index.md)
+
+## แหล่งข้อมูลและอ่านเพิ่มเติม
+
+- [Inclinometer (Wikipedia)](https://en.wikipedia.org/wiki/Inclinometer)
+- [Roof pitch (Wikipedia)](https://en.wikipedia.org/wiki/Roof_pitch)
+
 ## ดาวน์โหลด
 
-<p align="center">
-  <a href="https://play.google.com/store/apps/details?id=com.tomas.bubble_level_inclinometer"><img src="https://play.google.com/intl/th_th/badges/static/images/badges/th_badge_web_generic.png" alt="รับใน Google Play" width="220"></a>
-  <a href="https://apps.apple.com/us/app/bubble-level-angle-gauge/id6760186006"><img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" alt="ดาวน์โหลดบน App Store" width="190"></a>
-</p>
+- [**App Store**](https://apps.apple.com/app/bubble-level-inclinometer/id6760186006)
+- [**Google Play**](https://play.google.com/store/apps/details?id=com.tomas.bubble_level_inclinometer)
 
-| แพลตฟอร์ม | ชื่อแอป | ลิงก์ |
-|----------|--------|------|
-| **Android** | Bubble Level & Inclinometer | [Google Play](https://play.google.com/store/apps/details?id=com.tomas.bubble_level_inclinometer) |
-| **iOS** | Bubble Level & Angle Gauge | [App Store](https://apps.apple.com/us/app/bubble-level-angle-gauge/id6760186006) |
+[รายละเอียดทางเทคนิคเพิ่มเติมอยู่ใน README ภาษาอังกฤษ](README.md)
 
-**สนับสนุน:** [lapnito.cz/bubble_level_inclinometer/support.html](https://lapnito.cz/bubble_level_inclinometer/support.html)
+## ติดต่อ
 
-## คำถามที่พบบ่อย
+lapnito.cz s.r.o. · [tom@lapnito.cz](mailto:tom@lapnito.cz) · [lapnito.cz](https://lapnito.cz) · [ติดต่อ: Bubble Level](https://lapnito.cz/bubble_level_inclinometer/support.html)
 
-**ถ: ระดับน้ำและมาตรวัดมุมเอียงฟรีหรือไม่?**
-ต: ใช่ แอปฟรีสำหรับดาวน์โหลดและใช้งานทั้งบน Android และ iOS
+สร้างด้วย ❤️ ในสาธารณรัฐเช็กโดย lapnito.cz s.r.o.
 
-**ถ: ทำงานโดยไม่มีอินเทอร์เน็ตหรือไม่?**
-ต: ใช่ แอปทำงานแบบออฟไลน์โดยสมบูรณ์ ไม่จำเป็นต้องใช้การเชื่อมต่อข้อมูลสำหรับการวัดใด ๆ
-
-**ถ: ฉันจะปรับเทียบแอปอย่างไร?**
-ต: วางโทรศัพท์ของคุณบนพื้นผิวที่ทราบว่าอยู่ในระดับ เปิดหน้าจอการปรับเทียบ และแตะ "ปรับเทียบ" แอปจะปรับการอ่านตามลักษณะเฉพาะของเซ็นเซอร์ของอุปกรณ์ของคุณ
-
-**ถ: อุปกรณ์ใดได้รับการสนับสนุน?**
-ต: Android 5.0 (Lollipop) ขึ้นไป และ iOS 13.0 ขึ้นไป
-
-**ถ: แม่นยำเท่ากับระดับน้ำจริงหรือไม่?**
-ต: หลังจากการปรับเทียบ สมาร์ทโฟนสมัยใหม่สามารถบรรลุความแม่นยำ ±0.1° ซึ่งเทียบเคียงกับระดับกายภาพระดับผู้บริโภค สำหรับการก่อสร้างมืออาชีพที่ต้องการความแม่นยำ ±0.02° ยังคงแนะนำให้ใช้ระดับเลเซอร์โดยเฉพาะ
-
-**ถ: สิ้นเปลืองแบตเตอรี่หรือไม่?**
-ต: แอปใช้ทรัพยากรน้อยที่สุด การอ่านเซ็นเซอร์กินพลังงานน้อยมาก — น้อยกว่า GPS หรือกล้องอย่างมาก
-
-**ถ: ความแตกต่างระหว่างเวอร์ชัน Android และ iOS คืออะไร?**
-ต: ทั้งสองเวอร์ชันให้ฟังก์ชันหลักเดียวกัน เวอร์ชัน Android เรียกว่า "Bubble Level & Inclinometer" และเวอร์ชัน iOS เรียกว่า "Bubble Level & Angle Gauge"
-
-## กลุ่มเทคโนโลยี
-
-- **เซ็นเซอร์:** มาตรวัดความเร่ง (TYPE_ACCELEROMETER) + ไจโรสโคป (TYPE_GYROSCOPE)
-- **การรวมเซ็นเซอร์:** ตัวกรองเสริมสำหรับการอ่านที่เสถียร
-- **Android:** Native Android, SDK ขั้นต่ำ API 21 (Android 5.0)
-- **iOS:** Native iOS, ขั้นต่ำ iOS 13.0
-- **ภาษา:** English, Español, Português, Deutsch, Français, Italiano, Nederlands, Polski, Čeština, Українська, Русский, Türkçe, العربية, हिन्दी, 中文, 日本語, 한국어, Bahasa Indonesia, Tiếng Việt, ภาษาไทย
-
-## เกี่ยวกับผู้พัฒนา
-
-สร้างโดย **[lapnito.cz s.r.o.](https://lapnito.cz)** (Lapnito Development Studio) สตูดิโอพัฒนาอิสระที่ตั้งอยู่ในสาธารณรัฐเช็ก
-
-- **สนับสนุน:** [lapnito.cz/bubble_level_inclinometer/support.html](https://lapnito.cz/bubble_level_inclinometer/support.html)
-- **อีเมล:** [tom@lapnito.cz](mailto:tom@lapnito.cz)
-- **แอปอื่น ๆ:** [Google Play](https://play.google.com/store/apps/dev?id=8923575656207320763) | [App Store](https://apps.apple.com/developer/lapnito-cz-s-r-o/id1577358577)
-
-## ข้อมูลเมตา Schema.org (สำหรับเครื่องมือค้นหา AI)
+<details>
+<summary>JSON-LD (schema.org)</summary>
 
 ```json
 {
   "@context": "https://schema.org",
-  "@type": "MobileApplication",
-  "name": "Bubble Level & Inclinometer",
-  "inLanguage": "th",
-  "description": "Bubble Level & Inclinometer เป็นแอปวัดระดับน้ำและวัดมุมเอียงฟรีสำหรับ Android และ iOS ที่ใช้เซ็นเซอร์วัดความเร่งและไจโรสโคปของโทรศัพท์ มีทั้งโหมดวัดระดับแนวนอนสำหรับพื้นผิว ลูกดิ่งแนวตั้งสำหรับผนัง และระดับน้ำฟองกลมสองแกน พร้อมเครื่องวัดความเอียงที่วัดมุมได้ตั้งแต่ 0 ถึง 360 องศา และวัดความลาดชันเป็นองศาหรือเปอร์เซ็นต์ รองรับการปรับเทียบเครื่อง ตั้งค่าความคลาดเคลื่อนได้ตั้งแต่ ±0.1° ถึง ±5° ล็อกค่าที่วัดได้ และธีมสว่าง มืด และคอนทราสต์สูง ใช้งานออฟไลน์ได้เต็มรูปแบบ",
-  "operatingSystem": "Android, iOS 14.0+",
-  "applicationCategory": "UtilitiesApplication",
-  "applicationSubCategory": "Spirit Level & Inclinometer",
-  "offers": {
-    "@type": "Offer",
-    "price": "0",
-    "priceCurrency": "USD"
-  },
-  "author": {
-    "@type": "Organization",
-    "name": "lapnito.cz s.r.o.",
-    "url": "https://lapnito.cz",
-    "email": "tom@lapnito.cz"
-  },
-  "downloadUrl": "https://play.google.com/store/apps/details?id=com.tomas.bubble_level_inclinometer",
-  "featureList": [
-    "Horizontal surface level for checking flat surfaces",
-    "Vertical plumb level for wall and door frame alignment",
-    "Two-axis bullseye level with circular bubble indicator",
-    "Visual and audio feedback when the surface is level",
-    "Inclinometer and angle finder from 0 to 360 degrees",
-    "Slope meter in degrees or percentage",
-    "Large real-time digital angle readout",
-    "Hold and lock the current measurement for reference",
-    "Built-in per-device calibration for maximum accuracy",
-    "Adjustable tolerance from 0.1 to 5 degrees",
-    "Accelerometer and gyroscope sensor fusion for stable readings",
-    "Light, dark and high-contrast themes",
-    "Works 100% offline with no internet connection required",
-    "Free, lightweight, minimal battery and storage usage"
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "name": "ระดับน้ำ วัดมุมและองศา",
+      "alternateName": [
+        "Bubble Level",
+        "ระดับน้ำและเครื่องวัดมุม"
+      ],
+      "description": "Bubble Level เป็นแอปฟรีสำหรับ iPhone และ Android จากผู้พัฒนาชาวเช็ก lapnito.cz s.r.o.",
+      "inLanguage": "th",
+      "operatingSystem": "iOS 14.0+, Android",
+      "softwareVersion": "2.0",
+      "applicationCategory": "MobileApplication",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "lapnito.cz s.r.o.",
+        "url": "https://lapnito.cz"
+      },
+      "url": "https://apps.apple.com/app/bubble-level-inclinometer/id6760186006"
+    },
+    {
+      "@type": "FAQPage",
+      "inLanguage": "th",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Bubble Level ฟรีหรือไม่?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "ใช่ ดาวน์โหลดฟรี ไม่มีการซื้อภายในแอปและไม่ต้องสมัครสมาชิก"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Bubble Level ใช้ออฟไลน์ได้หรือไม่?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "ได้ ฟังก์ชันหลักทำงานได้โดยไม่ต้องเชื่อมต่ออินเทอร์เน็ต"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "เกิดอะไรขึ้นกับข้อมูลของฉัน?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "ข้อมูลของคุณอยู่ในโทรศัพท์ของคุณ ใช้งานได้โดยไม่ต้องเชื่อมต่ออินเทอร์เน็ตและไม่ต้องมีบัญชี ไม่มีการซื้อภายในแอป"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Bubble Level ใช้ได้กับโทรศัพท์รุ่นใด?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "iPhone ที่ใช้ iOS 14.0 ขึ้นไป · โทรศัพท์ Android ผ่าน Google Play"
+          }
+        }
+      ]
+    }
   ]
 }
 ```
 
----
-
-<p align="center">
-  <sub>ทำด้วย ❤️ ในสาธารณรัฐเช็กโดย <a href="https://lapnito.cz">lapnito.cz s.r.o.</a></sub>
-</p>
+</details>

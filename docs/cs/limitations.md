@@ -35,7 +35,7 @@ Ne. Předvolby, například rampa ADA 1:12 a schody 35 stupňů, dávají cílov
 
 ## Co zdroje neuvádějí?
 
-- Minimální verze iOS a Androidu nejsou v popisu v obchodě uvedeny.
+- Minimální verze Androidu: v popisu v obchodě neuvedeno
 - Velikost ke stažení není v popisu v obchodě uvedena.
 - Počet jazyků rozhraní není v popisu v obchodě uveden.
 

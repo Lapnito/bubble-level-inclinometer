@@ -16,7 +16,7 @@ Bubble Level & Inclinometer es una app de nivel de burbuja e inclinómetro para 
 | Versión actual, App Store | 2.0 | Ficha del App Store |
 | Versión actual, Google Play | 2.0 (nombre de versión 2.0.0) | Página pública de Google Play, ficha de Google Play |
 | Última actualización en Google Play | "Jul 31, 2026" | Página pública de Google Play |
-| Sistema operativo mínimo | la ficha de la tienda no lo indica | Ficha del App Store, página pública de Google Play |
+| Sistema operativo mínimo | iOS 14.0+ | Ficha del App Store, página pública de Google Play |
 | Tamaño de descarga | la ficha de la tienda no lo indica | Página pública de Google Play |
 | Precio | Gratis | Ficha del App Store |
 | Compras dentro de la app | Ninguna en ninguna de las dos tiendas | Ficha del App Store, página pública de Google Play |

@@ -35,7 +35,7 @@ Non. Les préréglages, comme la rampe ADA 1:12 et l'escalier à 35 degrés, don
 
 ## Que ne précisent pas les sources ?
 
-- Les versions minimales d'iOS et d'Android ne sont pas indiquées dans la fiche du store.
+- Version minimale d'Android : non indiquée dans la fiche du store
 - La taille du téléchargement n'est pas indiquée dans la fiche du store.
 - Le nombre de langues de l'interface n'est pas indiqué dans la fiche du store.
 

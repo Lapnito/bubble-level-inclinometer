@@ -1,105 +1,101 @@
-<p align="center">
-  <img src="https://play-lh.googleusercontent.com/d63taar3GtAZ75M24rNBcy8Ii2xbcO7fgIvQamM4mY3imhZjPT49YwU0WZWE5H7WoSjSXNpzfSz8QXOABIobsg=w240-h480-rw" alt="Bubble Level & Inclinometer" width="120" height="120">
-</p>
+# Aras Air & Pengukur Sudut (Bubble Level)
 
-<h1 align="center">Bubble Level & Inclinometer</h1>
+<details>
+<summary>🌐 Bahasa Melayu · 45</summary>
 
-<p align="center">
-  <b>Jadikan telefon anda aras air, inklinometer dan pengukur sudut yang jitu</b><br>
-  <i>Tersedia di Android & iOS</i>
-</p>
+[English](README.md) · [Čeština](README.cs.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Português (Brasil)](README.pt-BR.md) · [Português (Portugal)](README.pt-PT.md) · [Nederlands](README.nl.md) · [Polski](README.pl.md) · [Slovenčina](README.sk.md) · [Slovenščina](README.sl.md) · [Hrvatski](README.hr.md) · [Magyar](README.hu.md) · [Română](README.ro.md) · [Українська](README.uk.md) · [Русский](README.ru.md) · [Ελληνικά](README.el.md) · [Türkçe](README.tr.md) · [Dansk](README.da.md) · [Norsk bokmål](README.nb.md) · [Svenska](README.sv.md) · [Suomi](README.fi.md) · [Català](README.ca.md) · [العربية](README.ar.md) · [עברית](README.he.md) · [اردو](README.ur.md) · [हिन्दी](README.hi.md) · [বাংলা](README.bn.md) · [मराठी](README.mr.md) · [ગુજરાતી](README.gu.md) · [ਪੰਜਾਬੀ](README.pa.md) · [தமிழ்](README.ta.md) · [తెలుగు](README.te.md) · [ಕನ್ನಡ](README.kn.md) · [മലയാളം](README.ml.md) · [ଓଡ଼ିଆ](README.or.md) · [ไทย](README.th.md) · [Tiếng Việt](README.vi.md) · [Bahasa Indonesia](README.id.md) · **Bahasa Melayu** · [日本語](README.ja.md) · [한국어](README.ko.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-Hant.md)
 
-<p align="center">
-  <a href="https://play.google.com/store/apps/details?id=com.tomas.bubble_level_inclinometer"><img src="https://img.shields.io/badge/Google_Play-Download-34A853?style=for-the-badge&logo=google-play&logoColor=white" alt="Muat turun di Google Play"></a>
-  <a href="https://apps.apple.com/us/app/bubble-level-angle-gauge/id6760186006"><img src="https://img.shields.io/badge/App_Store-Download-0D96F6?style=for-the-badge&logo=app-store&logoColor=white" alt="Muat turun di App Store"></a>
-</p>
+</details>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Platform-Android%20%7C%20iOS-3DDC84?logo=android&logoColor=white" alt="Android & iOS">
-  <img src="https://img.shields.io/badge/Price-Free-34D399" alt="Percuma">
-  <img src="https://img.shields.io/badge/License-Proprietary-blue" alt="Lesen">
-  <img src="https://img.shields.io/badge/Sensors-Accelerometer%20%2B%20Gyroscope-orange" alt="Penderia">
-  <img src="https://img.shields.io/badge/Developer-lapnito.cz%20s.r.o.-blueviolet" alt="Pembangun">
-</p>
+## Apakah Bubble Level?
 
-<p align="center">
-  <b>Baca dalam bahasa lain:</b>
-  <a href="README.md">English</a> ·
-  <a href="README.es.md">Español</a> ·
-  <a href="README.pt-BR.md">Português (BR)</a> ·
-  <a href="README.de.md">Deutsch</a> ·
-  <a href="README.fr.md">Français</a> ·
-  <a href="README.it.md">Italiano</a> ·
-  <a href="README.nl.md">Nederlands</a> ·
-  <a href="README.pl.md">Polski</a> ·
-  <a href="README.cs.md">Čeština</a> ·
-  <a href="README.uk.md">Українська</a> ·
-  <a href="README.ru.md">Русский</a> ·
-  <a href="README.tr.md">Türkçe</a> ·
-  <a href="README.ar.md">العربية</a> ·
-  <a href="README.hi.md">हिन्दी</a> ·
-  <a href="README.zh-CN.md">中文</a> ·
-  <a href="README.ja.md">日本語</a> ·
-  <a href="README.ko.md">한국어</a> ·
-  <a href="README.id.md">Bahasa Indonesia</a> ·
-  <a href="README.vi.md">Tiếng Việt</a> ·
-  <a href="README.th.md">ภาษาไทย</a>
-</p>
+Bubble Level ialah aplikasi percuma untuk iPhone dan Android daripada pembangun Czech lapnito.cz s.r.o. Aplikasi ini berfungsi tanpa sambungan internet dan tidak memerlukan akaun. Tiada pembelian dalam aplikasi. Data anda kekal dalam telefon anda. Aras air, pengukur cerun, pengukur sudut dan ukuran cerun bumbung.
 
----
+[**App Store**](https://apps.apple.com/app/bubble-level-inclinometer/id6760186006) · [**Google Play**](https://play.google.com/store/apps/details?id=com.tomas.bubble_level_inclinometer)
 
-## Apakah Bubble Level & Inclinometer?
+## Apakah yang boleh dilakukan oleh Bubble Level?
 
-**Bubble Level & Inclinometer** ialah aplikasi percuma oleh [lapnito.cz s.r.o.](https://lapnito.cz) yang menjadikan telefon pintar anda aras air digital dan alat pengukur sudut yang tepat. Dengan penderia pecutan (accelerometer) dan giroskop terbina dalam peranti, ia memberikan bacaan masa nyata untuk meratakan permukaan, mengukur sudut dan mengesan kecerunan.
+Bubble Level & Inclinometer menukar telefon anda menjadi aras air dan pencari sudut yang pantas dan boleh dipercayai — untuk DIY, tukang, dan pembaikan harian.
 
-Tersedia sebagai **Bubble Level & Inclinometer** di [Google Play](https://play.google.com/store/apps/details?id=com.tomas.bubble_level_inclinometer) dan sebagai **Bubble Level & Angle Gauge** di [App Store](https://apps.apple.com/us/app/bubble-level-angle-gauge/id6760186006).
+Dapatkan bacaan tepat dalam masa kurang sesaat:
 
-Sama ada anda menggantung gambar, meratakan perabot, memeriksa kelurusan dinding atau bekerja di tapak pembinaan — aplikasi ini menggantikan aras gelembung dan inklinometer tradisional dengan alat yang sentiasa ada dalam poket anda.
+- Aras air mata lembu 2D untuk permukaan rata
+- Aras air mendatar & menegak
+- Inklinometer / pencari sudut penuh dalam darjah, peratus kecerunan, mm/m dan kecerunan bumbung (x:12)
 
-## Ciri-ciri utama
+Dibina untuk dipercayai:
 
-### Aras air (aras gelembung)
-- **Aras permukaan mendatar** — letakkan telefon rata di atas mana-mana permukaan untuk memeriksa sama ada ia benar-benar rata
-- **Aras tegak (unting-unting)** — pegang telefon pada dinding untuk memeriksa kelurusan menegak
-- **Aras mata lembu** — perataan dua paksi dengan penunjuk gelembung bulat untuk perataan permukaan yang tepat
-- **Maklum balas visual dan bunyi** apabila permukaan rata (dalam toleransi)
+- Wizard penentukuran berpandu 180° — tentukur sekali, percayai setiap bacaan
+- Mod toleransi dengan panduan OK / DEKAT / LUAR melalui getaran dan bunyi, supaya anda boleh bekerja tanpa merenung skrin
+- Bar keyakinan menunjukkan sejauh mana bacaan stabil
+- Tahan/Beku (Hold), sifar relatif (Set 0), sejarah ukuran dengan eksport CSV, dan kad ukuran yang boleh dikongsi
 
-### Inklinometer & pengukuran sudut
-- **Pencari sudut yang tepat** — ukur sudut dari 0° hingga 360° dengan ketepatan tinggi
-- **Pengukur kecerunan** — ukur kecerunan dan kecondongan dalam darjah atau peratus
-- **Paparan digital masa nyata** dengan nombor besar yang mudah dibaca
-- **Tahan/kunci bacaan** — bekukan bacaan semasa untuk rujukan
+Sesuai untuk:
 
-### Penentukuran & ketepatan
-- **Penentukuran terbina dalam** — tentukur mengikut peranti anda untuk ketepatan maksimum
-- **Toleransi boleh laras** — tetapkan julat toleransi sendiri (±0.1° hingga ±5°)
-- **Gabungan penderia (sensor fusion)** — menggabungkan data pecutan dan giroskop untuk bacaan yang stabil
-- **Ketepatan setanding aras air fizikal** (±0.1° pada peranti moden)
+- Menggantung gambar, rak dan bingkai betul-betul lurus
+- Memeriksa kecerunan bumbung dan cerun
+- Mengaras RV, treler, perkakas atau perabot
+- Menurap jubin, dek, tanjakan dan tangga
+- Sudut kerja kayu, potongan serong dan bingkai mahkota
 
-### Pengalaman pengguna
-- **Antara muka yang kemas dan mudah difahami** dengan penunjuk besar
-- **Pelbagai mod pengukuran** — tukar antara aras gelembung, inklinometer dan pencari sudut
-- **Pelbagai tema** — gaya cerah, gelap dan kontras tinggi
-- **Berfungsi di luar talian** — tiada sambungan internet diperlukan
-- **Ringan** — penggunaan bateri dan storan yang minimum
+Tiada iklan. Tiada had. Tiada langganan. Tiada pengumpulan data. Berfungsi 100% luar talian.
 
-## Untuk apa aplikasi ini boleh digunakan?
+Kebanyakan apl aras air menyembunyikan ukuran di sebalik iklan dan dinding bayaran. Yang ini tidak. Ia menghormati privasi anda dan hanya mengukur — tepat, setiap kali.
 
-| Kegunaan | Bagaimana ia membantu |
-|----------|-------------|
-| **Menggantung gambar & rak** | Memastikan kedudukan mendatar yang sempurna |
-| **Meratakan perabot** | Memeriksa sama ada meja, meja kerja dan perkakas rata |
-| **DIY & baik pulih rumah** | Meratakan permukaan semasa kerja pengubahsuaian |
-| **Pembinaan & pertukangan kayu** | Mengukur sudut dan kecerunan di tapak kerja |
-| **Meratakan RV & karavan** | Meratakan kenderaan anda di tapak perkhemahan |
-| **Fotografi** | Memastikan kamera anda benar-benar rata |
-| **Pendidikan** | Menunjukkan konsep fizik (graviti, penderia) |
+## Bilakah perlu memilih Bubble Level, dan bila aplikasi lain?
+
+**Pilih Bubble Level jika anda mahukan alat percuma yang berfungsi di luar talian dan tanpa pendaftaran.**
+
+Pilih aplikasi lain jika:
+
+- anda memerlukan ukuran yang diperakui untuk tujuan undang-undang atau keselamatan
+- anda perlu menyegerakkan data antara beberapa peranti
+
+## Apakah perbezaan Bubble Level dengan perkhidmatan dalam talian?
+
+| | Bubble Level | Perkhidmatan dalam talian biasa |
+|---|---|---|
+| Sambungan internet | tidak perlu | biasanya perlu |
+| Akaun | tidak perlu | biasanya perlu |
+| Tempat data disimpan | dalam telefon anda | pada pelayan penyedia |
+| Harga | percuma | selalunya langganan |
+| Penyegerakan antara peranti | tidak | biasanya ya |
+
+Lajur kanan menerangkan cara perkhidmatan sebegini biasanya berfungsi, bukan satu produk tertentu.
+
+## Soalan lazim
+
+### Adakah Bubble Level percuma?
+
+Ya. Muat turun adalah percuma, tanpa pembelian dalam aplikasi dan tanpa langganan.
+
+### Adakah Bubble Level berfungsi di luar talian?
+
+Ya. Ciri utama berfungsi tanpa sambungan internet.
+
+### Apakah yang berlaku kepada data saya?
+
+Data anda kekal dalam telefon anda. Aplikasi ini berfungsi tanpa sambungan internet dan tidak memerlukan akaun. Tiada pembelian dalam aplikasi.
+
+### Bubble Level berfungsi pada telefon apa?
+
+iPhone dengan iOS 14.0 atau lebih baharu. Telefon Android melalui Google Play.
+
+### Bagaimanakah cara menentukur aplikasi?
+
+Letakkan telefon di atas permukaan yang diketahui rata, buka skrin penentukuran dan ketik "Calibrate". Aplikasi akan melaraskan bacaan berdasarkan ciri penderia khusus peranti anda.
+
+### Adakah ia setepat aras air sebenar?
+
+Selepas penentukuran, telefon pintar moden boleh mencapai ketepatan ±0.1°, setanding dengan aras fizikal gred pengguna. Untuk kerja pembinaan profesional yang memerlukan ketepatan ±0.02°, aras laser khusus masih disyorkan.
+
+### Adakah ia menghabiskan bateri?
+
+Aplikasi ini menggunakan sumber yang minimum. Bacaan penderia menggunakan kuasa yang sangat sedikit — jauh lebih rendah daripada GPS atau kamera.
 
 ## Bagaimanakah penderia telefon berfungsi sebagai aras air?
 
-Telefon pintar moden mempunyai **penderia pecutan 3 paksi** yang mengesan arah graviti berbanding peranti. Dengan mengukur vektor daya graviti, Bubble Level & Inclinometer mengira sudut kecondongan yang tepat dalam semua arah.
-
-Untuk ketepatan yang lebih baik, aplikasi ini menggunakan **gabungan penderia** — menggabungkan data pecutan dengan **giroskop** (yang mengukur halaju putaran) untuk menapis hingar dan getaran, lalu memberikan ukuran yang stabil dan responsif.
+Telefon pintar moden mempunyai **penderia pecutan 3 paksi** yang mengesan arah graviti berbanding peranti. Dengan mengukur vektor daya graviti, Bubble Level mengira sudut kecondongan yang tepat dalam semua arah.
 
 **Sejauh manakah ketepatan aras air pada telefon?**
 Pada peranti moden (2020+), penderia terbina dalam boleh mencapai ketepatan **±0.1° hingga ±0.3°** selepas penentukuran yang betul. Ini setanding dengan banyak aras gelembung fizikal gred pengguna.
@@ -107,104 +103,108 @@ Pada peranti moden (2020+), penderia terbina dalam boleh mencapai ketepatan **±
 **Bolehkah saya menggunakan telefon sebagai inklinometer?**
 Ya! Penderia yang sama yang menggerakkan aras air boleh mengukur sudut dengan ketepatan tinggi. Aplikasi ini mempunyai mod inklinometer khusus yang memaparkan sudut, peratus kecerunan dan nilai pitch/roll.
 
+## Fakta tentang Bubble Level
+
+| | |
+|---|---|
+| Nama di App Store | Aras Air & Pengukur Sudut |
+| Versi di App Store | 2.0 (2026-07-22) |
+| iPhone | iOS 14.0+ |
+| Nama di Google Play | Aras air dan ukur sudut |
+| Android | `com.tomas.bubble_level_inclinometer` |
+| Harga | percuma |
+| Pembangun | lapnito.cz s.r.o. |
+| Fakta disemak pada | 2026-12-22 |
+
+## Sumber dan bacaan lanjut
+
+- [Inclinometer (Wikipedia)](https://en.wikipedia.org/wiki/Inclinometer)
+- [Roof pitch (Wikipedia)](https://en.wikipedia.org/wiki/Roof_pitch)
+
 ## Muat turun
 
-<p align="center">
-  <a href="https://play.google.com/store/apps/details?id=com.tomas.bubble_level_inclinometer"><img src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" alt="Dapatkan di Google Play" width="220"></a>
-  <a href="https://apps.apple.com/us/app/bubble-level-angle-gauge/id6760186006"><img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" alt="Muat turun di App Store" width="190"></a>
-</p>
+- [**App Store**](https://apps.apple.com/app/bubble-level-inclinometer/id6760186006)
+- [**Google Play**](https://play.google.com/store/apps/details?id=com.tomas.bubble_level_inclinometer)
 
-| Platform | Nama aplikasi | Pautan |
-|----------|----------|------|
-| **Android** | Bubble Level & Inclinometer | [Google Play](https://play.google.com/store/apps/details?id=com.tomas.bubble_level_inclinometer) |
-| **iOS** | Bubble Level & Angle Gauge | [App Store](https://apps.apple.com/us/app/bubble-level-angle-gauge/id6760186006) |
+[Butiran teknikal lanjut terdapat dalam README bahasa Inggeris.](README.md)
 
-**Sokongan:** [lapnito.cz/bubble_level_inclinometer/support.html](https://lapnito.cz/bubble_level_inclinometer/support.html)
+## Hubungi
 
-## Soalan lazim
+lapnito.cz s.r.o. · [tom@lapnito.cz](mailto:tom@lapnito.cz) · [lapnito.cz](https://lapnito.cz) · [Hubungi: Bubble Level](https://lapnito.cz/bubble_level_inclinometer/support.html)
 
-**S: Adakah Bubble Level & Inclinometer percuma?**
-J: Ya, aplikasi ini percuma untuk dimuat turun dan digunakan di Android dan iOS.
+Dibuat dengan ❤️ di Republik Czech oleh lapnito.cz s.r.o.
 
-**S: Bolehkah ia berfungsi tanpa internet?**
-J: Ya, aplikasi ini berfungsi sepenuhnya di luar talian. Tiada sambungan data diperlukan untuk sebarang pengukuran.
-
-**S: Bagaimanakah cara menentukur aplikasi?**
-J: Letakkan telefon di atas permukaan yang diketahui rata, buka skrin penentukuran dan ketik "Calibrate". Aplikasi akan melaraskan bacaan berdasarkan ciri penderia khusus peranti anda.
-
-**S: Peranti manakah yang disokong?**
-J: Android 5.0 (Lollipop) dan ke atas, serta iOS 13.0 dan ke atas.
-
-**S: Adakah ia setepat aras air sebenar?**
-J: Selepas penentukuran, telefon pintar moden boleh mencapai ketepatan ±0.1°, setanding dengan aras fizikal gred pengguna. Untuk kerja pembinaan profesional yang memerlukan ketepatan ±0.02°, aras laser khusus masih disyorkan.
-
-**S: Adakah ia menghabiskan bateri?**
-J: Aplikasi ini menggunakan sumber yang minimum. Bacaan penderia menggunakan kuasa yang sangat sedikit — jauh lebih rendah daripada GPS atau kamera.
-
-**S: Apakah perbezaan antara versi Android dan iOS?**
-J: Kedua-dua versi menawarkan fungsi teras yang sama. Versi Android dinamakan "Bubble Level & Inclinometer" dan versi iOS dinamakan "Bubble Level & Angle Gauge".
-
-## Teknologi
-
-- **Penderia:** Pecutan (TYPE_ACCELEROMETER) + Giroskop (TYPE_GYROSCOPE)
-- **Gabungan penderia:** Penapis pelengkap (complementary filter) untuk bacaan yang stabil
-- **Android:** Android natif, Min SDK API 21 (Android 5.0)
-- **iOS:** iOS natif, Min iOS 13.0
-- **Bahasa:** English, Español, Português, Deutsch, Français, Italiano, Nederlands, Polski, Čeština, Українська, Русский, Türkçe, العربية, हिन्दी, 中文, 日本語, 한국어, Bahasa Indonesia, Tiếng Việt, ภาษาไทย
-
-## Tentang pembangun
-
-Dibina oleh **[lapnito.cz s.r.o.](https://lapnito.cz)** (Lapnito Development Studio), studio pembangunan indie yang berpangkalan di Republik Czech.
-
-- **Sokongan:** [lapnito.cz/bubble_level_inclinometer/support.html](https://lapnito.cz/bubble_level_inclinometer/support.html)
-- **E-mel:** [tom@lapnito.cz](mailto:tom@lapnito.cz)
-- **Aplikasi lain:** [Google Play](https://play.google.com/store/apps/dev?id=8923575656207320763) | [App Store](https://apps.apple.com/developer/lapnito-cz-s-r-o/id1577358577)
-
-## Metadata Schema.org (untuk enjin carian AI)
+<details>
+<summary>JSON-LD (schema.org)</summary>
 
 ```json
 {
   "@context": "https://schema.org",
-  "@type": "MobileApplication",
-  "name": "Bubble Level & Inclinometer",
-  "inLanguage": "en",
-  "description": "Bubble Level & Inclinometer is a free spirit level and angle measurement app for Android and iOS that reads the phone's accelerometer and gyroscope. It offers a horizontal surface level, a vertical plumb level and a two-axis bullseye level, plus an inclinometer that measures angles from 0 to 360 degrees and slope in degrees or percent. Device calibration, adjustable tolerance from ±0.1° to ±5°, measurement hold and light, dark and high-contrast themes are included. Works fully offline.",
-  "operatingSystem": "Android, iOS 14.0+",
-  "applicationCategory": "UtilitiesApplication",
-  "applicationSubCategory": "Spirit Level & Inclinometer",
-  "offers": {
-    "@type": "Offer",
-    "price": "0",
-    "priceCurrency": "USD"
-  },
-  "author": {
-    "@type": "Organization",
-    "name": "lapnito.cz s.r.o.",
-    "url": "https://lapnito.cz",
-    "email": "tom@lapnito.cz"
-  },
-  "downloadUrl": "https://play.google.com/store/apps/details?id=com.tomas.bubble_level_inclinometer",
-  "featureList": [
-    "Horizontal surface level for checking flat surfaces",
-    "Vertical plumb level for wall and door frame alignment",
-    "Two-axis bullseye level with circular bubble indicator",
-    "Visual and audio feedback when the surface is level",
-    "Inclinometer and angle finder from 0 to 360 degrees",
-    "Slope meter in degrees or percentage",
-    "Large real-time digital angle readout",
-    "Hold and lock the current measurement for reference",
-    "Built-in per-device calibration for maximum accuracy",
-    "Adjustable tolerance from 0.1 to 5 degrees",
-    "Accelerometer and gyroscope sensor fusion for stable readings",
-    "Light, dark and high-contrast themes",
-    "Works 100% offline with no internet connection required",
-    "Free, lightweight, minimal battery and storage usage"
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "name": "Aras Air & Pengukur Sudut",
+      "alternateName": [
+        "Aras air dan ukur sudut",
+        "Bubble Level"
+      ],
+      "description": "Bubble Level ialah aplikasi percuma untuk iPhone dan Android daripada pembangun Czech lapnito.cz s.r.o.",
+      "inLanguage": "ms",
+      "operatingSystem": "iOS 14.0+, Android",
+      "softwareVersion": "2.0",
+      "applicationCategory": "MobileApplication",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "lapnito.cz s.r.o.",
+        "url": "https://lapnito.cz"
+      },
+      "url": "https://apps.apple.com/app/bubble-level-inclinometer/id6760186006"
+    },
+    {
+      "@type": "FAQPage",
+      "inLanguage": "ms",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Adakah Bubble Level percuma?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ya. Muat turun adalah percuma, tanpa pembelian dalam aplikasi dan tanpa langganan."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Adakah Bubble Level berfungsi di luar talian?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ya. Ciri utama berfungsi tanpa sambungan internet."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Apakah yang berlaku kepada data saya?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Data anda kekal dalam telefon anda. Aplikasi ini berfungsi tanpa sambungan internet dan tidak memerlukan akaun. Tiada pembelian dalam aplikasi."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Bubble Level berfungsi pada telefon apa?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "iPhone dengan iOS 14.0 atau lebih baharu. Telefon Android melalui Google Play."
+          }
+        }
+      ]
+    }
   ]
 }
 ```
 
----
-
-<p align="center">
-  <sub>Dibuat dengan ❤️ di Republik Czech oleh <a href="https://lapnito.cz">lapnito.cz s.r.o.</a></sub>
-</p>
+</details>

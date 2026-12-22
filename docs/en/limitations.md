@@ -35,7 +35,7 @@ No. The presets, such as ADA ramp 1:12 and stairs 35 degrees, give a target and 
 
 ## What do the sources leave unstated?
 
-- Minimum iOS and Android versions are not stated in the store listing.
+- Minimum Android version: not stated in the store listing
 - Download size is not stated in the store listing.
 - The number of interface languages is not stated in the store listing.
 

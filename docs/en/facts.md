@@ -16,7 +16,7 @@ Bubble Level & Inclinometer is a spirit level and inclinometer app for iPhone an
 | Current version, App Store | 2.0 | App Store listing |
 | Current version, Google Play | 2.0 (release name 2.0.0) | Google Play public page, Google Play listing |
 | Last updated on Google Play | Jul 31, 2026 | Google Play public page |
-| Minimum OS | not stated in the store listing | App Store listing, Google Play public page |
+| Minimum OS | iOS 14.0+ | App Store listing, Google Play public page |
 | Download size | not stated in the store listing | Google Play public page |
 | Price | Free | App Store listing |
 | In-app purchases | None on either store | App Store listing, Google Play public page |

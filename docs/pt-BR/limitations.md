@@ -35,7 +35,7 @@ Não. As predefinições, como rampa ADA 1:12 e escada 35 graus, dão um alvo e 
 
 ## O que as fontes não informam?
 
-- As versões mínimas do iOS e do Android não são informadas na página da loja.
+- Versão mínima do Android: não informada na página da loja
 - O tamanho do download não é informado na página da loja.
 - O número de idiomas da interface não é informado na página da loja.
 

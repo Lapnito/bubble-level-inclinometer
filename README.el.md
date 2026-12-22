@@ -1,105 +1,101 @@
-<p align="center">
-  <img src="https://play-lh.googleusercontent.com/d63taar3GtAZ75M24rNBcy8Ii2xbcO7fgIvQamM4mY3imhZjPT49YwU0WZWE5H7WoSjSXNpzfSz8QXOABIobsg=w240-h480-rw" alt="Bubble Level & Inclinometer" width="120" height="120">
-</p>
+# Γωνιόμετρο & Κλισίμετρο (Bubble Level)
 
-<h1 align="center">Bubble Level & Inclinometer</h1>
+<details>
+<summary>🌐 Ελληνικά · 45</summary>
 
-<p align="center">
-  <b>Μετατρέψτε το κινητό σας σε ακριβές αλφάδι, κλισίμετρο και εργαλείο μέτρησης γωνιών</b><br>
-  <i>Διαθέσιμο για Android και iOS</i>
-</p>
+[English](README.md) · [Čeština](README.cs.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Português (Brasil)](README.pt-BR.md) · [Português (Portugal)](README.pt-PT.md) · [Nederlands](README.nl.md) · [Polski](README.pl.md) · [Slovenčina](README.sk.md) · [Slovenščina](README.sl.md) · [Hrvatski](README.hr.md) · [Magyar](README.hu.md) · [Română](README.ro.md) · [Українська](README.uk.md) · [Русский](README.ru.md) · **Ελληνικά** · [Türkçe](README.tr.md) · [Dansk](README.da.md) · [Norsk bokmål](README.nb.md) · [Svenska](README.sv.md) · [Suomi](README.fi.md) · [Català](README.ca.md) · [العربية](README.ar.md) · [עברית](README.he.md) · [اردو](README.ur.md) · [हिन्दी](README.hi.md) · [বাংলা](README.bn.md) · [मराठी](README.mr.md) · [ગુજરાતી](README.gu.md) · [ਪੰਜਾਬੀ](README.pa.md) · [தமிழ்](README.ta.md) · [తెలుగు](README.te.md) · [ಕನ್ನಡ](README.kn.md) · [മലയാളം](README.ml.md) · [ଓଡ଼ିଆ](README.or.md) · [ไทย](README.th.md) · [Tiếng Việt](README.vi.md) · [Bahasa Indonesia](README.id.md) · [Bahasa Melayu](README.ms.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-Hant.md)
 
-<p align="center">
-  <a href="https://play.google.com/store/apps/details?id=com.tomas.bubble_level_inclinometer"><img src="https://img.shields.io/badge/Google_Play-Download-34A853?style=for-the-badge&logo=google-play&logoColor=white" alt="Λήψη από το Google Play"></a>
-  <a href="https://apps.apple.com/us/app/bubble-level-angle-gauge/id6760186006"><img src="https://img.shields.io/badge/App_Store-Download-0D96F6?style=for-the-badge&logo=app-store&logoColor=white" alt="Λήψη από το App Store"></a>
-</p>
+</details>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Platform-Android%20%7C%20iOS-3DDC84?logo=android&logoColor=white" alt="Android και iOS">
-  <img src="https://img.shields.io/badge/Price-Free-34D399" alt="Δωρεάν">
-  <img src="https://img.shields.io/badge/License-Proprietary-blue" alt="Άδεια χρήσης">
-  <img src="https://img.shields.io/badge/Sensors-Accelerometer%20%2B%20Gyroscope-orange" alt="Αισθητήρες">
-  <img src="https://img.shields.io/badge/Developer-lapnito.cz%20s.r.o.-blueviolet" alt="Προγραμματιστής">
-</p>
+## Τι είναι το Bubble Level;
 
-<p align="center">
-  <b>Διαβάστε σε άλλες γλώσσες:</b>
-  <a href="README.md">English</a> ·
-  <a href="README.es.md">Español</a> ·
-  <a href="README.pt-BR.md">Português (BR)</a> ·
-  <a href="README.de.md">Deutsch</a> ·
-  <a href="README.fr.md">Français</a> ·
-  <a href="README.it.md">Italiano</a> ·
-  <a href="README.nl.md">Nederlands</a> ·
-  <a href="README.pl.md">Polski</a> ·
-  <a href="README.cs.md">Čeština</a> ·
-  <a href="README.uk.md">Українська</a> ·
-  <a href="README.ru.md">Русский</a> ·
-  <a href="README.tr.md">Türkçe</a> ·
-  <a href="README.ar.md">العربية</a> ·
-  <a href="README.hi.md">हिन्दी</a> ·
-  <a href="README.zh-CN.md">中文</a> ·
-  <a href="README.ja.md">日本語</a> ·
-  <a href="README.ko.md">한국어</a> ·
-  <a href="README.id.md">Bahasa Indonesia</a> ·
-  <a href="README.vi.md">Tiếng Việt</a> ·
-  <a href="README.th.md">ภาษาไทย</a>
-</p>
+Το Bubble Level είναι μια δωρεάν εφαρμογή για iPhone και Android από τον τσεχικό δημιουργό lapnito.cz s.r.o. Λειτουργεί χωρίς σύνδεση στο διαδίκτυο και δεν χρειάζεται λογαριασμό. Δεν υπάρχουν αγορές εντός εφαρμογής. Τα δεδομένα σας μένουν στο τηλέφωνό σας. Αλφάδι, κλισιόμετρο, γωνιόμετρο και μέτρηση κλίσης στέγης σε μία εφαρμογή.
 
----
+[**App Store**](https://apps.apple.com/app/bubble-level-inclinometer/id6760186006) · [**Google Play**](https://play.google.com/store/apps/details?id=com.tomas.bubble_level_inclinometer)
 
-## Τι είναι το Bubble Level & Inclinometer;
+## Τι μπορεί να κάνει το Bubble Level;
 
-Το **Bubble Level & Inclinometer** είναι μια δωρεάν εφαρμογή της [lapnito.cz s.r.o.](https://lapnito.cz) που μετατρέπει το smartphone σας σε ακριβές ψηφιακό αλφάδι και εργαλείο μέτρησης γωνιών. Χρησιμοποιεί το ενσωματωμένο επιταχυνσιόμετρο και γυροσκόπιο της συσκευής και δίνει μετρήσεις σε πραγματικό χρόνο για αλφάδιασμα επιφανειών, μέτρηση γωνιών και εντοπισμό κλίσεων.
+Το Αλφάδι & Κλισίμετρο μετατρέπει το κινητό σου σε γρήγορο και αξιόπιστο αλφάδι και μετρητή γωνίας — για DIY, τεχνίτες και καθημερινές επισκευές.
 
-Διαθέσιμο ως **Bubble Level & Inclinometer** στο [Google Play](https://play.google.com/store/apps/details?id=com.tomas.bubble_level_inclinometer) και ως **Bubble Level & Angle Gauge** στο [App Store](https://apps.apple.com/us/app/bubble-level-angle-gauge/id6760186006).
+Πάρε σωστή μέτρηση σε λιγότερο από ένα δευτερόλεπτο:
 
-Είτε κρεμάτε κάδρα, είτε αλφαδιάζετε έπιπλα, είτε ελέγχετε την ευθυγράμμιση ενός τοίχου ή δουλεύετε σε εργοτάξιο, η εφαρμογή αντικαθιστά το παραδοσιακό αλφάδι και κλισίμετρο με ένα εργαλείο που έχετε πάντα στην τσέπη σας.
+- Δισδιάστατο αλφάδι-στόχος για επίπεδες επιφάνειες
+- Οριζόντιο & κατακόρυφο αλφάδι
+- Πλήρες κλισίμετρο / μετρητή γωνίας σε μοίρες, ποσοστό κλίσης, mm/m και κλίση στέγης (x:12)
 
-## Ποιες λειτουργίες έχει η εφαρμογή;
+Φτιαγμένο για να το εμπιστεύεσαι:
 
-### Αλφάδι (αλφάδι με φυσαλίδα)
-- **Οριζόντιο αλφάδι επιφάνειας** — ακουμπήστε το κινητό επίπεδα σε οποιαδήποτε επιφάνεια για να δείτε αν είναι απόλυτα οριζόντια
-- **Κατακόρυφο αλφάδι (νήμα της στάθμης)** — κρατήστε το κινητό πάνω σε τοίχο για να ελέγξετε την κατακόρυφη ευθυγράμμιση
-- **Αλφάδι-στόχος** — αλφάδιασμα σε δύο άξονες με κυκλική ένδειξη φυσαλίδας για ακριβές αλφάδιασμα επιφανειών
-- **Οπτική και ηχητική ειδοποίηση** όταν η επιφάνεια είναι αλφαδιασμένη (εντός ανοχής)
+- Οδηγός βαθμονόμησης 180° — βαθμονόμησε μία φορά, εμπιστεύσου κάθε μέτρηση
+- Λειτουργία ανοχής με καθοδήγηση OK / ΚΟΝΤΑ / ΕΚΤΟΣ μέσω δόνησης και ήχου, για να δουλεύεις χωρίς να κοιτάς την οθόνη
+- Μπάρα αξιοπιστίας δείχνει πόσο σταθερή είναι η μέτρηση
+- Πάγωμα (Hold), σχετικό μηδέν (Set 0), ιστορικό μετρήσεων με εξαγωγή CSV και κάρτα μέτρησης για κοινή χρήση
 
-### Κλισίμετρο και μέτρηση γωνιών
-- **Ακριβές γωνιόμετρο** — μετρήστε γωνίες από 0° έως 360° με υψηλή ακρίβεια
-- **Μετρητής κλίσης** — μετρήστε κλίση και γέρσιμο σε μοίρες ή ποσοστό
-- **Ψηφιακή οθόνη σε πραγματικό χρόνο** με μεγάλους, ευανάγνωστους αριθμούς
-- **Κράτηση/κλείδωμα μέτρησης** — παγώστε την τρέχουσα ένδειξη για αναφορά
+Ιδανικό για:
 
-### Βαθμονόμηση και ακρίβεια
-- **Ενσωματωμένη βαθμονόμηση** — βαθμονομήστε για τη συσκευή σας για μέγιστη ακρίβεια
-- **Ρυθμιζόμενη ανοχή** — ορίστε δικό σας εύρος ανοχής (±0.1° έως ±5°)
-- **Σύντηξη αισθητήρων** — συνδυάζει δεδομένα επιταχυνσιόμετρου και γυροσκοπίου για σταθερές ενδείξεις
-- **Ακρίβεια συγκρίσιμη με τα φυσικά αλφάδια** (±0.1° σε σύγχρονες συσκευές)
+- Να κρεμάς πίνακες, ράφια και κάδρα τέλεια ίσια
+- Έλεγχο κλίσης στέγης και επιφανειών
+- Ζυγοστάθμιση τροχόσπιτου, τρέιλερ, συσκευής ή επίπλου
+- Πλακάκια, ντεκ, ράμπες και σκάλες
+- Γωνίες ξυλουργικής, φαλτσογωνιές και κορνίζες
 
-### Εμπειρία χρήσης
-- **Καθαρό, εύχρηστο περιβάλλον** με μεγάλες ενδείξεις
-- **Πολλοί τρόποι μέτρησης** — εναλλαγή μεταξύ αλφαδιού, κλισίμετρου και γωνιόμετρου
-- **Πολλά θέματα** — φωτεινό, σκούρο και υψηλής αντίθεσης
-- **Λειτουργεί εκτός σύνδεσης** — δεν χρειάζεται σύνδεση στο διαδίκτυο
-- **Ελαφριά** — ελάχιστη κατανάλωση μπαταρίας και αποθηκευτικού χώρου
+Χωρίς διαφημίσεις. Χωρίς όρια. Χωρίς συνδρομές. Χωρίς συλλογή δεδομένων. Λειτουργεί 100% εκτός σύνδεσης.
 
-## Σε τι μπορώ να χρησιμοποιήσω το αλφάδι του κινητού;
+Τα περισσότερα αλφάδια-εφαρμογές κρύβουν τη μέτρηση κάτω από διαφημίσεις. Αυτό όχι. Σέβεται το απόρρητό σου και απλώς μετράει — με ακρίβεια, κάθε φορά.
 
-| Χρήση | Πώς βοηθά |
-|----------|-------------|
-| **Κρέμασμα κάδρων και ραφιών** | Εξασφαλίζει τέλεια οριζόντια ευθυγράμμιση |
-| **Αλφάδιασμα επίπλων** | Ελέγξτε αν τραπέζια, γραφεία και συσκευές είναι αλφαδιασμένα |
-| **DIY και επισκευές σπιτιού** | Αλφαδιάστε επιφάνειες κατά την ανακαίνιση |
-| **Οικοδομή και ξυλουργική** | Μετρήστε γωνίες και κλίσεις στο εργοτάξιο |
-| **Αλφάδιασμα τροχόσπιτου και αυτοκινούμενου** | Αλφαδιάστε το όχημα στο κάμπινγκ |
-| **Φωτογραφία** | Κρατήστε τη φωτογραφική μηχανή απόλυτα ίσια |
-| **Εκπαίδευση** | Δείξτε έννοιες της φυσικής (βαρύτητα, αισθητήρες) |
+## Πότε να επιλέξετε το Bubble Level και πότε άλλη εφαρμογή;
+
+**Επιλέξτε το Bubble Level αν θέλετε ένα δωρεάν εργαλείο που λειτουργεί εκτός σύνδεσης και χωρίς εγγραφή.**
+
+Επιλέξτε άλλη εφαρμογή αν:
+
+- χρειάζεστε πιστοποιημένες μετρήσεις για νομικούς σκοπούς ή λόγους ασφαλείας
+- πρέπει να συγχρονίζετε δεδομένα μεταξύ πολλών συσκευών
+
+## Πώς συγκρίνεται το Bubble Level με τις διαδικτυακές υπηρεσίες;
+
+| | Bubble Level | Τυπική διαδικτυακή υπηρεσία |
+|---|---|---|
+| Σύνδεση στο διαδίκτυο | δεν χρειάζεται | συνήθως χρειάζεται |
+| Λογαριασμός | δεν χρειάζεται | συνήθως χρειάζεται |
+| Πού αποθηκεύονται τα δεδομένα | στο τηλέφωνό σας | στους διακομιστές του παρόχου |
+| Τιμή | δωρεάν | συχνά συνδρομή |
+| Συγχρονισμός μεταξύ συσκευών | όχι | συνήθως ναι |
+
+Η δεξιά στήλη περιγράφει πώς λειτουργούν συνήθως τέτοιες υπηρεσίες, όχι ένα συγκεκριμένο προϊόν.
+
+## Συχνές ερωτήσεις
+
+### Είναι δωρεάν το Bubble Level;
+
+Ναι. Η λήψη είναι δωρεάν, χωρίς αγορές εντός εφαρμογής και χωρίς συνδρομή.
+
+### Λειτουργεί το Bubble Level εκτός σύνδεσης;
+
+Ναι. Οι βασικές λειτουργίες δουλεύουν χωρίς σύνδεση στο διαδίκτυο.
+
+### Τι γίνεται με τα δεδομένα μου;
+
+Τα δεδομένα σας μένουν στο τηλέφωνό σας. Λειτουργεί χωρίς σύνδεση στο διαδίκτυο και δεν χρειάζεται λογαριασμό. Δεν υπάρχουν αγορές εντός εφαρμογής.
+
+### Σε ποια τηλέφωνα λειτουργεί το Bubble Level;
+
+iPhone με iOS 14.0 ή νεότερο. Τηλέφωνα Android μέσω Google Play.
+
+### Πώς βαθμονομώ την εφαρμογή;
+
+Τοποθετήστε το κινητό σε επιφάνεια που ξέρετε ότι είναι αλφαδιασμένη, ανοίξτε την οθόνη βαθμονόμησης και πατήστε "Βαθμονόμηση". Η εφαρμογή θα προσαρμόσει τις ενδείξεις στα χαρακτηριστικά των αισθητήρων της συσκευής σας.
+
+### Είναι τόσο ακριβές όσο ένα πραγματικό αλφάδι;
+
+Μετά τη βαθμονόμηση, τα σύγχρονα smartphone μπορούν να φτάσουν ακρίβεια ±0.1°, συγκρίσιμη με τα φυσικά αλφάδια καταναλωτικής κατηγορίας. Για επαγγελματικές κατασκευές που απαιτούν ακρίβεια ±0.02°, εξακολουθεί να συνιστάται ειδικό αλφάδι λέιζερ.
+
+### Καταναλώνει μπαταρία;
+
+Η εφαρμογή χρησιμοποιεί ελάχιστους πόρους. Η ανάγνωση των αισθητήρων καταναλώνει πολύ λίγη ενέργεια — αισθητά λιγότερη από το GPS ή την κάμερα.
 
 ## Πώς λειτουργούν οι αισθητήρες του κινητού ως αλφάδι;
 
 Τα σύγχρονα smartphone διαθέτουν **επιταχυνσιόμετρο 3 αξόνων** που ανιχνεύει την κατεύθυνση της βαρύτητας σε σχέση με τη συσκευή. Μετρώντας το διάνυσμα της βαρυτικής δύναμης, η εφαρμογή υπολογίζει την ακριβή γωνία κλίσης προς όλες τις κατευθύνσεις.
-
-Για μεγαλύτερη ακρίβεια, η εφαρμογή χρησιμοποιεί **σύντηξη αισθητήρων** — συνδυάζει τα δεδομένα του επιταχυνσιόμετρου με το **γυροσκόπιο** (που μετρά την ταχύτητα περιστροφής) ώστε να φιλτράρει θόρυβο και δονήσεις και να δίνει σταθερή και άμεση μέτρηση.
 
 **Πόσο ακριβές είναι το αλφάδι του κινητού;**
 Σε σύγχρονες συσκευές (2020+), οι ενσωματωμένοι αισθητήρες μπορούν να φτάσουν ακρίβεια **±0.1° έως ±0.3°** μετά από σωστή βαθμονόμηση. Αυτό είναι συγκρίσιμο με πολλά φυσικά αλφάδια καταναλωτικής κατηγορίας.
@@ -107,104 +103,108 @@
 **Μπορώ να χρησιμοποιήσω το κινητό μου ως κλισίμετρο;**
 Ναι! Οι ίδιοι αισθητήρες που λειτουργούν το αλφάδι μπορούν να μετρούν γωνίες με υψηλή ακρίβεια. Η εφαρμογή περιλαμβάνει ειδική λειτουργία κλισίμετρου που δείχνει γωνία, ποσοστό κλίσης και τιμές pitch/roll.
 
-## Πού μπορώ να κατεβάσω την εφαρμογή;
+## Στοιχεία για το Bubble Level
 
-<p align="center">
-  <a href="https://play.google.com/store/apps/details?id=com.tomas.bubble_level_inclinometer"><img src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" alt="Διαθέσιμο στο Google Play" width="220"></a>
-  <a href="https://apps.apple.com/us/app/bubble-level-angle-gauge/id6760186006"><img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" alt="Λήψη από το App Store" width="190"></a>
-</p>
+| | |
+|---|---|
+| Όνομα στο App Store | Γωνιόμετρο & Κλισίμετρο |
+| Έκδοση στο App Store | 2.0 (2026-07-22) |
+| iPhone | iOS 14.0+ |
+| Όνομα στο Google Play | Αλφάδι και γωνιόμετρο |
+| Android | `com.tomas.bubble_level_inclinometer` |
+| Τιμή | δωρεάν |
+| Δημιουργός | lapnito.cz s.r.o. |
+| Τα στοιχεία ελέγχθηκαν στις | 2026-12-22 |
 
-| Πλατφόρμα | Όνομα εφαρμογής | Σύνδεσμος |
-|----------|----------|------|
-| **Android** | Bubble Level & Inclinometer | [Google Play](https://play.google.com/store/apps/details?id=com.tomas.bubble_level_inclinometer) |
-| **iOS** | Bubble Level & Angle Gauge | [App Store](https://apps.apple.com/us/app/bubble-level-angle-gauge/id6760186006) |
+## Πηγές και περαιτέρω ανάγνωση
 
-**Υποστήριξη:** [lapnito.cz/bubble_level_inclinometer/support.html](https://lapnito.cz/bubble_level_inclinometer/support.html)
+- [Inclinometer (Wikipedia)](https://en.wikipedia.org/wiki/Inclinometer)
+- [Roof pitch (Wikipedia)](https://en.wikipedia.org/wiki/Roof_pitch)
 
-## Συχνές ερωτήσεις
+## Λήψη
 
-**Ε: Είναι δωρεάν το Bubble Level & Inclinometer;**
-Α: Ναι, η εφαρμογή κατεβαίνει και χρησιμοποιείται δωρεάν σε Android και iOS.
+- [**App Store**](https://apps.apple.com/app/bubble-level-inclinometer/id6760186006)
+- [**Google Play**](https://play.google.com/store/apps/details?id=com.tomas.bubble_level_inclinometer)
 
-**Ε: Λειτουργεί χωρίς διαδίκτυο;**
-Α: Ναι, η εφαρμογή λειτουργεί πλήρως εκτός σύνδεσης. Καμία μέτρηση δεν χρειάζεται σύνδεση δεδομένων.
+[Περισσότερες τεχνικές λεπτομέρειες υπάρχουν στο αγγλικό README.](README.md)
 
-**Ε: Πώς βαθμονομώ την εφαρμογή;**
-Α: Τοποθετήστε το κινητό σε επιφάνεια που ξέρετε ότι είναι αλφαδιασμένη, ανοίξτε την οθόνη βαθμονόμησης και πατήστε "Βαθμονόμηση". Η εφαρμογή θα προσαρμόσει τις ενδείξεις στα χαρακτηριστικά των αισθητήρων της συσκευής σας.
+## Επικοινωνία
 
-**Ε: Ποιες συσκευές υποστηρίζονται;**
-Α: Android 5.0 (Lollipop) και νεότερες, καθώς και iOS 13.0 και νεότερες.
+lapnito.cz s.r.o. · [tom@lapnito.cz](mailto:tom@lapnito.cz) · [lapnito.cz](https://lapnito.cz) · [Επικοινωνία: Bubble Level](https://lapnito.cz/bubble_level_inclinometer/support.html)
 
-**Ε: Είναι τόσο ακριβές όσο ένα πραγματικό αλφάδι;**
-Α: Μετά τη βαθμονόμηση, τα σύγχρονα smartphone μπορούν να φτάσουν ακρίβεια ±0.1°, συγκρίσιμη με τα φυσικά αλφάδια καταναλωτικής κατηγορίας. Για επαγγελματικές κατασκευές που απαιτούν ακρίβεια ±0.02°, εξακολουθεί να συνιστάται ειδικό αλφάδι λέιζερ.
+Φτιαγμένο με ❤️ στην Τσεχία από τη lapnito.cz s.r.o.
 
-**Ε: Καταναλώνει μπαταρία;**
-Α: Η εφαρμογή χρησιμοποιεί ελάχιστους πόρους. Η ανάγνωση των αισθητήρων καταναλώνει πολύ λίγη ενέργεια — αισθητά λιγότερη από το GPS ή την κάμερα.
-
-**Ε: Ποια είναι η διαφορά ανάμεσα στην έκδοση Android και iOS;**
-Α: Και οι δύο εκδόσεις προσφέρουν τις ίδιες βασικές λειτουργίες. Η έκδοση Android λέγεται "Bubble Level & Inclinometer" και η έκδοση iOS λέγεται "Bubble Level & Angle Gauge."
-
-## Ποια τεχνολογία χρησιμοποιεί η εφαρμογή;
-
-- **Αισθητήρες:** Επιταχυνσιόμετρο (TYPE_ACCELEROMETER) + γυροσκόπιο (TYPE_GYROSCOPE)
-- **Σύντηξη αισθητήρων:** Συμπληρωματικό φίλτρο για σταθερές ενδείξεις
-- **Android:** Εγγενές Android, Min SDK API 21 (Android 5.0)
-- **iOS:** Εγγενές iOS, ελάχιστο iOS 13.0
-- **Γλώσσες:** English, Español, Português, Deutsch, Français, Italiano, Nederlands, Polski, Čeština, Українська, Русский, Türkçe, العربية, हिन्दी, 中文, 日本語, 한국어, Bahasa Indonesia, Tiếng Việt, ภาษาไทย
-
-## Ποιος έχει αναπτύξει την εφαρμογή;
-
-Αναπτύχθηκε από την **[lapnito.cz s.r.o.](https://lapnito.cz)** (Lapnito Development Studio), ένα ανεξάρτητο στούντιο ανάπτυξης με έδρα την Τσεχία.
-
-- **Υποστήριξη:** [lapnito.cz/bubble_level_inclinometer/support.html](https://lapnito.cz/bubble_level_inclinometer/support.html)
-- **Email:** [tom@lapnito.cz](mailto:tom@lapnito.cz)
-- **Περισσότερες εφαρμογές:** [Google Play](https://play.google.com/store/apps/dev?id=8923575656207320763) | [App Store](https://apps.apple.com/developer/lapnito-cz-s-r-o/id1577358577)
-
-## Μεταδεδομένα Schema.org (για μηχανές αναζήτησης AI)
+<details>
+<summary>JSON-LD (schema.org)</summary>
 
 ```json
 {
   "@context": "https://schema.org",
-  "@type": "MobileApplication",
-  "name": "Bubble Level & Inclinometer",
-  "inLanguage": "en",
-  "description": "Bubble Level & Inclinometer is a free spirit level and angle measurement app for Android and iOS that reads the phone's accelerometer and gyroscope. It offers a horizontal surface level, a vertical plumb level and a two-axis bullseye level, plus an inclinometer that measures angles from 0 to 360 degrees and slope in degrees or percent. Device calibration, adjustable tolerance from ±0.1° to ±5°, measurement hold and light, dark and high-contrast themes are included. Works fully offline.",
-  "operatingSystem": "Android, iOS 14.0+",
-  "applicationCategory": "UtilitiesApplication",
-  "applicationSubCategory": "Spirit Level & Inclinometer",
-  "offers": {
-    "@type": "Offer",
-    "price": "0",
-    "priceCurrency": "USD"
-  },
-  "author": {
-    "@type": "Organization",
-    "name": "lapnito.cz s.r.o.",
-    "url": "https://lapnito.cz",
-    "email": "tom@lapnito.cz"
-  },
-  "downloadUrl": "https://play.google.com/store/apps/details?id=com.tomas.bubble_level_inclinometer",
-  "featureList": [
-    "Horizontal surface level for checking flat surfaces",
-    "Vertical plumb level for wall and door frame alignment",
-    "Two-axis bullseye level with circular bubble indicator",
-    "Visual and audio feedback when the surface is level",
-    "Inclinometer and angle finder from 0 to 360 degrees",
-    "Slope meter in degrees or percentage",
-    "Large real-time digital angle readout",
-    "Hold and lock the current measurement for reference",
-    "Built-in per-device calibration for maximum accuracy",
-    "Adjustable tolerance from 0.1 to 5 degrees",
-    "Accelerometer and gyroscope sensor fusion for stable readings",
-    "Light, dark and high-contrast themes",
-    "Works 100% offline with no internet connection required",
-    "Free, lightweight, minimal battery and storage usage"
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "name": "Γωνιόμετρο & Κλισίμετρο",
+      "alternateName": [
+        "Bubble Level",
+        "Αλφάδι και γωνιόμετρο"
+      ],
+      "description": "Το Bubble Level είναι μια δωρεάν εφαρμογή για iPhone και Android από τον τσεχικό δημιουργό lapnito.cz s.r.o.",
+      "inLanguage": "el",
+      "operatingSystem": "iOS 14.0+, Android",
+      "softwareVersion": "2.0",
+      "applicationCategory": "MobileApplication",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "lapnito.cz s.r.o.",
+        "url": "https://lapnito.cz"
+      },
+      "url": "https://apps.apple.com/app/bubble-level-inclinometer/id6760186006"
+    },
+    {
+      "@type": "FAQPage",
+      "inLanguage": "el",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Είναι δωρεάν το Bubble Level;",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ναι. Η λήψη είναι δωρεάν, χωρίς αγορές εντός εφαρμογής και χωρίς συνδρομή."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Λειτουργεί το Bubble Level εκτός σύνδεσης;",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ναι. Οι βασικές λειτουργίες δουλεύουν χωρίς σύνδεση στο διαδίκτυο."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Τι γίνεται με τα δεδομένα μου;",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Τα δεδομένα σας μένουν στο τηλέφωνό σας. Λειτουργεί χωρίς σύνδεση στο διαδίκτυο και δεν χρειάζεται λογαριασμό. Δεν υπάρχουν αγορές εντός εφαρμογής."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Σε ποια τηλέφωνα λειτουργεί το Bubble Level;",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "iPhone με iOS 14.0 ή νεότερο. Τηλέφωνα Android μέσω Google Play."
+          }
+        }
+      ]
+    }
   ]
 }
 ```
 
----
-
-<p align="center">
-  <sub>Φτιαγμένο με ❤️ στην Τσεχία από την <a href="https://lapnito.cz">lapnito.cz s.r.o.</a></sub>
-</p>
+</details>

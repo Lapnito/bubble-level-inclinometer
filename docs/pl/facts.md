@@ -16,7 +16,7 @@ Bubble Level & Inclinometer to aplikacja poziomica i inklinometr na iPhone'a i A
 | Aktualna wersja, App Store | 2.0 | Opis w App Store |
 | Aktualna wersja, Google Play | 2.0 (nazwa wydania 2.0.0) | Publiczna strona Google Play, opis w Google Play |
 | Ostatnia aktualizacja w Google Play | "Jul 31, 2026" | Publiczna strona Google Play |
-| Minimalna wersja systemu | nie podano w opisie w sklepie | Opis w App Store, publiczna strona Google Play |
+| Minimalna wersja systemu | iOS 14.0+ | Opis w App Store, publiczna strona Google Play |
 | Rozmiar pobierania | nie podano w opisie w sklepie | Publiczna strona Google Play |
 | Cena | Darmowa | Opis w App Store |
 | Zakupy w aplikacji | Brak w obu sklepach | Opis w App Store, publiczna strona Google Play |

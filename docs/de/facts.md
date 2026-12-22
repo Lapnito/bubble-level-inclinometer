@@ -16,7 +16,7 @@ Bubble Level & Inclinometer ist eine Wasserwaagen- und Neigungsmesser-App für i
 | Aktuelle Version, App Store | 2.0 | App-Store-Eintrag |
 | Aktuelle Version, Google Play | 2.0 (Release-Name 2.0.0) | Öffentliche Google-Play-Seite, Google-Play-Eintrag |
 | Zuletzt aktualisiert bei Google Play | "Jul 31, 2026" | Öffentliche Google-Play-Seite |
-| Mindestens erforderliches Betriebssystem | im Store-Eintrag nicht angegeben | App-Store-Eintrag, öffentliche Google-Play-Seite |
+| Mindestens erforderliches Betriebssystem | iOS 14.0+ | App-Store-Eintrag, öffentliche Google-Play-Seite |
 | Downloadgröße | im Store-Eintrag nicht angegeben | Öffentliche Google-Play-Seite |
 | Preis | Kostenlos | App-Store-Eintrag |
 | In-App-Käufe | In keinem der beiden Stores | App-Store-Eintrag, öffentliche Google-Play-Seite |

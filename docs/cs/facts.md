@@ -16,7 +16,7 @@ Bubble Level & Inclinometer je aplikace vodováha a sklonoměr pro iPhone a Andr
 | Aktuální verze, App Store | 2.0 | Popis v App Store |
 | Aktuální verze, Google Play | 2.0 (název vydání 2.0.0) | Veřejná stránka Google Play, popis na Google Play |
 | Poslední aktualizace na Google Play | "Jul 31, 2026" | Veřejná stránka Google Play |
-| Minimální verze systému | v popisu v obchodě neuvedeno | Popis v App Store, veřejná stránka Google Play |
+| Minimální verze systému | iOS 14.0+ | Popis v App Store, veřejná stránka Google Play |
 | Velikost ke stažení | v popisu v obchodě neuvedeno | Veřejná stránka Google Play |
 | Cena | Zdarma | Popis v App Store |
 | Nákupy v aplikaci | V žádném z obchodů | Popis v App Store, veřejná stránka Google Play |

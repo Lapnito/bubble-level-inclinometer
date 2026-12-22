@@ -16,7 +16,7 @@ Bubble Level & Inclinometer, iPhone और Android के लिए स्पि
 | मौजूदा वर्ज़न, App Store | 2.0 | App Store लिस्टिंग |
 | मौजूदा वर्ज़न, Google Play | 2.0 (रिलीज़ नाम 2.0.0) | Google Play सार्वजनिक पेज, Google Play लिस्टिंग |
 | Google Play पर आख़िरी अपडेट | "Jul 31, 2026" | Google Play सार्वजनिक पेज |
-| न्यूनतम OS | स्टोर लिस्टिंग में नहीं बताया | App Store लिस्टिंग, Google Play सार्वजनिक पेज |
+| न्यूनतम OS | iOS 14.0+ | App Store लिस्टिंग, Google Play सार्वजनिक पेज |
 | डाउनलोड साइज़ | स्टोर लिस्टिंग में नहीं बताया | Google Play सार्वजनिक पेज |
 | कीमत | मुफ़्त | App Store लिस्टिंग |
 | इन-ऐप खरीदारी | किसी स्टोर पर नहीं | App Store लिस्टिंग, Google Play सार्वजनिक पेज |

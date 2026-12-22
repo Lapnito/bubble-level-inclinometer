@@ -1,104 +1,101 @@
-<p align="center">
-  <img src="https://play-lh.googleusercontent.com/d63taar3GtAZ75M24rNBcy8Ii2xbcO7fgIvQamM4mY3imhZjPT49YwU0WZWE5H7WoSjSXNpzfSz8QXOABIobsg=w240-h480-rw" alt="Livella a Bolla e Inclinometro" width="120" height="120">
-</p>
+# Inclinometro e Pendenza (Bubble Level)
 
-<h1 align="center">Livella a Bolla e Inclinometro</h1>
+<details>
+<summary>🌐 Italiano · 45</summary>
 
-<p align="center">
-  <b>Trasforma il tuo telefono in livella a bolla, inclinometro e misuratore di angoli preciso</b><br>
-  <i>Disponibile su Android e iOS</i>
-</p>
+[English](README.md) · [Čeština](README.cs.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Français](README.fr.md) · **Italiano** · [Português (Brasil)](README.pt-BR.md) · [Português (Portugal)](README.pt-PT.md) · [Nederlands](README.nl.md) · [Polski](README.pl.md) · [Slovenčina](README.sk.md) · [Slovenščina](README.sl.md) · [Hrvatski](README.hr.md) · [Magyar](README.hu.md) · [Română](README.ro.md) · [Українська](README.uk.md) · [Русский](README.ru.md) · [Ελληνικά](README.el.md) · [Türkçe](README.tr.md) · [Dansk](README.da.md) · [Norsk bokmål](README.nb.md) · [Svenska](README.sv.md) · [Suomi](README.fi.md) · [Català](README.ca.md) · [العربية](README.ar.md) · [עברית](README.he.md) · [اردو](README.ur.md) · [हिन्दी](README.hi.md) · [বাংলা](README.bn.md) · [मराठी](README.mr.md) · [ગુજરાતી](README.gu.md) · [ਪੰਜਾਬੀ](README.pa.md) · [தமிழ்](README.ta.md) · [తెలుగు](README.te.md) · [ಕನ್ನಡ](README.kn.md) · [മലയാളം](README.ml.md) · [ଓଡ଼ିଆ](README.or.md) · [ไทย](README.th.md) · [Tiếng Việt](README.vi.md) · [Bahasa Indonesia](README.id.md) · [Bahasa Melayu](README.ms.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-Hant.md)
 
-<p align="center">
-  <a href="https://play.google.com/store/apps/details?id=com.tomas.bubble_level_inclinometer"><img src="https://img.shields.io/badge/Google_Play-Scarica-34A853?style=for-the-badge&logo=google-play&logoColor=white" alt="Scarica su Google Play"></a>
-  <a href="https://apps.apple.com/us/app/bubble-level-angle-gauge/id6760186006"><img src="https://img.shields.io/badge/App_Store-Scarica-0D96F6?style=for-the-badge&logo=app-store&logoColor=white" alt="Scarica su App Store"></a>
-</p>
+</details>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Piattaforma-Android%20%7C%20iOS-3DDC84?logo=android&logoColor=white" alt="Piattaforma">
-  <img src="https://img.shields.io/badge/Prezzo-Gratis-34D399" alt="Gratis">
-  <img src="https://img.shields.io/badge/Licenza-Proprietaria-blue" alt="Licenza">
-  <img src="https://img.shields.io/badge/Sensori-Accelerometro%20%2B%20Giroscopio-orange" alt="Sensori">
-  <img src="https://img.shields.io/badge/Sviluppatore-lapnito.cz%20s.r.o.-blueviolet" alt="Sviluppatore">
-</p>
+## Che cos'è Bubble Level?
 
-<p align="center">
-  <b>Leggi in altre lingue:</b>
-  <a href="README.md">English</a> ·
-  <a href="README.es.md">Español</a> ·
-  <a href="README.pt-BR.md">Português (BR)</a> ·
-  <a href="README.de.md">Deutsch</a> ·
-  <a href="README.fr.md">Français</a> ·
-  <a href="README.nl.md">Nederlands</a> ·
-  <a href="README.pl.md">Polski</a> ·
-  <a href="README.cs.md">Čeština</a> ·
-  <a href="README.uk.md">Українська</a> ·
-  <a href="README.ru.md">Русский</a> ·
-  <a href="README.tr.md">Türkçe</a> ·
-  <a href="README.ar.md">العربية</a> ·
-  <a href="README.hi.md">हिन्दी</a> ·
-  <a href="README.zh-CN.md">中文</a> ·
-  <a href="README.ja.md">日本語</a> ·
-  <a href="README.ko.md">한국어</a> ·
-  <a href="README.id.md">Bahasa Indonesia</a> ·
-  <a href="README.vi.md">Tiếng Việt</a> ·
-  <a href="README.th.md">ภาษาไทย</a>
-</p>
+Bubble Level è un'app gratuita per iPhone e Android dello sviluppatore ceco lapnito.cz s.r.o. Funziona senza connessione a Internet e senza account. Non ci sono acquisti in-app. I tuoi dati restano sul telefono. Livella a bolla, inclinometro, goniometro e misura della pendenza del tetto.
 
----
+[**App Store**](https://apps.apple.com/app/bubble-level-inclinometer/id6760186006) · [**Google Play**](https://play.google.com/store/apps/details?id=com.tomas.bubble_level_inclinometer)
 
-## Cos'è Livella a Bolla e Inclinometro?
+## Che cosa può fare Bubble Level?
 
-**Livella a Bolla e Inclinometro** è un'app gratuita di [lapnito.cz s.r.o.](https://lapnito.cz) che trasforma il tuo smartphone in una livella a bolla digitale precisa e strumento di misurazione angoli. Usando l'accelerometro e il giroscopio integrati del dispositivo, fornisce misurazioni in tempo reale per livellare superfici, misurare angoli e rilevare pendenze.
+Bubble Level & Inclinometro trasforma il tuo telefono in una livella e un goniometro rapidi e affidabili — per il fai-da-te, i professionisti e le riparazioni di ogni giorno.
 
-Disponibile come **Bubble Level & Inclinometer** su [Google Play](https://play.google.com/store/apps/details?id=com.tomas.bubble_level_inclinometer) e come **Bubble Level & Angle Gauge** su [App Store](https://apps.apple.com/us/app/bubble-level-angle-gauge/id6760186006).
+Una lettura precisa in meno di un secondo:
 
-Che tu stia appendendo quadri, livellando mobili, verificando l'allineamento di pareti o lavorando in cantiere — questa app sostituisce livelle a bolla e inclinometri tradizionali con uno strumento sempre in tasca.
+- Livella a bolla 2D per superfici piane
+- Livella a bolla orizzontale e verticale
+- Inclinometro / goniometro completo in gradi, pendenza percentuale, mm/m e pendenza del tetto (x:12)
 
-## Funzionalità principali
+Progettata per darti fiducia:
 
-### Livella a bolla
-- **Livella orizzontale** — appoggia il telefono su qualsiasi superficie per verificarne il perfetto livellamento
-- **Livella a piombo** — appoggia il telefono al muro per verificare l'allineamento verticale
-- **Bolla circolare (bullseye)** — livellamento su due assi con indicatore circolare per livellamento preciso
-- **Feedback visivo e sonoro** quando la superficie è in livella (entro tolleranza)
+- Procedura guidata di calibrazione a 180° — calibri una volta e ti fidi di ogni lettura
+- Modalità tolleranza con guida sonora e vibrazione OK / VICINO / FUORI, per lavorare senza fissare lo schermo
+- Barra di affidabilità che mostra quanto è stabile la lettura
+- Blocca / Congela, zero relativo (Imposta 0), cronologia delle misure con esportazione CSV e scheda di misura condivisibile
 
-### Inclinometro e misurazione angoli
-- **Goniometro preciso** — misura angoli da 0° a 360° con alta precisione
-- **Misuratore pendenza** — misura pendenza e inclinazione in gradi o percentuale
-- **Display digitale in tempo reale** con numeri grandi e leggibili
-- **Blocco misurazione** — congela la lettura corrente come riferimento
+Perfetta per:
 
-### Calibrazione e precisione
-- **Calibrazione integrata** — calibra per il tuo dispositivo per massima precisione
-- **Tolleranza regolabile** — imposta intervalli personalizzati (±0,1° a ±5°)
-- **Fusione sensori** — combina dati di accelerometro e giroscopio per letture stabili
-- **Precisione comparabile alle livelle fisiche** (±0,1° su dispositivi moderni)
+- Appendere quadri, mensole e cornici perfettamente dritti
+- Controllare la pendenza del tetto e le inclinazioni
+- Mettere in bolla un camper, un rimorchio, un elettrodomestico o un mobile
+- Piastrelle, decking, rampe e scale
+- Angoli di falegnameria, tagli obliqui e cornici a soffitto
 
-### Esperienza utente
-- **Interfaccia pulita e intuitiva** con grandi indicatori
-- **Modalità multiple** — passa tra livella, inclinometro e goniometro
-- **Temi multipli** — chiaro, scuro e alto contrasto
-- **Funziona offline** — nessuna connessione internet necessaria
-- **Leggera** — uso minimo di batteria e memoria
+Nessuna pubblicità. Nessun limite. Nessun abbonamento. Nessun dato raccolto. Funziona al 100% offline.
 
-## Casi d'uso
+La maggior parte delle app di livella nasconde la misura tra pubblicità e paywall. Questa no. Resta in disparte, rispetta la tua privacy e misura e basta — con precisione, ogni volta.
 
-| Caso | Come aiuta |
-|------|-----------|
-| **Appendere quadri e mensole** | Garantisce allineamento orizzontale perfetto |
-| **Livellare mobili** | Verifica se tavoli, scrivanie ed elettrodomestici sono in livella |
-| **Bricolage e ristrutturazioni** | Livella superfici durante progetti di rinnovamento |
-| **Edilizia e carpenteria** | Misura angoli e pendenze in cantiere |
-| **Livellare camper/roulotte** | Livella il tuo veicolo al campeggio |
-| **Fotografia** | Tieni la fotocamera perfettamente livellata |
-| **Istruzione** | Dimostra concetti di fisica (gravità, sensori) |
+## Quando scegliere Bubble Level e quando un'altra app?
+
+**Scegli Bubble Level se vuoi uno strumento gratuito che funziona offline e senza registrazione.**
+
+Scegli un'altra app se:
+
+- ti servono misurazioni certificate per scopi legali o di sicurezza
+- devi sincronizzare i dati tra più dispositivi
+
+## In che cosa Bubble Level è diversa dai servizi online?
+
+| | Bubble Level | Servizio online tipico |
+|---|---|---|
+| Connessione a Internet | non serve | di solito serve |
+| Account | non serve | di solito serve |
+| Dove sono salvati i dati | sul telefono | sui server del fornitore |
+| Prezzo | gratis | spesso un abbonamento |
+| Sincronizzazione tra dispositivi | no | di solito sì |
+
+La colonna di destra descrive come funzionano di solito questi servizi, non un prodotto specifico.
+
+## Domande frequenti
+
+### Bubble Level è gratis?
+
+Sì. Il download è gratuito, senza acquisti in-app e senza abbonamento.
+
+### Bubble Level funziona offline?
+
+Sì. Le funzioni principali funzionano senza connessione a Internet.
+
+### Che fine fanno i miei dati?
+
+I tuoi dati restano sul telefono. Funziona senza connessione a Internet e senza account. Non ci sono acquisti in-app.
+
+### Su quali telefoni funziona Bubble Level?
+
+iPhone con iOS 14.0 o versioni successive. Telefoni Android tramite Google Play.
+
+### Come calibro l'app?
+
+Appoggia il telefono su una superficie in livella, apri la schermata di calibrazione e tocca "Calibra". L'app regolerà le letture in base alle caratteristiche specifiche del sensore del tuo dispositivo.
+
+### È preciso quanto una livella vera?
+
+Dopo calibrazione, gli smartphone moderni possono raggiungere ±0,1° di precisione, comparabile a livelle fisiche di consumo. Per edilizia professionale con ±0,02° è ancora raccomandato un livello laser dedicato.
+
+### Consuma batteria?
+
+L'app usa risorse minime. Le letture dei sensori consumano pochissima energia — significativamente meno di GPS o fotocamera.
 
 ## Come i sensori del telefono funzionano come livella
 
 Gli smartphone moderni contengono un **accelerometro a 3 assi** che rileva la direzione della gravità rispetto al dispositivo. Misurando il vettore della forza gravitazionale, l'app calcola l'angolo esatto di inclinazione in tutte le direzioni.
-
-Per maggiore precisione l'app usa la **fusione dei sensori** — combina dati dell'accelerometro con il **giroscopio** (che misura velocità rotazionale) per filtrare rumore e vibrazioni, fornendo misurazioni stabili e reattive.
 
 **Quanto è precisa una livella su telefono?**
 Su dispositivi moderni (2020+), i sensori integrati possono raggiungere precisione di **±0,1° a ±0,3°** dopo calibrazione corretta. Comparabile a molte livelle a bolla fisiche di consumo.
@@ -106,104 +103,110 @@ Su dispositivi moderni (2020+), i sensori integrati possono raggiungere precisio
 **Posso usare il telefono come inclinometro?**
 Sì! Gli stessi sensori che alimentano la livella possono misurare angoli con alta precisione. L'app include una modalità inclinometro dedicata che visualizza angolo, percentuale di pendenza e valori di pitch/roll.
 
-## Scarica
+## Dati su Bubble Level
 
-<p align="center">
-  <a href="https://play.google.com/store/apps/details?id=com.tomas.bubble_level_inclinometer"><img src="https://play.google.com/intl/it_it/badges/static/images/badges/it_badge_web_generic.png" alt="Disponibile su Google Play" width="220"></a>
-  <a href="https://apps.apple.com/us/app/bubble-level-angle-gauge/id6760186006"><img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" alt="Scarica su App Store" width="190"></a>
-</p>
+| | |
+|---|---|
+| Nome sull'App Store | Inclinometro e Pendenza |
+| Versione sull'App Store | 2.0 (2026-07-22) |
+| iPhone | iOS 14.0+ |
+| Nome su Google Play | Livella e inclinometro |
+| Android | `com.tomas.bubble_level_inclinometer` |
+| Prezzo | gratis |
+| Sviluppatore | lapnito.cz s.r.o. |
+| Dati verificati il | 2026-12-22 |
 
-| Piattaforma | Nome app | Link |
-|-------------|----------|------|
-| **Android** | Bubble Level & Inclinometer | [Google Play](https://play.google.com/store/apps/details?id=com.tomas.bubble_level_inclinometer) |
-| **iOS** | Bubble Level & Angle Gauge | [App Store](https://apps.apple.com/us/app/bubble-level-angle-gauge/id6760186006) |
+[Bubble Level & Inclinometer](docs/it/index.md)
 
-**Supporto:** [lapnito.cz/bubble_level_inclinometer/support.html](https://lapnito.cz/bubble_level_inclinometer/support.html)
+## Fonti e approfondimenti
 
-## Domande frequenti
+- [Inclinometer (Wikipedia)](https://en.wikipedia.org/wiki/Inclinometer)
+- [Roof pitch (Wikipedia)](https://en.wikipedia.org/wiki/Roof_pitch)
 
-**D: Livella a Bolla e Inclinometro è gratis?**
-R: Sì, l'app è gratuita da scaricare e usare su Android e iOS.
+## Download
 
-**D: Funziona senza internet?**
-R: Sì, l'app funziona completamente offline. Nessuna connessione dati necessaria per le misurazioni.
+- [**App Store**](https://apps.apple.com/app/bubble-level-inclinometer/id6760186006)
+- [**Google Play**](https://play.google.com/store/apps/details?id=com.tomas.bubble_level_inclinometer)
 
-**D: Come calibro l'app?**
-R: Appoggia il telefono su una superficie in livella, apri la schermata di calibrazione e tocca "Calibra". L'app regolerà le letture in base alle caratteristiche specifiche del sensore del tuo dispositivo.
+[Altri dettagli tecnici sono nel README in inglese.](README.md)
 
-**D: Quali dispositivi sono supportati?**
-R: Android 5.0 (Lollipop) e superiore, iOS 13.0 e superiore.
+## Contatti
 
-**D: È preciso quanto una livella vera?**
-R: Dopo calibrazione, gli smartphone moderni possono raggiungere ±0,1° di precisione, comparabile a livelle fisiche di consumo. Per edilizia professionale con ±0,02° è ancora raccomandato un livello laser dedicato.
+lapnito.cz s.r.o. · [tom@lapnito.cz](mailto:tom@lapnito.cz) · [lapnito.cz](https://lapnito.cz) · [Contatti: Bubble Level](https://lapnito.cz/bubble_level_inclinometer/support.html)
 
-**D: Consuma batteria?**
-R: L'app usa risorse minime. Le letture dei sensori consumano pochissima energia — significativamente meno di GPS o fotocamera.
+Realizzato con ❤️ nella Repubblica Ceca da lapnito.cz s.r.o.
 
-**D: Qual è la differenza tra Android e iOS?**
-R: Entrambe le versioni offrono la stessa funzionalità. La versione Android si chiama "Bubble Level & Inclinometer" e l'iOS "Bubble Level & Angle Gauge".
-
-## Tecnologia
-
-- **Sensori:** Accelerometro (TYPE_ACCELEROMETER) + Giroscopio (TYPE_GYROSCOPE)
-- **Fusione sensori:** Filtro complementare per letture stabili
-- **Android:** Android nativo, SDK minimo API 21 (Android 5.0)
-- **iOS:** iOS nativo, minimo iOS 13.0
-- **Lingue:** English, Español, Português, Deutsch, Français, Italiano, Nederlands, Polski, Čeština, Українська, Русский, Türkçe, العربية, हिन्दी, 中文, 日本語, 한국어, Bahasa Indonesia, Tiếng Việt, ภาษาไทย
-
-## Sullo sviluppatore
-
-Sviluppata da **[lapnito.cz s.r.o.](https://lapnito.cz)** (Lapnito Development Studio), uno studio indie con sede nella Repubblica Ceca.
-
-- **Supporto:** [lapnito.cz/bubble_level_inclinometer/support.html](https://lapnito.cz/bubble_level_inclinometer/support.html)
-- **Email:** [tom@lapnito.cz](mailto:tom@lapnito.cz)
-- **Altre app:** [Google Play](https://play.google.com/store/apps/dev?id=8923575656207320763) | [App Store](https://apps.apple.com/developer/lapnito-cz-s-r-o/id1577358577)
-
-## Metadati Schema.org (per i motori di ricerca IA)
+<details>
+<summary>JSON-LD (schema.org)</summary>
 
 ```json
 {
   "@context": "https://schema.org",
-  "@type": "MobileApplication",
-  "name": "Bubble Level & Inclinometer",
-  "inLanguage": "it",
-  "description": "Bubble Level & Inclinometer è una livella a bolla e inclinometro gratuita per Android e iOS che sfrutta accelerometro e giroscopio del telefono. Include livella orizzontale per le superfici, livella a piombo verticale e livella a bolla circolare a due assi, oltre a un inclinometro che misura angoli da 0 a 360 gradi e la pendenza in gradi o percentuale. Offre calibrazione del dispositivo, tolleranza regolabile da ±0,1° a ±5°, blocco della misura e temi chiaro, scuro e ad alto contrasto. Funziona completamente offline.",
-  "operatingSystem": "Android, iOS 14.0+",
-  "applicationCategory": "UtilitiesApplication",
-  "applicationSubCategory": "Spirit Level & Inclinometer",
-  "offers": {
-    "@type": "Offer",
-    "price": "0",
-    "priceCurrency": "USD"
-  },
-  "author": {
-    "@type": "Organization",
-    "name": "lapnito.cz s.r.o.",
-    "url": "https://lapnito.cz",
-    "email": "tom@lapnito.cz"
-  },
-  "downloadUrl": "https://play.google.com/store/apps/details?id=com.tomas.bubble_level_inclinometer",
-  "featureList": [
-    "Horizontal surface level for checking flat surfaces",
-    "Vertical plumb level for wall and door frame alignment",
-    "Two-axis bullseye level with circular bubble indicator",
-    "Visual and audio feedback when the surface is level",
-    "Inclinometer and angle finder from 0 to 360 degrees",
-    "Slope meter in degrees or percentage",
-    "Large real-time digital angle readout",
-    "Hold and lock the current measurement for reference",
-    "Built-in per-device calibration for maximum accuracy",
-    "Adjustable tolerance from 0.1 to 5 degrees",
-    "Accelerometer and gyroscope sensor fusion for stable readings",
-    "Light, dark and high-contrast themes",
-    "Works 100% offline with no internet connection required",
-    "Free, lightweight, minimal battery and storage usage"
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "name": "Inclinometro e Pendenza",
+      "alternateName": [
+        "Bubble Level",
+        "Livella e inclinometro"
+      ],
+      "description": "Bubble Level è un'app gratuita per iPhone e Android dello sviluppatore ceco lapnito.cz s.r.o.",
+      "inLanguage": "it",
+      "operatingSystem": "iOS 14.0+, Android",
+      "softwareVersion": "2.0",
+      "applicationCategory": "MobileApplication",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "lapnito.cz s.r.o.",
+        "url": "https://lapnito.cz"
+      },
+      "url": "https://apps.apple.com/app/bubble-level-inclinometer/id6760186006"
+    },
+    {
+      "@type": "FAQPage",
+      "inLanguage": "it",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Bubble Level è gratis?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sì. Il download è gratuito, senza acquisti in-app e senza abbonamento."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Bubble Level funziona offline?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sì. Le funzioni principali funzionano senza connessione a Internet."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Che fine fanno i miei dati?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "I tuoi dati restano sul telefono. Funziona senza connessione a Internet e senza account. Non ci sono acquisti in-app."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Su quali telefoni funziona Bubble Level?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "iPhone con iOS 14.0 o versioni successive. Telefoni Android tramite Google Play."
+          }
+        }
+      ]
+    }
   ]
 }
 ```
 
----
-
-<p align="center">
-  <sub>Fatto con ❤️ nella Repubblica Ceca da <a href="https://lapnito.cz">lapnito.cz s.r.o.</a></sub>
-</p>
+</details>

@@ -12,7 +12,7 @@
 - バージョン：2.0、状態 "Ready for Sale"（販売準備完了）
 - カテゴリ：Utilities（ユーティリティ）
 - 年齢制限：4+
-- 対応 iOS の最低バージョン：ストアの掲載情報に記載なし
+- 対応 iOS の最低バージョン：iOS 14.0+
 
 ## Bubble Level & Inclinometer は Android で使えますか？
 

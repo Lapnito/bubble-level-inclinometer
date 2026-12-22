@@ -35,7 +35,7 @@ Nein. Die Vorgaben, etwa ADA-Rampe 1:12 und Treppe 35 Grad, liefern einen Zielwe
 
 ## Was lassen die Quellen offen?
 
-- Die Mindestversionen von iOS und Android sind im Store-Eintrag nicht angegeben.
+- Mindestversion von Android: im Store-Eintrag nicht angegeben
 - Die Downloadgröße ist im Store-Eintrag nicht angegeben.
 - Die Zahl der Sprachen der Oberfläche ist im Store-Eintrag nicht angegeben.
 

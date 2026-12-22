@@ -16,7 +16,7 @@ Bubble Level & Inclinometer adalah aplikasi waterpas dan inklinometer untuk iPho
 | Versi saat ini, App Store | 2.0 | Listing App Store |
 | Versi saat ini, Google Play | 2.0 (nama rilis 2.0.0) | Halaman publik Google Play, listing Google Play |
 | Terakhir diperbarui di Google Play | "Jul 31, 2026" | Halaman publik Google Play |
-| OS minimum | tidak disebutkan di listing toko | Listing App Store, halaman publik Google Play |
+| OS minimum | iOS 14.0+ | Listing App Store, halaman publik Google Play |
 | Ukuran unduhan | tidak disebutkan di listing toko | Halaman publik Google Play |
 | Harga | Gratis | Listing App Store |
 | Pembelian dalam aplikasi | Tidak ada di kedua toko | Listing App Store, halaman publik Google Play |

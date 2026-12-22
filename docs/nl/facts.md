@@ -16,7 +16,7 @@ Bubble Level & Inclinometer is een waterpas- en hellingmeter-app voor iPhone en 
 | Huidige versie, App Store | 2.0 | App Store-vermelding |
 | Huidige versie, Google Play | 2.0 (releasenaam 2.0.0) | Openbare Google Play-pagina, Google Play-vermelding |
 | Laatst bijgewerkt in Google Play | "Jul 31, 2026" | Openbare Google Play-pagina |
-| Minimaal besturingssysteem | niet vermeld in de store-vermelding | App Store-vermelding, openbare Google Play-pagina |
+| Minimaal besturingssysteem | iOS 14.0+ | App Store-vermelding, openbare Google Play-pagina |
 | Downloadgrootte | niet vermeld in de store-vermelding | Openbare Google Play-pagina |
 | Prijs | Gratis | App Store-vermelding |
 | In-app-aankopen | Geen, in geen van beide stores | App Store-vermelding, openbare Google Play-pagina |

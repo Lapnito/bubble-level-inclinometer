@@ -12,7 +12,7 @@ Sì. L'app è sull'App Store con il nome "Bubble Level & Inclinometer".
 - Versione: 2.0, stato "Ready for Sale" (pronta per la vendita)
 - Categoria: Utilities (Utility)
 - Classificazione per età: 4+
-- Versione minima di iOS: non indicata nella scheda dello store
+- Versione minima di iOS: iOS 14.0+
 
 ## Bubble Level & Inclinometer è disponibile per Android?
 

@@ -35,7 +35,7 @@ Nie. Gotowe ustawienia, takie jak rampa ADA 1:12 i schody 35 stopni, dają warto
 
 ## Czego źródła nie podają?
 
-- Minimalne wersje iOS i Androida nie są podane w opisie w sklepie.
+- Minimalna wersja Androida: nie podano w opisie w sklepie
 - Rozmiar pobierania nie jest podany w opisie w sklepie.
 - Liczba języków interfejsu nie jest podana w opisie w sklepie.
 

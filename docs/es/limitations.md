@@ -35,7 +35,7 @@ No. Las pendientes predefinidas, como rampa ADA 1:12 y escaleras 35 grados, dan 
 
 ## ¿Qué dejan sin indicar las fuentes?
 
-- Las versiones mínimas de iOS y Android no se indican en la ficha de la tienda.
+- Versión mínima de Android: la ficha de la tienda no la indica
 - El tamaño de descarga no se indica en la ficha de la tienda.
 - El número de idiomas de la interfaz no se indica en la ficha de la tienda.
 

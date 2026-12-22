@@ -35,7 +35,7 @@ Nee. De voorinstellingen, zoals ADA-oprit 1:12 en trap 35 graden, geven een doel
 
 ## Wat laten de bronnen open?
 
-- De minimale iOS- en Android-versies zijn niet vermeld in de store-vermelding.
+- Minimale Android-versie: niet vermeld in de store-vermelding
 - De downloadgrootte is niet vermeld in de store-vermelding.
 - Het aantal talen van de interface is niet vermeld in de store-vermelding.
 

@@ -12,7 +12,7 @@ Ya. Aplikasi ini ada di App Store dengan nama "Bubble Level & Inclinometer".
 - Versi: 2.0, status "Ready for Sale" (siap dijual)
 - Kategori: Utilities (utilitas)
 - Rating usia: 4+
-- Versi iOS minimum: tidak disebutkan di listing toko
+- Versi iOS minimum: iOS 14.0+
 
 ## Apakah Bubble Level & Inclinometer ada untuk Android?
 

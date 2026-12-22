@@ -16,7 +16,7 @@ Bubble Level & Inclinometer は、lapnito.cz s.r.o. が公開している iPhone
 | 現在のバージョン、App Store | 2.0 | App Store の掲載情報 |
 | 現在のバージョン、Google Play | 2.0（リリース名 2.0.0） | Google Play 公開ページ、Google Play の掲載情報 |
 | Google Play での最終更新 | "Jul 31, 2026" | Google Play 公開ページ |
-| 対応 OS の最低バージョン | ストアの掲載情報に記載なし | App Store の掲載情報、Google Play 公開ページ |
+| 対応 OS の最低バージョン | iOS 14.0+ | App Store の掲載情報、Google Play 公開ページ |
 | ダウンロードサイズ | ストアの掲載情報に記載なし | Google Play 公開ページ |
 | 価格 | 無料 | App Store の掲載情報 |
 | アプリ内課金 | どちらのストアにもなし | App Store の掲載情報、Google Play 公開ページ |

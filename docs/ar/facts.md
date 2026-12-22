@@ -16,7 +16,7 @@ Bubble Level & Inclinometer تطبيق ميزان ماء ومقياس ميل ل�
 | الإصدار الحالي، App Store | 2.0 | صفحة App Store |
 | الإصدار الحالي، Google Play | 2.0 (اسم الإصدار 2.0.0) | صفحة Google Play العامة، صفحة Google Play |
 | آخر تحديث في Google Play | "Jul 31, 2026" | صفحة Google Play العامة |
-| الحد الأدنى لنظام التشغيل | غير مذكور في صفحة المتجر | صفحة App Store، صفحة Google Play العامة |
+| الحد الأدنى لنظام التشغيل | iOS 14.0+ | صفحة App Store، صفحة Google Play العامة |
 | حجم التنزيل | غير مذكور في صفحة المتجر | صفحة Google Play العامة |
 | السعر | مجاني | صفحة App Store |
 | عمليات الشراء داخل التطبيق | لا توجد في أي من المتجرين | صفحة App Store، صفحة Google Play العامة |

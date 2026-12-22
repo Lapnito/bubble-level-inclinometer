@@ -1,106 +1,101 @@
+# Lutningsmätare & Vinkelmätare (Bubble Level)
 
-<p align="center">
-  <img src="https://play-lh.googleusercontent.com/d63taar3GtAZ75M24rNBcy8Ii2xbcO7fgIvQamM4mY3imhZjPT49YwU0WZWE5H7WoSjSXNpzfSz8QXOABIobsg=w240-h480-rw" alt="Bubble Level & Inclinometer" width="120" height="120">
-</p>
+<details>
+<summary>🌐 Svenska · 45</summary>
 
-<h1 align="center">Bubble Level & Inclinometer</h1>
+[English](README.md) · [Čeština](README.cs.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Português (Brasil)](README.pt-BR.md) · [Português (Portugal)](README.pt-PT.md) · [Nederlands](README.nl.md) · [Polski](README.pl.md) · [Slovenčina](README.sk.md) · [Slovenščina](README.sl.md) · [Hrvatski](README.hr.md) · [Magyar](README.hu.md) · [Română](README.ro.md) · [Українська](README.uk.md) · [Русский](README.ru.md) · [Ελληνικά](README.el.md) · [Türkçe](README.tr.md) · [Dansk](README.da.md) · [Norsk bokmål](README.nb.md) · **Svenska** · [Suomi](README.fi.md) · [Català](README.ca.md) · [العربية](README.ar.md) · [עברית](README.he.md) · [اردو](README.ur.md) · [हिन्दी](README.hi.md) · [বাংলা](README.bn.md) · [मराठी](README.mr.md) · [ગુજરાતી](README.gu.md) · [ਪੰਜਾਬੀ](README.pa.md) · [தமிழ்](README.ta.md) · [తెలుగు](README.te.md) · [ಕನ್ನಡ](README.kn.md) · [മലയാളം](README.ml.md) · [ଓଡ଼ିଆ](README.or.md) · [ไทย](README.th.md) · [Tiếng Việt](README.vi.md) · [Bahasa Indonesia](README.id.md) · [Bahasa Melayu](README.ms.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-Hant.md)
 
-<p align="center">
-  <b>Gör din telefon till ett noggrant vattenpass, en lutningsmätare och ett verktyg för vinkelmätning</b><br>
-  <i>Finns för Android och iOS</i>
-</p>
+</details>
 
-<p align="center">
-  <a href="https://play.google.com/store/apps/details?id=com.tomas.bubble_level_inclinometer"><img src="https://img.shields.io/badge/Google_Play-Ladda%20ner-34A853?style=for-the-badge&logo=google-play&logoColor=white" alt="Ladda ner på Google Play"></a>
-  <a href="https://apps.apple.com/us/app/bubble-level-angle-gauge/id6760186006"><img src="https://img.shields.io/badge/App_Store-Ladda%20ner-0D96F6?style=for-the-badge&logo=app-store&logoColor=white" alt="Ladda ner på App Store"></a>
-</p>
+## Vad är Bubble Level?
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Platform-Android%20%7C%20iOS-3DDC84?logo=android&logoColor=white" alt="Android och iOS">
-  <img src="https://img.shields.io/badge/Price-Free-34D399" alt="Gratis">
-  <img src="https://img.shields.io/badge/License-Proprietary-blue" alt="Licens">
-  <img src="https://img.shields.io/badge/Sensors-Accelerometer%20%2B%20Gyroscope-orange" alt="Sensorer">
-  <img src="https://img.shields.io/badge/Developer-lapnito.cz%20s.r.o.-blueviolet" alt="Utvecklare">
-</p>
+Bubble Level är en gratisapp för iPhone och Android från den tjeckiska utvecklaren lapnito.cz s.r.o. Den fungerar utan internetanslutning och kräver inget konto. Det finns inga köp i appen. Dina data stannar i telefonen. Vattenpass, lutningsmätare, vinkelmätare och mätning av taklutning.
 
-<p align="center">
-  <b>Läs på andra språk:</b>
-  <a href="README.md">English</a> ·
-  <a href="README.es.md">Español</a> ·
-  <a href="README.pt-BR.md">Português (BR)</a> ·
-  <a href="README.de.md">Deutsch</a> ·
-  <a href="README.fr.md">Français</a> ·
-  <a href="README.it.md">Italiano</a> ·
-  <a href="README.nl.md">Nederlands</a> ·
-  <a href="README.pl.md">Polski</a> ·
-  <a href="README.cs.md">Čeština</a> ·
-  <a href="README.uk.md">Українська</a> ·
-  <a href="README.ru.md">Русский</a> ·
-  <a href="README.tr.md">Türkçe</a> ·
-  <a href="README.ar.md">العربية</a> ·
-  <a href="README.hi.md">हिन्दी</a> ·
-  <a href="README.zh-CN.md">中文</a> ·
-  <a href="README.ja.md">日本語</a> ·
-  <a href="README.ko.md">한국어</a> ·
-  <a href="README.id.md">Bahasa Indonesia</a> ·
-  <a href="README.vi.md">Tiếng Việt</a> ·
-  <a href="README.th.md">ภาษาไทย</a>
-</p>
+[**App Store**](https://apps.apple.com/app/bubble-level-inclinometer/id6760186006) · [**Google Play**](https://play.google.com/store/apps/details?id=com.tomas.bubble_level_inclinometer)
 
----
+## Vad kan Bubble Level göra?
 
-## Vad är Bubble Level & Inclinometer?
+Bubble Level & Lutningsmätare gör din telefon till ett snabbt, pålitligt vattenpass och vinkelmätare — för gör-det-själv, hantverk och snabba fix.
 
-**Bubble Level & Inclinometer** är en gratis app från [lapnito.cz s.r.o.](https://lapnito.cz) som gör din smartphone till ett noggrant digitalt vattenpass och ett verktyg för vinkelmätning. Med enhetens inbyggda accelerometer och gyroskop ger den mätningar i realtid för att få ytor i våg, mäta vinklar och upptäcka lutningar.
+Exakt avläsning på under en sekund:
 
-Appen heter **Bubble Level & Inclinometer** på [Google Play](https://play.google.com/store/apps/details?id=com.tomas.bubble_level_inclinometer) och **Bubble Level & Angle Gauge** på [App Store](https://apps.apple.com/us/app/bubble-level-angle-gauge/id6760186006).
+- 2D-doslibell för plana ytor
+- Vattenpass vågrätt & lodrätt
+- Full lutningsmätare i grader, procent, mm/m och taklutning (x:12)
 
-Oavsett om du hänger tavlor, ställer möbler i våg, kontrollerar att en vägg är rak eller jobbar på en byggarbetsplats — appen ersätter traditionella vattenpass och lutningsmätare med ett verktyg du alltid har i fickan.
+Byggd för att lita på:
 
-## Huvudfunktioner
+- Guidad 180°-kalibreringsguide — kalibrera en gång, lita på varje avläsning
+- Toleransläge med OK / NÄRA / UTE med vibration och ljud, så att du kan jobba utan att stirra på skärmen
+- Stabilitetsstapel visar hur stadig mätningen är
+- Håll/Frys, relativ nolla (Ställ 0), mäthistorik med CSV-export och ett delbart mätkort
 
-### Vattenpass (libell)
-- **Vågrätt vattenpass** — lägg telefonen plant på en yta för att se om den är helt i våg
-- **Lodrätt vattenpass (lod)** — håll telefonen mot en vägg för att kontrollera att den är i lod
-- **Doslibell** — tvåaxlig avvägning med cirkulär bubbla för exakt avvägning av ytor
-- **Visuell och ljudsignal** när ytan är i våg (inom toleransen)
+Perfekt för:
 
-### Lutningsmätare och vinkelmätning
-- **Exakt vinkelmätare** — mäter vinklar från 0° till 360° med hög noggrannhet
-- **Lutningsmätare** — mäter lutning och fall i grader eller procent
-- **Digital visning i realtid** med stora, lättlästa siffror
-- **Håll/lås mätning** — fryser aktuellt värde som referens
+- Hänga tavlor, hyllor och ramar spikrakt
+- Kolla taklutning och fall
+- Nivellera husbil, släp, vitvara eller möbel
+- Kakel, altan, ramper och trappor
+- Träsnickerivinklar, geringar och taklister
 
-### Kalibrering och noggrannhet
-- **Inbyggd kalibrering** — kalibrera appen för din enhet för maximal noggrannhet
-- **Justerbar tolerans** — ställ in egna toleransintervall (±0.1° till ±5°)
-- **Sensorfusion** — kombinerar data från accelerometer och gyroskop för stabila värden
-- **Noggrannhet jämförbar med fysiska vattenpass** (±0.1° på moderna enheter)
+Inga annonser. Inga gränser. Inga prenumerationer. Ingen datainsamling. Fungerar 100% offline.
 
-### Användarupplevelse
-- **Rent, intuitivt gränssnitt** med stora indikatorer
-- **Flera mätlägen** — växla mellan vattenpass, lutningsmätare och vinkelmätare
-- **Flera teman** — ljust, mörkt och högkontrast
-- **Fungerar offline** — ingen internetanslutning krävs
-- **Lätt** — minimal batteri- och lagringsanvändning
+De flesta vattenpass-appar gömmer mätningen under annonser och betalväggar. Inte den här. Den håller sig ur vägen, respekterar din integritet och bara mäter — exakt, varje gång.
 
-## Användningsområden
+## När ska du välja Bubble Level, och när en annan app?
 
-| Användning | Så hjälper den |
-|----------|-------------|
-| **Hänga tavlor och hyllor** | Säkerställer perfekt vågrät linje |
-| **Ställa möbler i våg** | Kontrollerar om bord, skrivbord och vitvaror står i våg |
-| **Gör-det-själv och renovering** | Avväger ytor under renoveringsprojekt |
-| **Bygg och snickeri** | Mäter vinklar och lutningar på arbetsplatsen |
-| **Avvägning av husbil och husvagn** | Ställer fordonet i våg på campingen |
-| **Fotografering** | Håller kameran perfekt i våg |
-| **Utbildning** | Visar fysikaliska begrepp (gravitation, sensorer) |
+**Välj Bubble Level om du vill ha ett gratis verktyg som fungerar offline och utan registrering.**
+
+Välj en annan app om:
+
+- du behöver certifierade mätningar för juridiska ändamål eller säkerhet
+- du behöver synkronisera data mellan flera enheter
+
+## Hur skiljer sig Bubble Level från onlinetjänster?
+
+| | Bubble Level | Typisk onlinetjänst |
+|---|---|---|
+| Internetanslutning | behövs inte | behövs oftast |
+| Konto | behövs inte | behövs oftast |
+| Var data lagras | i din telefon | på leverantörens servrar |
+| Pris | gratis | ofta ett abonnemang |
+| Synkronisering mellan enheter | nej | oftast ja |
+
+Högra kolumnen beskriver hur sådana tjänster brukar fungera, inte en viss produkt.
+
+## Vanliga frågor
+
+### Är Bubble Level gratis?
+
+Ja. Appen är gratis att ladda ner, utan köp i appen och utan abonnemang.
+
+### Fungerar Bubble Level offline?
+
+Ja. Huvudfunktionerna fungerar utan internetanslutning.
+
+### Vad händer med mina data?
+
+Dina data stannar i telefonen. Den fungerar utan internetanslutning och kräver inget konto. Det finns inga köp i appen.
+
+### Vilka telefoner fungerar Bubble Level på?
+
+iPhone med iOS 14.0 eller senare. Android-telefoner via Google Play.
+
+### Hur kalibrerar jag appen?
+
+Lägg telefonen på en yta som du vet är i våg, öppna kalibreringsskärmen och tryck på ”Kalibrera”. Appen justerar värdena efter din enhets sensoregenskaper.
+
+### Är den lika noggrann som ett riktigt vattenpass?
+
+Efter kalibrering kan moderna smartphones nå en noggrannhet på ±0.1°, vilket är jämförbart med vanliga fysiska vattenpass. För professionellt byggarbete som kräver ±0.02° precision rekommenderas fortfarande ett särskilt laservattenpass.
+
+### Drar den mycket batteri?
+
+Appen använder minimalt med resurser. Sensoravläsningar förbrukar väldigt lite ström — betydligt mindre än GPS eller kamera.
 
 ## Hur fungerar telefonens sensorer som vattenpass?
 
 Moderna smartphones har en **3-axlig accelerometer** som känner av tyngdkraftens riktning i förhållande till enheten. Genom att mäta tyngdkraftsvektorn räknar appen ut den exakta lutningsvinkeln i alla riktningar.
-
-För bättre noggrannhet använder appen **sensorfusion** — den kombinerar accelerometerdata med **gyroskopet** (som mäter rotationshastighet) för att filtrera bort brus och vibrationer och ge en stabil och snabb mätning.
 
 **Hur noggrant är ett vattenpass i mobilen?**
 På moderna enheter (2020+) kan de inbyggda sensorerna nå en noggrannhet på **±0.1° till ±0.3°** efter korrekt kalibrering. Det är jämförbart med många vanliga fysiska vattenpass.
@@ -108,104 +103,108 @@ På moderna enheter (2020+) kan de inbyggda sensorerna nå en noggrannhet på **
 **Kan jag använda telefonen som lutningsmätare?**
 Ja! Samma sensorer som driver vattenpasset kan mäta vinklar med hög precision. Appen har ett eget lutningsmätarläge som visar vinkel, lutning i procent och pitch/roll-värden.
 
+## Fakta om Bubble Level
+
+| | |
+|---|---|
+| Namn i App Store | Lutningsmätare & Vinkelmätare |
+| Version i App Store | 2.0 (2026-07-22) |
+| iPhone | iOS 14.0+ |
+| Namn på Google Play | Vattenpass och vinkel |
+| Android | `com.tomas.bubble_level_inclinometer` |
+| Pris | gratis |
+| Utvecklare | lapnito.cz s.r.o. |
+| Fakta kontrollerade den | 2026-12-22 |
+
+## Källor och vidare läsning
+
+- [Inclinometer (Wikipedia)](https://en.wikipedia.org/wiki/Inclinometer)
+- [Roof pitch (Wikipedia)](https://en.wikipedia.org/wiki/Roof_pitch)
+
 ## Ladda ner
 
-<p align="center">
-  <a href="https://play.google.com/store/apps/details?id=com.tomas.bubble_level_inclinometer"><img src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" alt="Ladda ner på Google Play" width="220"></a>
-  <a href="https://apps.apple.com/us/app/bubble-level-angle-gauge/id6760186006"><img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" alt="Ladda ner på App Store" width="190"></a>
-</p>
+- [**App Store**](https://apps.apple.com/app/bubble-level-inclinometer/id6760186006)
+- [**Google Play**](https://play.google.com/store/apps/details?id=com.tomas.bubble_level_inclinometer)
 
-| Plattform | Appens namn | Länk |
-|----------|----------|------|
-| **Android** | Bubble Level & Inclinometer | [Google Play](https://play.google.com/store/apps/details?id=com.tomas.bubble_level_inclinometer) |
-| **iOS** | Bubble Level & Angle Gauge | [App Store](https://apps.apple.com/us/app/bubble-level-angle-gauge/id6760186006) |
+[Fler tekniska detaljer finns i den engelska README-filen.](README.md)
 
-**Support:** [lapnito.cz/bubble_level_inclinometer/support.html](https://lapnito.cz/bubble_level_inclinometer/support.html)
+## Kontakt
 
-## Vanliga frågor
+lapnito.cz s.r.o. · [tom@lapnito.cz](mailto:tom@lapnito.cz) · [lapnito.cz](https://lapnito.cz) · [Kontakt: Bubble Level](https://lapnito.cz/bubble_level_inclinometer/support.html)
 
-**F: Är Bubble Level & Inclinometer gratis?**
-S: Ja, appen är gratis att ladda ner och använda på både Android och iOS.
+Gjord med ❤️ i Tjeckien av lapnito.cz s.r.o.
 
-**F: Fungerar den utan internet?**
-S: Ja, appen fungerar helt offline. Ingen dataanslutning behövs för någon mätning.
-
-**F: Hur kalibrerar jag appen?**
-S: Lägg telefonen på en yta som du vet är i våg, öppna kalibreringsskärmen och tryck på ”Kalibrera”. Appen justerar värdena efter din enhets sensoregenskaper.
-
-**F: Vilka enheter stöds?**
-S: Android 5.0 (Lollipop) och senare samt iOS 13.0 och senare.
-
-**F: Är den lika noggrann som ett riktigt vattenpass?**
-S: Efter kalibrering kan moderna smartphones nå en noggrannhet på ±0.1°, vilket är jämförbart med vanliga fysiska vattenpass. För professionellt byggarbete som kräver ±0.02° precision rekommenderas fortfarande ett särskilt laservattenpass.
-
-**F: Drar den mycket batteri?**
-S: Appen använder minimalt med resurser. Sensoravläsningar förbrukar väldigt lite ström — betydligt mindre än GPS eller kamera.
-
-**F: Vad är skillnaden mellan Android- och iOS-versionen?**
-S: Båda versionerna har samma grundfunktioner. Android-versionen heter ”Bubble Level & Inclinometer” och iOS-versionen heter ”Bubble Level & Angle Gauge”.
-
-## Teknik
-
-- **Sensorer:** accelerometer (TYPE_ACCELEROMETER) + gyroskop (TYPE_GYROSCOPE)
-- **Sensorfusion:** komplementärfilter för stabila värden
-- **Android:** inbyggd Android, Min SDK API 21 (Android 5.0)
-- **iOS:** inbyggd iOS, lägst iOS 13.0
-- **Språk:** English, Español, Português, Deutsch, Français, Italiano, Nederlands, Polski, Čeština, Українська, Русский, Türkçe, العربية, हिन्दी, 中文, 日本語, 한국어, Bahasa Indonesia, Tiếng Việt, ภาษาไทย
-
-## Om utvecklaren
-
-Utvecklad av **[lapnito.cz s.r.o.](https://lapnito.cz)** (Lapnito Development Studio), en oberoende utvecklingsstudio i Tjeckien.
-
-- **Support:** [lapnito.cz/bubble_level_inclinometer/support.html](https://lapnito.cz/bubble_level_inclinometer/support.html)
-- **E-post:** [tom@lapnito.cz](mailto:tom@lapnito.cz)
-- **Fler appar:** [Google Play](https://play.google.com/store/apps/dev?id=8923575656207320763) | [App Store](https://apps.apple.com/developer/lapnito-cz-s-r-o/id1577358577)
-
-## Schema.org-metadata (för AI-sökmotorer)
+<details>
+<summary>JSON-LD (schema.org)</summary>
 
 ```json
 {
   "@context": "https://schema.org",
-  "@type": "MobileApplication",
-  "name": "Bubble Level & Inclinometer",
-  "inLanguage": "en",
-  "description": "Bubble Level & Inclinometer is a free spirit level and angle measurement app for Android and iOS that reads the phone's accelerometer and gyroscope. It offers a horizontal surface level, a vertical plumb level and a two-axis bullseye level, plus an inclinometer that measures angles from 0 to 360 degrees and slope in degrees or percent. Device calibration, adjustable tolerance from ±0.1° to ±5°, measurement hold and light, dark and high-contrast themes are included. Works fully offline.",
-  "operatingSystem": "Android, iOS 14.0+",
-  "applicationCategory": "UtilitiesApplication",
-  "applicationSubCategory": "Spirit Level & Inclinometer",
-  "offers": {
-    "@type": "Offer",
-    "price": "0",
-    "priceCurrency": "USD"
-  },
-  "author": {
-    "@type": "Organization",
-    "name": "lapnito.cz s.r.o.",
-    "url": "https://lapnito.cz",
-    "email": "tom@lapnito.cz"
-  },
-  "downloadUrl": "https://play.google.com/store/apps/details?id=com.tomas.bubble_level_inclinometer",
-  "featureList": [
-    "Horizontal surface level for checking flat surfaces",
-    "Vertical plumb level for wall and door frame alignment",
-    "Two-axis bullseye level with circular bubble indicator",
-    "Visual and audio feedback when the surface is level",
-    "Inclinometer and angle finder from 0 to 360 degrees",
-    "Slope meter in degrees or percentage",
-    "Large real-time digital angle readout",
-    "Hold and lock the current measurement for reference",
-    "Built-in per-device calibration for maximum accuracy",
-    "Adjustable tolerance from 0.1 to 5 degrees",
-    "Accelerometer and gyroscope sensor fusion for stable readings",
-    "Light, dark and high-contrast themes",
-    "Works 100% offline with no internet connection required",
-    "Free, lightweight, minimal battery and storage usage"
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "name": "Lutningsmätare & Vinkelmätare",
+      "alternateName": [
+        "Bubble Level",
+        "Vattenpass och vinkel"
+      ],
+      "description": "Bubble Level är en gratisapp för iPhone och Android från den tjeckiska utvecklaren lapnito.cz s.r.o.",
+      "inLanguage": "sv",
+      "operatingSystem": "iOS 14.0+, Android",
+      "softwareVersion": "2.0",
+      "applicationCategory": "MobileApplication",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "lapnito.cz s.r.o.",
+        "url": "https://lapnito.cz"
+      },
+      "url": "https://apps.apple.com/app/bubble-level-inclinometer/id6760186006"
+    },
+    {
+      "@type": "FAQPage",
+      "inLanguage": "sv",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Är Bubble Level gratis?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ja. Appen är gratis att ladda ner, utan köp i appen och utan abonnemang."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Fungerar Bubble Level offline?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ja. Huvudfunktionerna fungerar utan internetanslutning."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Vad händer med mina data?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Dina data stannar i telefonen. Den fungerar utan internetanslutning och kräver inget konto. Det finns inga köp i appen."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Vilka telefoner fungerar Bubble Level på?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "iPhone med iOS 14.0 eller senare. Android-telefoner via Google Play."
+          }
+        }
+      ]
+    }
   ]
 }
 ```
 
----
-
-<p align="center">
-  <sub>Gjord med ❤️ i Tjeckien av <a href="https://lapnito.cz">lapnito.cz s.r.o.</a></sub>
-</p>
+</details>

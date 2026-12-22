@@ -35,7 +35,7 @@ No. Le preimpostazioni, come rampa ADA 1:12 e scale 35 gradi, danno un obiettivo
 
 ## Cosa non indicano le fonti?
 
-- Le versioni minime di iOS e Android non sono indicate nella scheda dello store.
+- Versione minima di Android: non indicata nella scheda dello store
 - La dimensione del download non è indicata nella scheda dello store.
 - Il numero di lingue dell'interfaccia non è indicato nella scheda dello store.
 

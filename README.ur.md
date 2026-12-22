@@ -1,105 +1,96 @@
-<p align="center">
-  <img src="https://play-lh.googleusercontent.com/d63taar3GtAZ75M24rNBcy8Ii2xbcO7fgIvQamM4mY3imhZjPT49YwU0WZWE5H7WoSjSXNpzfSz8QXOABIobsg=w240-h480-rw" alt="Bubble Level & Inclinometer" width="120" height="120">
-</p>
+# Inclinometer: زاویہ و لیول (Bubble Level)
 
-<h1 align="center">Bubble Level & Inclinometer</h1>
+<details>
+<summary>🌐 اردو · 45</summary>
 
-<p align="center">
-  <b>اپنے فون کو ایک درست اسپرٹ لیول، انکلائنومیٹر اور زاویہ ناپنے کے آلے میں بدلیں</b><br>
-  <i>Android اور iOS پر دستیاب</i>
-</p>
+[English](README.md) · [Čeština](README.cs.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Português (Brasil)](README.pt-BR.md) · [Português (Portugal)](README.pt-PT.md) · [Nederlands](README.nl.md) · [Polski](README.pl.md) · [Slovenčina](README.sk.md) · [Slovenščina](README.sl.md) · [Hrvatski](README.hr.md) · [Magyar](README.hu.md) · [Română](README.ro.md) · [Українська](README.uk.md) · [Русский](README.ru.md) · [Ελληνικά](README.el.md) · [Türkçe](README.tr.md) · [Dansk](README.da.md) · [Norsk bokmål](README.nb.md) · [Svenska](README.sv.md) · [Suomi](README.fi.md) · [Català](README.ca.md) · [العربية](README.ar.md) · [עברית](README.he.md) · **اردو** · [हिन्दी](README.hi.md) · [বাংলা](README.bn.md) · [मराठी](README.mr.md) · [ગુજરાતી](README.gu.md) · [ਪੰਜਾਬੀ](README.pa.md) · [தமிழ்](README.ta.md) · [తెలుగు](README.te.md) · [ಕನ್ನಡ](README.kn.md) · [മലയാളം](README.ml.md) · [ଓଡ଼ିଆ](README.or.md) · [ไทย](README.th.md) · [Tiếng Việt](README.vi.md) · [Bahasa Indonesia](README.id.md) · [Bahasa Melayu](README.ms.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-Hant.md)
 
-<p align="center">
-  <a href="https://play.google.com/store/apps/details?id=com.tomas.bubble_level_inclinometer"><img src="https://img.shields.io/badge/Google_Play-Download-34A853?style=for-the-badge&logo=google-play&logoColor=white" alt="Google Play سے ڈاؤن لوڈ کریں"></a>
-  <a href="https://apps.apple.com/us/app/bubble-level-angle-gauge/id6760186006"><img src="https://img.shields.io/badge/App_Store-Download-0D96F6?style=for-the-badge&logo=app-store&logoColor=white" alt="App Store سے ڈاؤن لوڈ کریں"></a>
-</p>
+</details>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Platform-Android%20%7C%20iOS-3DDC84?logo=android&logoColor=white" alt="Android اور iOS">
-  <img src="https://img.shields.io/badge/Price-Free-34D399" alt="مفت">
-  <img src="https://img.shields.io/badge/License-Proprietary-blue" alt="لائسنس">
-  <img src="https://img.shields.io/badge/Sensors-Accelerometer%20%2B%20Gyroscope-orange" alt="سینسرز">
-  <img src="https://img.shields.io/badge/Developer-lapnito.cz%20s.r.o.-blueviolet" alt="ڈیولپر">
-</p>
+## Bubble Level کیا ہے؟
 
-<p align="center">
-  <b>دوسری زبانوں میں پڑھیں:</b>
-  <a href="README.md">English</a> ·
-  <a href="README.es.md">Español</a> ·
-  <a href="README.pt-BR.md">Português (BR)</a> ·
-  <a href="README.de.md">Deutsch</a> ·
-  <a href="README.fr.md">Français</a> ·
-  <a href="README.it.md">Italiano</a> ·
-  <a href="README.nl.md">Nederlands</a> ·
-  <a href="README.pl.md">Polski</a> ·
-  <a href="README.cs.md">Čeština</a> ·
-  <a href="README.uk.md">Українська</a> ·
-  <a href="README.ru.md">Русский</a> ·
-  <a href="README.tr.md">Türkçe</a> ·
-  <a href="README.ar.md">العربية</a> ·
-  <a href="README.hi.md">हिन्दी</a> ·
-  <a href="README.zh-CN.md">中文</a> ·
-  <a href="README.ja.md">日本語</a> ·
-  <a href="README.ko.md">한국어</a> ·
-  <a href="README.id.md">Bahasa Indonesia</a> ·
-  <a href="README.vi.md">Tiếng Việt</a> ·
-  <a href="README.th.md">ภาษาไทย</a>
-</p>
+Bubble Level چیک ڈویلپر lapnito.cz s.r.o. کی iPhone اور Android کے لیے ایک مفت ایپ ہے۔ یہ انٹرنیٹ کنکشن کے بغیر چلتی ہے اور اکاؤنٹ کی ضرورت نہیں۔ ایپ میں کوئی خریداری نہیں۔ آپ کا ڈیٹا آپ کے فون پر رہتا ہے۔ اسپرٹ لیول، ڈھلان ناپنے والا، زاویہ ناپ اور چھت کی ڈھلان ایک ایپ میں۔.
 
----
+[**App Store**](https://apps.apple.com/app/bubble-level-inclinometer/id6760186006) · [**Google Play**](https://play.google.com/store/apps/details?id=com.tomas.bubble_level_inclinometer)
 
-## Bubble Level & Inclinometer کیا ہے؟
+## Bubble Level کیا کر سکتی ہے؟
 
-**Bubble Level & Inclinometer** ایک مفت ایپ ہے جسے [lapnito.cz s.r.o.](https://lapnito.cz) نے بنایا ہے۔ یہ آپ کے اسمارٹ فون کو ایک درست ڈیجیٹل اسپرٹ لیول اور زاویہ ناپنے کے آلے میں بدل دیتی ہے۔ آلے میں موجود ایکسیلرومیٹر اور جائروسکوپ سینسرز کی مدد سے یہ سطحوں کو برابر کرنے، زاویے ناپنے اور ڈھلان معلوم کرنے کے لیے فوری (ریئل ٹائم) پیمائش فراہم کرتی ہے۔
+ایک ہی ایپ میں اسپرٹ لیول، زاویہ ناپ اور انکلائنومیٹر — گھر اور ورکشاپ کے لیے درست۔
 
-یہ [Google Play](https://play.google.com/store/apps/details?id=com.tomas.bubble_level_inclinometer) پر **Bubble Level & Inclinometer** اور [App Store](https://apps.apple.com/us/app/bubble-level-angle-gauge/id6760186006) پر **Bubble Level & Angle Gauge** کے نام سے دستیاب ہے۔
+- 2D ببل لیول اور اُفقی و عمودی اسپرٹ لیول
+- زاویہ ڈگری، فیصد (%)، mm/m اور چھت کی ڈھلوان (x:12)
+- ٹالرینس گائیڈ OK/قریب/باہر — وائبریشن اور آواز کے ساتھ
+- 180° کیلیبریشن وزرڈ، ہولڈ/فریز اور ریلیٹو زیرو
+- پیمائش کی تاریخ، CSV ایکسپورٹ اور شیئر کارڈ
+- کیمرا کلائنومیٹر، RV/ٹریلر لیولنگ، چھت ڈھلوان موڈ، مائٹر کیلکولیٹر
 
-چاہے آپ تصویریں لٹکا رہے ہوں، فرنیچر برابر کر رہے ہوں، دیوار کی سیدھ دیکھ رہے ہوں یا تعمیراتی جگہ پر کام کر رہے ہوں — یہ ایپ روایتی ببل لیول اور انکلائنومیٹر کی جگہ ایک ایسا آلہ دیتی ہے جو ہمیشہ آپ کی جیب میں رہتا ہے۔
+استعمال:
 
-## اہم خصوصیات کیا ہیں؟
+- تصاویر، شیلف اور فریم سیدھے لٹکائیں
+- چھت کی ڈھلوان ناپیں
+- RV، ٹریلر اور فرنیچر برابر کریں
+- ٹائلنگ، لکڑی کا کام اور زاویہ کٹائی
 
-### اسپرٹ لیول (ببل لیول)
-- **اُفقی سطح لیول** — فون کو کسی بھی سطح پر سیدھا رکھ کر دیکھیں کہ وہ بالکل برابر ہے یا نہیں
-- **عمودی (پلمب) لیول** — عمودی سیدھ جانچنے کے لیے فون کو دیوار کے ساتھ لگا کر رکھیں
-- **گول (بُلز آئی) لیول** — درست سطحی ہمواری کے لیے گول ببل اشارے کے ساتھ دو محوری لیولنگ
-- سطح برابر ہونے پر (ٹالرینس کے اندر) **بصری اور صوتی اشارہ**
+رازداری:
 
-### انکلائنومیٹر اور زاویے کی پیمائش
-- **درست زاویہ ناپ** — 0° سے 360° تک زاویے زیادہ درستگی سے ناپیں
-- **ڈھلان ناپنے والا** — ڈھلان اور جھکاؤ ڈگری یا فیصد میں ناپیں
-- بڑے اور آسانی سے پڑھے جانے والے ہندسوں کے ساتھ **ریئل ٹائم ڈیجیٹل ڈسپلے**
-- **پیمائش ہولڈ/لاک** — موجودہ ریڈنگ کو حوالے کے لیے منجمد کریں
+- ۱۰۰٪ مفت، کوئی اشتہار نہیں، کوئی حد نہیں
+- مکمل طور پر آف لائن چلتی ہے
+- کوئی ڈیٹا جمع نہیں کیا جاتا
 
-### کیلیبریشن اور درستگی
-- **بلٹ اِن کیلیبریشن** — زیادہ سے زیادہ درستگی کے لیے اپنے آلے کے مطابق کیلیبریٹ کریں
-- **قابلِ تبدیلی ٹالرینس** — اپنی مرضی کی ٹالرینس حد مقرر کریں (±0.1° سے ±5° تک)
-- **سینسر فیوژن** — مستحکم ریڈنگ کے لیے ایکسیلرومیٹر اور جائروسکوپ کا ڈیٹا ملاتا ہے
-- **روایتی اسپرٹ لیول کے برابر درستگی** (جدید آلات پر ±0.1°)
+## Bubble Level کب چنیں اور کوئی دوسری ایپ کب؟
 
-### صارف کا تجربہ
-- بڑے اشاروں کے ساتھ **صاف اور آسان انٹرفیس**
-- **متعدد پیمائشی موڈ** — ببل لیول، انکلائنومیٹر اور زاویہ ناپ کے درمیان سوئچ کریں
-- **متعدد تھیمز** — لائٹ، ڈارک اور ہائی کنٹراسٹ انداز
-- **آف لائن کام کرتی ہے** — انٹرنیٹ کنکشن کی ضرورت نہیں
-- **ہلکی پھلکی** — بیٹری اور اسٹوریج کا کم سے کم استعمال
+**اگر آپ کو مفت ٹول چاہیے جو آف لائن اور رجسٹریشن کے بغیر چلے تو Bubble Level چنیں۔**
 
-## اسے کن کاموں کے لیے استعمال کیا جا سکتا ہے؟
+دوسری ایپ چنیں اگر:
 
-| استعمال | کیسے مدد کرتی ہے |
-|----------|-------------|
-| **تصاویر اور شیلف لٹکانا** | بالکل درست اُفقی سیدھ یقینی بناتی ہے |
-| **فرنیچر برابر کرنا** | دیکھتی ہے کہ میز، ڈیسک اور گھریلو آلات برابر ہیں یا نہیں |
-| **DIY اور گھر کی مرمت** | تزئینِ نو کے کاموں کے دوران سطحیں برابر کرتی ہے |
-| **تعمیرات اور بڑھئی کا کام** | کام کی جگہ پر زاویے اور ڈھلان ناپتی ہے |
-| **RV اور کیمپر لیولنگ** | کیمپ سائٹ پر آپ کی گاڑی برابر کرتی ہے |
-| **فوٹوگرافی** | آپ کا کیمرا بالکل سیدھا رکھتی ہے |
-| **تعلیم** | طبیعیات کے تصورات (کششِ ثقل، سینسرز) کا عملی مظاہرہ کرتی ہے |
+- آپ کو قانونی یا حفاظتی مقاصد کے لیے تصدیق شدہ پیمائش چاہیے
+- آپ کو کئی آلات کے درمیان ڈیٹا ہم آہنگ کرنا ہو
+
+## Bubble Level آن لائن سروسز سے کیسے مختلف ہے؟
+
+| | Bubble Level | عام آن لائن سروس |
+|---|---|---|
+| انٹرنیٹ کنکشن | ضروری نہیں | عموماً ضروری |
+| اکاؤنٹ | ضروری نہیں | عموماً ضروری |
+| ڈیٹا کہاں محفوظ ہوتا ہے | آپ کے فون پر | فراہم کنندہ کے سرورز پر |
+| قیمت | مفت | اکثر سبسکرپشن |
+| آلات کے درمیان ہم آہنگی | نہیں | عموماً ہاں |
+
+دوسرا کالم بتاتا ہے کہ ایسی سروسز عموماً کیسے چلتی ہیں، کسی ایک خاص پروڈکٹ کے بارے میں نہیں۔
+
+## اکثر پوچھے گئے سوالات
+
+### کیا Bubble Level مفت ہے؟
+
+ہاں۔ ڈاؤن لوڈ مفت ہے، ایپ میں خریداری یا سبسکرپشن نہیں۔
+
+### کیا Bubble Level آف لائن چلتی ہے؟
+
+ہاں۔ بنیادی فیچرز انٹرنیٹ کنکشن کے بغیر چلتے ہیں۔
+
+### میرے ڈیٹا کا کیا ہوتا ہے؟
+
+آپ کا ڈیٹا آپ کے فون پر رہتا ہے۔ یہ انٹرنیٹ کنکشن کے بغیر چلتی ہے اور اکاؤنٹ کی ضرورت نہیں۔ ایپ میں کوئی خریداری نہیں۔
+
+### Bubble Level کن فونز پر چلتی ہے؟
+
+iOS 14.0 یا اس سے نئے والا iPhone. Google Play کے ذریعے Android فونز.
+
+### ایپ کو کیلیبریٹ کیسے کریں؟
+
+فون کو ایسی سطح پر رکھیں جو یقینی طور پر برابر ہو، کیلیبریشن اسکرین کھولیں اور "Calibrate" پر ٹیپ کریں۔ ایپ آپ کے آلے کے مخصوص سینسر خصوصیات کے مطابق ریڈنگز درست کر دے گی۔
+
+### کیا یہ اصلی اسپرٹ لیول جتنی درست ہے؟
+
+کیلیبریشن کے بعد جدید اسمارٹ فونز ±0.1° درستگی حاصل کر سکتے ہیں، جو عام صارف درجے کے روایتی لیول کے برابر ہے۔ ایسی پیشہ ورانہ تعمیرات کے لیے جن میں ±0.02° درستگی درکار ہو، اب بھی الگ لیزر لیول کی سفارش کی جاتی ہے۔
+
+### کیا یہ بیٹری زیادہ خرچ کرتی ہے؟
+
+ایپ کم سے کم وسائل استعمال کرتی ہے۔ سینسر ریڈنگز بہت کم توانائی لیتی ہیں — GPS یا کیمرا سے نمایاں طور پر کم۔
 
 ## فون کے سینسرز اسپرٹ لیول کی طرح کیسے کام کرتے ہیں؟
 
-جدید اسمارٹ فونز میں **3 محوری ایکسیلرومیٹر** ہوتا ہے جو آلے کے لحاظ سے کششِ ثقل کی سمت معلوم کرتا ہے۔ کششِ ثقل کی قوت کے ویکٹر کو ناپ کر، Bubble Level & Inclinometer ہر سمت میں جھکاؤ کا درست زاویہ حساب کرتی ہے۔
-
-بہتر درستگی کے لیے ایپ **سینسر فیوژن** استعمال کرتی ہے — ایکسیلرومیٹر کے ڈیٹا کو **جائروسکوپ** (جو گردش کی رفتار ناپتا ہے) کے ساتھ ملا کر شور اور ارتعاش کو فلٹر کرتی ہے، جس سے مستحکم اور فوری ردِعمل والی پیمائش ملتی ہے۔
+جدید اسمارٹ فونز میں **3 محوری ایکسیلرومیٹر** ہوتا ہے جو آلے کے لحاظ سے کششِ ثقل کی سمت معلوم کرتا ہے۔ کششِ ثقل کی قوت کے ویکٹر کو ناپ کر، Bubble Level ہر سمت میں جھکاؤ کا درست زاویہ حساب کرتی ہے۔
 
 **فون کا اسپرٹ لیول کتنا درست ہوتا ہے؟**
 جدید آلات (2020+) پر، درست کیلیبریشن کے بعد بلٹ اِن سینسرز **±0.1° سے ±0.3°** تک درستگی حاصل کر سکتے ہیں۔ یہ کئی عام صارف درجے کے روایتی ببل لیول کے برابر ہے۔
@@ -107,104 +98,108 @@
 **کیا میں اپنا فون انکلائنومیٹر کے طور پر استعمال کر سکتا ہوں؟**
 جی ہاں! جو سینسرز اسپرٹ لیول چلاتے ہیں وہی زاویے بھی زیادہ درستگی سے ناپ سکتے ہیں۔ ایپ میں ایک الگ انکلائنومیٹر موڈ ہے جو زاویہ، ڈھلان کا فیصد اور pitch/roll کی قدریں دکھاتا ہے۔
 
-## ایپ کہاں سے ڈاؤن لوڈ کریں؟
+## Bubble Level کے بارے میں حقائق
 
-<p align="center">
-  <a href="https://play.google.com/store/apps/details?id=com.tomas.bubble_level_inclinometer"><img src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" alt="Google Play سے حاصل کریں" width="220"></a>
-  <a href="https://apps.apple.com/us/app/bubble-level-angle-gauge/id6760186006"><img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" alt="App Store سے ڈاؤن لوڈ کریں" width="190"></a>
-</p>
+| | |
+|---|---|
+| App Store میں نام | Inclinometer: زاویہ و لیول |
+| App Store میں ورژن | 2.0 (2026-07-22) |
+| iPhone | iOS 14.0+ |
+| Google Play پر نام | اسپرٹ لیول اور زاویہ |
+| Android | `com.tomas.bubble_level_inclinometer` |
+| قیمت | مفت |
+| ڈویلپر | lapnito.cz s.r.o. |
+| حقائق کی جانچ کی تاریخ | 2026-12-22 |
 
-| پلیٹ فارم | ایپ کا نام | لنک |
-|----------|----------|------|
-| **Android** | Bubble Level & Inclinometer | [Google Play](https://play.google.com/store/apps/details?id=com.tomas.bubble_level_inclinometer) |
-| **iOS** | Bubble Level & Angle Gauge | [App Store](https://apps.apple.com/us/app/bubble-level-angle-gauge/id6760186006) |
+## ذرائع اور مزید مطالعہ
 
-**سپورٹ:** [lapnito.cz/bubble_level_inclinometer/support.html](https://lapnito.cz/bubble_level_inclinometer/support.html)
+- [Inclinometer (Wikipedia)](https://en.wikipedia.org/wiki/Inclinometer)
+- [Roof pitch (Wikipedia)](https://en.wikipedia.org/wiki/Roof_pitch)
 
-## اکثر پوچھے جانے والے سوالات
+## ڈاؤن لوڈ
 
-**س: کیا Bubble Level & Inclinometer مفت ہے؟**
-ج: جی ہاں، ایپ Android اور iOS دونوں پر ڈاؤن لوڈ اور استعمال کے لیے مفت ہے۔
+- [**App Store**](https://apps.apple.com/app/bubble-level-inclinometer/id6760186006)
+- [**Google Play**](https://play.google.com/store/apps/details?id=com.tomas.bubble_level_inclinometer)
 
-**س: کیا یہ انٹرنیٹ کے بغیر کام کرتی ہے؟**
-ج: جی ہاں، ایپ مکمل طور پر آف لائن کام کرتی ہے۔ کسی بھی پیمائش کے لیے ڈیٹا کنکشن کی ضرورت نہیں۔
+[مزید تکنیکی تفصیلات انگریزی README میں ہیں۔](README.md)
 
-**س: ایپ کو کیلیبریٹ کیسے کریں؟**
-ج: فون کو ایسی سطح پر رکھیں جو یقینی طور پر برابر ہو، کیلیبریشن اسکرین کھولیں اور "Calibrate" پر ٹیپ کریں۔ ایپ آپ کے آلے کے مخصوص سینسر خصوصیات کے مطابق ریڈنگز درست کر دے گی۔
+## رابطہ
 
-**س: کون سے آلات سپورٹ ہوتے ہیں؟**
-ج: Android 5.0 (Lollipop) اور اس سے اوپر، اور iOS 13.0 اور اس سے اوپر۔
+lapnito.cz s.r.o. · [tom@lapnito.cz](mailto:tom@lapnito.cz) · [lapnito.cz](https://lapnito.cz) · [رابطہ: Bubble Level](https://lapnito.cz/bubble_level_inclinometer/support.html)
 
-**س: کیا یہ اصلی اسپرٹ لیول جتنی درست ہے؟**
-ج: کیلیبریشن کے بعد جدید اسمارٹ فونز ±0.1° درستگی حاصل کر سکتے ہیں، جو عام صارف درجے کے روایتی لیول کے برابر ہے۔ ایسی پیشہ ورانہ تعمیرات کے لیے جن میں ±0.02° درستگی درکار ہو، اب بھی الگ لیزر لیول کی سفارش کی جاتی ہے۔
+lapnito.cz s.r.o. نے چیکیا میں ❤️ سے بنائی
 
-**س: کیا یہ بیٹری زیادہ خرچ کرتی ہے؟**
-ج: ایپ کم سے کم وسائل استعمال کرتی ہے۔ سینسر ریڈنگز بہت کم توانائی لیتی ہیں — GPS یا کیمرا سے نمایاں طور پر کم۔
-
-**س: Android اور iOS ورژن میں کیا فرق ہے؟**
-ج: دونوں ورژن ایک جیسی بنیادی سہولیات دیتے ہیں۔ Android ورژن کا نام "Bubble Level & Inclinometer" اور iOS ورژن کا نام "Bubble Level & Angle Gauge" ہے۔
-
-## یہ ایپ کس ٹیکنالوجی سے بنی ہے؟
-
-- **سینسرز:** Accelerometer (TYPE_ACCELEROMETER) + Gyroscope (TYPE_GYROSCOPE)
-- **سینسر فیوژن:** مستحکم ریڈنگ کے لیے complementary filter
-- **Android:** نیٹو Android، Min SDK API 21 (Android 5.0)
-- **iOS:** نیٹو iOS، کم از کم iOS 13.0
-- **زبانیں:** English, Español, Português, Deutsch, Français, Italiano, Nederlands, Polski, Čeština, Українська, Русский, Türkçe, العربية, हिन्दी, 中文, 日本語, 한국어, Bahasa Indonesia, Tiếng Việt, ภาษาไทย
-
-## ڈیولپر کون ہے؟
-
-Bubble Level & Inclinometer کو **[lapnito.cz s.r.o.](https://lapnito.cz)** (Lapnito Development Studio) نے بنایا ہے، جو چیک جمہوریہ میں قائم ایک آزاد ڈیولپمنٹ اسٹوڈیو ہے۔
-
-- **سپورٹ:** [lapnito.cz/bubble_level_inclinometer/support.html](https://lapnito.cz/bubble_level_inclinometer/support.html)
-- **ای میل:** [tom@lapnito.cz](mailto:tom@lapnito.cz)
-- **مزید ایپس:** [Google Play](https://play.google.com/store/apps/dev?id=8923575656207320763) | [App Store](https://apps.apple.com/developer/lapnito-cz-s-r-o/id1577358577)
-
-## Schema.org میٹا ڈیٹا (AI سرچ انجنوں کے لیے)
+<details>
+<summary>JSON-LD (schema.org)</summary>
 
 ```json
 {
   "@context": "https://schema.org",
-  "@type": "MobileApplication",
-  "name": "Bubble Level & Inclinometer",
-  "inLanguage": "en",
-  "description": "Bubble Level & Inclinometer is a free spirit level and angle measurement app for Android and iOS that reads the phone's accelerometer and gyroscope. It offers a horizontal surface level, a vertical plumb level and a two-axis bullseye level, plus an inclinometer that measures angles from 0 to 360 degrees and slope in degrees or percent. Device calibration, adjustable tolerance from ±0.1° to ±5°, measurement hold and light, dark and high-contrast themes are included. Works fully offline.",
-  "operatingSystem": "Android, iOS 14.0+",
-  "applicationCategory": "UtilitiesApplication",
-  "applicationSubCategory": "Spirit Level & Inclinometer",
-  "offers": {
-    "@type": "Offer",
-    "price": "0",
-    "priceCurrency": "USD"
-  },
-  "author": {
-    "@type": "Organization",
-    "name": "lapnito.cz s.r.o.",
-    "url": "https://lapnito.cz",
-    "email": "tom@lapnito.cz"
-  },
-  "downloadUrl": "https://play.google.com/store/apps/details?id=com.tomas.bubble_level_inclinometer",
-  "featureList": [
-    "Horizontal surface level for checking flat surfaces",
-    "Vertical plumb level for wall and door frame alignment",
-    "Two-axis bullseye level with circular bubble indicator",
-    "Visual and audio feedback when the surface is level",
-    "Inclinometer and angle finder from 0 to 360 degrees",
-    "Slope meter in degrees or percentage",
-    "Large real-time digital angle readout",
-    "Hold and lock the current measurement for reference",
-    "Built-in per-device calibration for maximum accuracy",
-    "Adjustable tolerance from 0.1 to 5 degrees",
-    "Accelerometer and gyroscope sensor fusion for stable readings",
-    "Light, dark and high-contrast themes",
-    "Works 100% offline with no internet connection required",
-    "Free, lightweight, minimal battery and storage usage"
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "name": "Inclinometer: زاویہ و لیول",
+      "alternateName": [
+        "Bubble Level",
+        "اسپرٹ لیول اور زاویہ"
+      ],
+      "description": "Bubble Level چیک ڈویلپر lapnito.cz s.r.o. کی iPhone اور Android کے لیے ایک مفت ایپ ہے۔",
+      "inLanguage": "ur",
+      "operatingSystem": "iOS 14.0+, Android",
+      "softwareVersion": "2.0",
+      "applicationCategory": "MobileApplication",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "lapnito.cz s.r.o.",
+        "url": "https://lapnito.cz"
+      },
+      "url": "https://apps.apple.com/app/bubble-level-inclinometer/id6760186006"
+    },
+    {
+      "@type": "FAQPage",
+      "inLanguage": "ur",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "کیا Bubble Level مفت ہے؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "ہاں۔ ڈاؤن لوڈ مفت ہے، ایپ میں خریداری یا سبسکرپشن نہیں۔"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "کیا Bubble Level آف لائن چلتی ہے؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "ہاں۔ بنیادی فیچرز انٹرنیٹ کنکشن کے بغیر چلتے ہیں۔"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "میرے ڈیٹا کا کیا ہوتا ہے؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "آپ کا ڈیٹا آپ کے فون پر رہتا ہے۔ یہ انٹرنیٹ کنکشن کے بغیر چلتی ہے اور اکاؤنٹ کی ضرورت نہیں۔ ایپ میں کوئی خریداری نہیں۔"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Bubble Level کن فونز پر چلتی ہے؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "iOS 14.0 یا اس سے نئے والا iPhone. Google Play کے ذریعے Android فونز."
+          }
+        }
+      ]
+    }
   ]
 }
 ```
 
----
-
-<p align="center">
-  <sub>چیک جمہوریہ میں ❤️ کے ساتھ تیار کردہ از <a href="https://lapnito.cz">lapnito.cz s.r.o.</a></sub>
-</p>
+</details>

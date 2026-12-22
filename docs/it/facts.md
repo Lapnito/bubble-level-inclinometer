@@ -16,7 +16,7 @@ Bubble Level & Inclinometer è un'app livella a bolla e inclinometro per iPhone 
 | Versione attuale, App Store | 2.0 | Scheda App Store |
 | Versione attuale, Google Play | 2.0 (nome della release 2.0.0) | Pagina pubblica Google Play, scheda Google Play |
 | Ultimo aggiornamento su Google Play | "Jul 31, 2026" | Pagina pubblica Google Play |
-| Sistema operativo minimo | non indicato nella scheda dello store | Scheda App Store, pagina pubblica Google Play |
+| Sistema operativo minimo | iOS 14.0+ | Scheda App Store, pagina pubblica Google Play |
 | Dimensione del download | non indicata nella scheda dello store | Pagina pubblica Google Play |
 | Prezzo | Gratuita | Scheda App Store |
 | Acquisti in-app | Nessuno su entrambi gli store | Scheda App Store, pagina pubblica Google Play |

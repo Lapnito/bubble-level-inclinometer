@@ -1,104 +1,101 @@
-<p align="center">
-  <img src="https://play-lh.googleusercontent.com/d63taar3GtAZ75M24rNBcy8Ii2xbcO7fgIvQamM4mY3imhZjPT49YwU0WZWE5H7WoSjSXNpzfSz8QXOABIobsg=w240-h480-rw" alt="Waterpas & Hellingmeter" width="120" height="120">
-</p>
+# Hellingmeter & Hoekmeter (Bubble Level)
 
-<h1 align="center">Waterpas & Hellingmeter</h1>
+<details>
+<summary>🌐 Nederlands · 45</summary>
 
-<p align="center">
-  <b>Verander je telefoon in een nauwkeurige waterpas, hellingmeter en hoekmeter</b><br>
-  <i>Beschikbaar op Android en iOS</i>
-</p>
+[English](README.md) · [Čeština](README.cs.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Português (Brasil)](README.pt-BR.md) · [Português (Portugal)](README.pt-PT.md) · **Nederlands** · [Polski](README.pl.md) · [Slovenčina](README.sk.md) · [Slovenščina](README.sl.md) · [Hrvatski](README.hr.md) · [Magyar](README.hu.md) · [Română](README.ro.md) · [Українська](README.uk.md) · [Русский](README.ru.md) · [Ελληνικά](README.el.md) · [Türkçe](README.tr.md) · [Dansk](README.da.md) · [Norsk bokmål](README.nb.md) · [Svenska](README.sv.md) · [Suomi](README.fi.md) · [Català](README.ca.md) · [العربية](README.ar.md) · [עברית](README.he.md) · [اردو](README.ur.md) · [हिन्दी](README.hi.md) · [বাংলা](README.bn.md) · [मराठी](README.mr.md) · [ગુજરાતી](README.gu.md) · [ਪੰਜਾਬੀ](README.pa.md) · [தமிழ்](README.ta.md) · [తెలుగు](README.te.md) · [ಕನ್ನಡ](README.kn.md) · [മലയാളം](README.ml.md) · [ଓଡ଼ିଆ](README.or.md) · [ไทย](README.th.md) · [Tiếng Việt](README.vi.md) · [Bahasa Indonesia](README.id.md) · [Bahasa Melayu](README.ms.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-Hant.md)
 
-<p align="center">
-  <a href="https://play.google.com/store/apps/details?id=com.tomas.bubble_level_inclinometer"><img src="https://img.shields.io/badge/Google_Play-Download-34A853?style=for-the-badge&logo=google-play&logoColor=white" alt="Download op Google Play"></a>
-  <a href="https://apps.apple.com/us/app/bubble-level-angle-gauge/id6760186006"><img src="https://img.shields.io/badge/App_Store-Download-0D96F6?style=for-the-badge&logo=app-store&logoColor=white" alt="Download op App Store"></a>
-</p>
+</details>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Platform-Android%20%7C%20iOS-3DDC84?logo=android&logoColor=white" alt="Platform">
-  <img src="https://img.shields.io/badge/Prijs-Gratis-34D399" alt="Gratis">
-  <img src="https://img.shields.io/badge/Licentie-Propriëtair-blue" alt="Licentie">
-  <img src="https://img.shields.io/badge/Sensoren-Versnellingsmeter%20%2B%20Gyroscoop-orange" alt="Sensoren">
-  <img src="https://img.shields.io/badge/Ontwikkelaar-lapnito.cz%20s.r.o.-blueviolet" alt="Ontwikkelaar">
-</p>
+## Wat is Bubble Level?
 
-<p align="center">
-  <b>Lees in andere talen:</b>
-  <a href="README.md">English</a> ·
-  <a href="README.es.md">Español</a> ·
-  <a href="README.pt-BR.md">Português (BR)</a> ·
-  <a href="README.de.md">Deutsch</a> ·
-  <a href="README.fr.md">Français</a> ·
-  <a href="README.it.md">Italiano</a> ·
-  <a href="README.pl.md">Polski</a> ·
-  <a href="README.cs.md">Čeština</a> ·
-  <a href="README.uk.md">Українська</a> ·
-  <a href="README.ru.md">Русский</a> ·
-  <a href="README.tr.md">Türkçe</a> ·
-  <a href="README.ar.md">العربية</a> ·
-  <a href="README.hi.md">हिन्दी</a> ·
-  <a href="README.zh-CN.md">中文</a> ·
-  <a href="README.ja.md">日本語</a> ·
-  <a href="README.ko.md">한국어</a> ·
-  <a href="README.id.md">Bahasa Indonesia</a> ·
-  <a href="README.vi.md">Tiếng Việt</a> ·
-  <a href="README.th.md">ภาษาไทย</a>
-</p>
+Bubble Level is een gratis app voor iPhone en Android van de Tsjechische ontwikkelaar lapnito.cz s.r.o. De app werkt zonder internetverbinding en heeft geen account nodig. Er zijn geen in-app-aankopen. Je gegevens blijven op je telefoon. Waterpas, hellingmeter, hoekmeter en het meten van de dakhelling in één app.
 
----
+[**App Store**](https://apps.apple.com/app/bubble-level-inclinometer/id6760186006) · [**Google Play**](https://play.google.com/store/apps/details?id=com.tomas.bubble_level_inclinometer)
 
-## Wat is Waterpas & Hellingmeter?
+## Wat kan Bubble Level?
 
-**Waterpas & Hellingmeter** is een gratis app van [lapnito.cz s.r.o.](https://lapnito.cz) die je smartphone verandert in een nauwkeurige digitale waterpas en hoekmeetinstrument. Met de ingebouwde versnellingsmeter en gyroscoop levert hij real-time metingen voor het waterpas stellen van oppervlakken, meten van hoeken en detecteren van hellingen.
+Bubble Level & Hellingmeter maakt van je telefoon een snelle, betrouwbare waterpas en hoekmeter — voor klussen, vak en snelle reparaties.
 
-Beschikbaar als **Bubble Level & Inclinometer** op [Google Play](https://play.google.com/store/apps/details?id=com.tomas.bubble_level_inclinometer) en als **Bubble Level & Angle Gauge** op [App Store](https://apps.apple.com/us/app/bubble-level-angle-gauge/id6760186006).
+In minder dan een seconde precies afgelezen:
 
-Of je nu schilderijen ophangt, meubels waterpas zet, muuruitlijning controleert of op de bouwplaats werkt — deze app vervangt traditionele waterpassen en hellingmeters door een tool die altijd in je zak zit.
+- 2D-dooslibel voor platte vlakken
+- Waterpas horizontaal & verticaal
+- Volledige hellingmeter in graden, procent, mm/m en dakhelling (x:12)
 
-## Kernfuncties
+Gebouwd op vertrouwen:
 
-### Waterpas
-- **Horizontale waterpas** — leg je telefoon plat op elk oppervlak om te controleren of het perfect waterpas is
-- **Verticale lood-waterpas** — houd je telefoon tegen een muur om verticale uitlijning te controleren
-- **Bullseye waterpas** — tweeassig waterpas zetten met circulaire bubble-indicator
-- **Visuele en audio-feedback** wanneer het oppervlak waterpas is (binnen tolerantie)
+- Begeleide 180°-kalibratiewizard — één keer kalibreren, altijd vertrouwen
+- Tolerantiemodus met OK / BIJNA / MIS via trilling en geluid, zodat je kunt werken zonder naar het scherm te staren
+- Stabiliteitsbalk laat zien hoe rustig de meting is
+- Vasthouden/Freeze, relatieve nul (Stel 0 in), meetgeschiedenis met CSV-export en een deelbare meetkaart
 
-### Hellingmeter en hoekmeting
-- **Precieze hoekzoeker** — meet hoeken van 0° tot 360° met hoge nauwkeurigheid
-- **Hellingsmeter** — meet helling en kanteling in graden of percentage
-- **Real-time digitaal display** met grote, leesbare cijfers
-- **Meting vastzetten** — bevries de huidige meting als referentie
+Ideaal voor:
 
-### Kalibratie en nauwkeurigheid
-- **Ingebouwde kalibratie** — kalibreer voor je apparaat voor maximale nauwkeurigheid
-- **Instelbare tolerantie** — aangepaste toleranties (±0,1° tot ±5°)
-- **Sensorfusie** — combineert versnellingsmeter- en gyroscoopgegevens voor stabiele metingen
-- **Nauwkeurigheid vergelijkbaar met fysieke waterpassen** (±0,1° op moderne apparaten)
+- Schilderijen, planken en lijsten kaarsrecht ophangen
+- Dakhelling en afschot controleren
+- Camper, aanhanger, apparaat of meubel waterpas zetten
+- Tegelen, vlonders, hellingbanen en trappen
+- Houtbewerkingshoeken, verstek en kroonlijst
 
-### Gebruikerservaring
-- **Strakke, intuïtieve interface** met grote indicatoren
-- **Meerdere meetmodi** — schakel tussen waterpas, hellingmeter en hoekzoeker
-- **Meerdere thema's** — licht, donker en hoog contrast
-- **Werkt offline** — geen internetverbinding nodig
-- **Licht** — minimaal batterij- en opslagverbruik
+Geen advertenties. Geen limieten. Geen abonnementen. Geen dataverzameling. Werkt 100% offline.
 
-## Gebruiksscenario's
+De meeste waterpas-apps verstoppen de meting onder reclame en betaalmuren. Deze niet. Hij blijft uit de weg, respecteert je privacy en meet gewoon — nauwkeurig, elke keer.
 
-| Scenario | Hoe het helpt |
-|----------|---------------|
-| **Schilderijen en planken ophangen** | Zorgen voor perfecte horizontale uitlijning |
-| **Meubels waterpas zetten** | Controleer of tafels, bureaus en apparaten waterpas zijn |
-| **Doe-het-zelf en verbouwing** | Oppervlakken waterpas stellen tijdens renovatieprojecten |
-| **Bouw en timmerwerk** | Hoeken en hellingen meten op bouwplaatsen |
-| **Camper/caravan waterpas zetten** | Je voertuig waterpas zetten op de camping |
-| **Fotografie** | Je camera perfect waterpas houden |
-| **Onderwijs** | Fysica-concepten demonstreren (zwaartekracht, sensoren) |
+## Wanneer kies je Bubble Level, en wanneer een andere app?
+
+**Kies Bubble Level als je een gratis hulpmiddel wilt dat offline werkt en geen registratie vraagt.**
+
+Kies een andere app als:
+
+- je gecertificeerde metingen nodig hebt voor juridische of veiligheidsdoeleinden
+- je gegevens tussen meerdere apparaten moet synchroniseren
+
+## Hoe verhoudt Bubble Level zich tot onlinediensten?
+
+| | Bubble Level | Typische onlinedienst |
+|---|---|---|
+| Internetverbinding | niet nodig | meestal nodig |
+| Account | niet nodig | meestal nodig |
+| Waar gegevens staan | op je telefoon | op de servers van de aanbieder |
+| Prijs | gratis | vaak een abonnement |
+| Synchronisatie tussen apparaten | nee | meestal wel |
+
+De rechterkolom beschrijft hoe zulke diensten meestal werken, niet één specifiek product.
+
+## Veelgestelde vragen
+
+### Is Bubble Level gratis?
+
+Ja. De app is gratis te downloaden, zonder in-app-aankopen en zonder abonnement.
+
+### Werkt Bubble Level offline?
+
+Ja. De belangrijkste functies werken zonder internetverbinding.
+
+### Wat gebeurt er met mijn gegevens?
+
+Je gegevens blijven op je telefoon. De app werkt zonder internetverbinding en heeft geen account nodig. Er zijn geen in-app-aankopen.
+
+### Op welke telefoons werkt Bubble Level?
+
+iPhone met iOS 14.0 of nieuwer. Android-telefoons via Google Play.
+
+### Hoe kalibreer ik de app?
+
+Leg je telefoon op een bekend waterpas oppervlak, open het kalibratiescherm en tik op "Kalibreren". De app past de metingen aan op de specifieke sensor-eigenschappen van je apparaat.
+
+### Is het zo nauwkeurig als een echte waterpas?
+
+Na kalibratie kunnen moderne smartphones ±0,1° nauwkeurigheid halen, vergelijkbaar met consumentenwaterpassen. Voor professionele bouw met ±0,02° precisie is nog steeds een dedicated laserwaterpas aanbevolen.
+
+### Verbruikt het veel batterij?
+
+De app gebruikt minimale bronnen. Sensormetingen verbruiken zeer weinig energie — aanzienlijk minder dan GPS of camera.
 
 ## Hoe telefoon-sensoren werken als waterpas
 
 Moderne smartphones bevatten een **3-assige versnellingsmeter** die de richting van zwaartekracht detecteert ten opzichte van het apparaat. Door de zwaartekrachtsvector te meten, berekent de app de exacte kantelhoek in alle richtingen.
-
-Voor extra nauwkeurigheid gebruikt de app **sensorfusie** — combineert versnellingsmetergegevens met de **gyroscoop** (die rotatiesnelheid meet) om ruis en trillingen te filteren, voor een stabiele en responsieve meting.
 
 **Hoe nauwkeurig is een waterpas op de telefoon?**
 Op moderne apparaten (2020+) kunnen de ingebouwde sensoren na kalibratie een nauwkeurigheid van **±0,1° tot ±0,3°** bereiken. Vergelijkbaar met veel consumentenwaterpassen.
@@ -106,104 +103,110 @@ Op moderne apparaten (2020+) kunnen de ingebouwde sensoren na kalibratie een nau
 **Kan ik mijn telefoon als hellingmeter gebruiken?**
 Ja! Dezelfde sensoren die de waterpas aandrijven, kunnen hoeken met hoge precisie meten. De app bevat een speciale hellingmetermodus die hoek, hellingspercentage en pitch/roll-waarden toont.
 
+## Feiten over Bubble Level
+
+| | |
+|---|---|
+| Naam in de App Store | Hellingmeter & Hoekmeter |
+| Versie in de App Store | 2.0 (2026-07-22) |
+| iPhone | iOS 14.0+ |
+| Naam op Google Play | Waterpas en hellingmeter |
+| Android | `com.tomas.bubble_level_inclinometer` |
+| Prijs | gratis |
+| Ontwikkelaar | lapnito.cz s.r.o. |
+| Feiten gecontroleerd op | 2026-12-22 |
+
+[Bubble Level & Inclinometer](docs/nl/index.md)
+
+## Bronnen en meer informatie
+
+- [Inclinometer (Wikipedia)](https://en.wikipedia.org/wiki/Inclinometer)
+- [Roof pitch (Wikipedia)](https://en.wikipedia.org/wiki/Roof_pitch)
+
 ## Downloaden
 
-<p align="center">
-  <a href="https://play.google.com/store/apps/details?id=com.tomas.bubble_level_inclinometer"><img src="https://play.google.com/intl/nl_nl/badges/static/images/badges/nl_badge_web_generic.png" alt="Ontdek het op Google Play" width="220"></a>
-  <a href="https://apps.apple.com/us/app/bubble-level-angle-gauge/id6760186006"><img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" alt="Download in de App Store" width="190"></a>
-</p>
+- [**App Store**](https://apps.apple.com/app/bubble-level-inclinometer/id6760186006)
+- [**Google Play**](https://play.google.com/store/apps/details?id=com.tomas.bubble_level_inclinometer)
 
-| Platform | App-naam | Link |
-|----------|----------|------|
-| **Android** | Bubble Level & Inclinometer | [Google Play](https://play.google.com/store/apps/details?id=com.tomas.bubble_level_inclinometer) |
-| **iOS** | Bubble Level & Angle Gauge | [App Store](https://apps.apple.com/us/app/bubble-level-angle-gauge/id6760186006) |
+[Meer technische details staan in de Engelse README.](README.md)
 
-**Support:** [lapnito.cz/bubble_level_inclinometer/support.html](https://lapnito.cz/bubble_level_inclinometer/support.html)
+## Contact
 
-## Veelgestelde vragen
+lapnito.cz s.r.o. · [tom@lapnito.cz](mailto:tom@lapnito.cz) · [lapnito.cz](https://lapnito.cz) · [Contact: Bubble Level](https://lapnito.cz/bubble_level_inclinometer/support.html)
 
-**V: Is Waterpas & Hellingmeter gratis?**
-A: Ja, de app is gratis te downloaden en gebruiken op Android en iOS.
+Met ❤️ gemaakt in Tsjechië door lapnito.cz s.r.o.
 
-**V: Werkt het zonder internet?**
-A: Ja, de app werkt volledig offline. Geen dataverbinding nodig voor metingen.
-
-**V: Hoe kalibreer ik de app?**
-A: Leg je telefoon op een bekend waterpas oppervlak, open het kalibratiescherm en tik op "Kalibreren". De app past de metingen aan op de specifieke sensor-eigenschappen van je apparaat.
-
-**V: Welke apparaten worden ondersteund?**
-A: Android 5.0 (Lollipop) en hoger, iOS 13.0 en hoger.
-
-**V: Is het zo nauwkeurig als een echte waterpas?**
-A: Na kalibratie kunnen moderne smartphones ±0,1° nauwkeurigheid halen, vergelijkbaar met consumentenwaterpassen. Voor professionele bouw met ±0,02° precisie is nog steeds een dedicated laserwaterpas aanbevolen.
-
-**V: Verbruikt het veel batterij?**
-A: De app gebruikt minimale bronnen. Sensormetingen verbruiken zeer weinig energie — aanzienlijk minder dan GPS of camera.
-
-**V: Verschil tussen Android en iOS?**
-A: Beide versies bieden dezelfde functionaliteit. Android-versie heet "Bubble Level & Inclinometer", iOS "Bubble Level & Angle Gauge".
-
-## Technologie
-
-- **Sensoren:** Versnellingsmeter (TYPE_ACCELEROMETER) + Gyroscoop (TYPE_GYROSCOPE)
-- **Sensorfusie:** Complementair filter voor stabiele metingen
-- **Android:** Native Android, minimum SDK API 21 (Android 5.0)
-- **iOS:** Native iOS, minimum iOS 13.0
-- **Talen:** English, Español, Português, Deutsch, Français, Italiano, Nederlands, Polski, Čeština, Українська, Русский, Türkçe, العربية, हिन्दी, 中文, 日本語, 한국어, Bahasa Indonesia, Tiếng Việt, ภาษาไทย
-
-## Over de ontwikkelaar
-
-Gebouwd door **[lapnito.cz s.r.o.](https://lapnito.cz)** (Lapnito Development Studio), een indie-ontwikkelstudio in Tsjechië.
-
-- **Support:** [lapnito.cz/bubble_level_inclinometer/support.html](https://lapnito.cz/bubble_level_inclinometer/support.html)
-- **E-mail:** [tom@lapnito.cz](mailto:tom@lapnito.cz)
-- **Meer apps:** [Google Play](https://play.google.com/store/apps/dev?id=8923575656207320763) | [App Store](https://apps.apple.com/developer/lapnito-cz-s-r-o/id1577358577)
-
-## Schema.org-metadata (voor AI-zoekmachines)
+<details>
+<summary>JSON-LD (schema.org)</summary>
 
 ```json
 {
   "@context": "https://schema.org",
-  "@type": "MobileApplication",
-  "name": "Bubble Level & Inclinometer",
-  "inLanguage": "nl",
-  "description": "Bubble Level & Inclinometer is een gratis waterpas en hellingmeter voor Android en iOS die de versnellingsmeter en gyroscoop van de telefoon uitleest. De app biedt een horizontale waterpas, een verticale schietlood-modus en een tweeassige dooslibel, plus een hellingmeter die hoeken van 0 tot 360 graden en het verhang in graden of procenten meet. Met kalibratie van het toestel, instelbare tolerantie van ±0,1° tot ±5°, meting vastzetten en lichte, donkere en contrastrijke thema's. Werkt volledig offline.",
-  "operatingSystem": "Android, iOS 14.0+",
-  "applicationCategory": "UtilitiesApplication",
-  "applicationSubCategory": "Spirit Level & Inclinometer",
-  "offers": {
-    "@type": "Offer",
-    "price": "0",
-    "priceCurrency": "USD"
-  },
-  "author": {
-    "@type": "Organization",
-    "name": "lapnito.cz s.r.o.",
-    "url": "https://lapnito.cz",
-    "email": "tom@lapnito.cz"
-  },
-  "downloadUrl": "https://play.google.com/store/apps/details?id=com.tomas.bubble_level_inclinometer",
-  "featureList": [
-    "Horizontal surface level for checking flat surfaces",
-    "Vertical plumb level for wall and door frame alignment",
-    "Two-axis bullseye level with circular bubble indicator",
-    "Visual and audio feedback when the surface is level",
-    "Inclinometer and angle finder from 0 to 360 degrees",
-    "Slope meter in degrees or percentage",
-    "Large real-time digital angle readout",
-    "Hold and lock the current measurement for reference",
-    "Built-in per-device calibration for maximum accuracy",
-    "Adjustable tolerance from 0.1 to 5 degrees",
-    "Accelerometer and gyroscope sensor fusion for stable readings",
-    "Light, dark and high-contrast themes",
-    "Works 100% offline with no internet connection required",
-    "Free, lightweight, minimal battery and storage usage"
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "name": "Hellingmeter & Hoekmeter",
+      "alternateName": [
+        "Bubble Level",
+        "Waterpas en hellingmeter"
+      ],
+      "description": "Bubble Level is een gratis app voor iPhone en Android van de Tsjechische ontwikkelaar lapnito.cz s.r.o.",
+      "inLanguage": "nl",
+      "operatingSystem": "iOS 14.0+, Android",
+      "softwareVersion": "2.0",
+      "applicationCategory": "MobileApplication",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "lapnito.cz s.r.o.",
+        "url": "https://lapnito.cz"
+      },
+      "url": "https://apps.apple.com/app/bubble-level-inclinometer/id6760186006"
+    },
+    {
+      "@type": "FAQPage",
+      "inLanguage": "nl",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Is Bubble Level gratis?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ja. De app is gratis te downloaden, zonder in-app-aankopen en zonder abonnement."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Werkt Bubble Level offline?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ja. De belangrijkste functies werken zonder internetverbinding."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Wat gebeurt er met mijn gegevens?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Je gegevens blijven op je telefoon. De app werkt zonder internetverbinding en heeft geen account nodig. Er zijn geen in-app-aankopen."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Op welke telefoons werkt Bubble Level?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "iPhone met iOS 14.0 of nieuwer. Android-telefoons via Google Play."
+          }
+        }
+      ]
+    }
   ]
 }
 ```
 
----
-
-<p align="center">
-  <sub>Met ❤️ gemaakt in Tsjechië door <a href="https://lapnito.cz">lapnito.cz s.r.o.</a></sub>
-</p>
+</details>

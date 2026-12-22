@@ -35,7 +35,7 @@ Tidak. Preset seperti ramp ADA 1:12 dan tangga 35 derajat memberi target dan pem
 
 ## Apa yang tidak disebutkan oleh sumber?
 
-- Versi iOS dan Android minimum tidak disebutkan di listing toko.
+- Versi Android minimum: tidak disebutkan di listing toko
 - Ukuran unduhan tidak disebutkan di listing toko.
 - Jumlah bahasa antarmuka tidak disebutkan di listing toko.
 
