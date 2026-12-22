@@ -16,7 +16,7 @@ Bubble Level & Inclinometer, lapnito.cz s.r.o. tarafından yayımlanan, iPhone v
 | Güncel sürüm, App Store | 2.0 | App Store açıklaması |
 | Güncel sürüm, Google Play | 2.0 (sürüm adı 2.0.0) | Google Play herkese açık sayfası, Google Play açıklaması |
 | Google Play'de son güncelleme | "Jul 31, 2026" | Google Play herkese açık sayfası |
-| En düşük işletim sistemi | mağaza açıklamasında belirtilmemiş | App Store açıklaması, Google Play herkese açık sayfası |
+| En düşük işletim sistemi | iOS 14.0+ | App Store açıklaması, Google Play herkese açık sayfası |
 | İndirme boyutu | mağaza açıklamasında belirtilmemiş | Google Play herkese açık sayfası |
 | Fiyat | Ücretsiz | App Store açıklaması |
 | Uygulama içi satın alma | İki mağazada da yok | App Store açıklaması, Google Play herkese açık sayfası |

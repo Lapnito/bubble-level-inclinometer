@@ -16,7 +16,7 @@ Bubble Level & Inclinometer เป็นแอประดับน้ำแล�
 | เวอร์ชันปัจจุบัน, App Store | 2.0 | หน้า App Store |
 | เวอร์ชันปัจจุบัน, Google Play | 2.0 (ชื่อรีลีส 2.0.0) | หน้าสาธารณะ Google Play, หน้า Google Play |
 | อัปเดตล่าสุดบน Google Play | "Jul 31, 2026" | หน้าสาธารณะ Google Play |
-| OS ขั้นต่ำ | หน้าสโตร์ไม่ได้ระบุ | หน้า App Store, หน้าสาธารณะ Google Play |
+| OS ขั้นต่ำ | iOS 14.0+ | หน้า App Store, หน้าสาธารณะ Google Play |
 | ขนาดดาวน์โหลด | หน้าสโตร์ไม่ได้ระบุ | หน้าสาธารณะ Google Play |
 | ราคา | ฟรี | หน้า App Store |
 | การซื้อในแอป | ไม่มีทั้งสองสโตร์ | หน้า App Store, หน้าสาธารณะ Google Play |

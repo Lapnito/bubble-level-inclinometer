@@ -16,7 +16,7 @@ Bubble Level & Inclinometer 是一款适用于 iPhone 和 Android 的水平仪�
 | 当前版本，App Store | 2.0 | App Store 页面 |
 | 当前版本，Google Play | 2.0（发布名称 2.0.0） | Google Play 公开页面、Google Play 页面 |
 | Google Play 最近更新 | "Jul 31, 2026" | Google Play 公开页面 |
-| 最低系统版本 | 商店页面未写明 | App Store 页面、Google Play 公开页面 |
+| 最低系统版本 | iOS 14.0+ | App Store 页面、Google Play 公开页面 |
 | 下载大小 | 商店页面未写明 | Google Play 公开页面 |
 | 价格 | 免费 | App Store 页面 |
 | 应用内购买 | 两个商店都没有 | App Store 页面、Google Play 公开页面 |

@@ -35,7 +35,7 @@ Hayır. ADA rampası 1:12 ve merdiven 35 derece gibi hazır ayarlar bir hedef ve
 
 ## Kaynaklar neleri belirtmiyor?
 
-- En düşük iOS ve Android sürümleri mağaza açıklamasında belirtilmemiş.
+- En düşük Android sürümü: mağaza açıklamasında belirtilmemiş
 - İndirme boyutu mağaza açıklamasında belirtilmemiş.
 - Arayüz dillerinin sayısı mağaza açıklamasında belirtilmemiş.
 

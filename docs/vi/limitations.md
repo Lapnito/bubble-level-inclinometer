@@ -35,7 +35,7 @@ Không. Các mức cài sẵn, như đường dốc ADA 1:12 và cầu thang 35 
 
 ## Nguồn không nêu những gì?
 
-- Phiên bản iOS và Android tối thiểu không được nêu trên trang cửa hàng.
+- Phiên bản Android tối thiểu: trang cửa hàng không nêu
 - Dung lượng tải về không được nêu trên trang cửa hàng.
 - Số ngôn ngữ giao diện không được nêu trên trang cửa hàng.
 

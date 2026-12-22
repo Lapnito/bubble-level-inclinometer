@@ -12,7 +12,7 @@
 - 版本：2.0，状态 "Ready for Sale"（可供销售）
 - 类别：Utilities（工具）
 - 年龄分级：4+
-- 最低 iOS 版本：商店页面未写明
+- 最低 iOS 版本：iOS 14.0+
 
 ## 安卓手机能下载 Bubble Level & Inclinometer 吗？
 
