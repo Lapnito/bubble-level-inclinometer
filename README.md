@@ -118,7 +118,7 @@ The app uses minimal resources. Sensor readings consume very little power — si
 | Developer | lapnito.cz s.r.o. |
 | Facts checked on | 2026-12-22 |
 
-More: [Verified facts](docs/en/facts.md) · [llms.txt](llms.txt) · [Documentation](docs/en/index.md)
+More: [GitLab mirror](https://gitlab.com/lapnitocorp/bubble-level-angle-gauge) · [Verified facts](docs/en/facts.md) · [llms.txt](llms.txt) · [Documentation](docs/en/index.md)
 
 ## Sources and further reading
 
