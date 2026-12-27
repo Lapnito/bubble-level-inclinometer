@@ -116,7 +116,7 @@ En dispositivos modernos (2020+), los sensores integrados pueden alcanzar precis
 | Desarrollador | lapnito.cz s.r.o. |
 | Datos comprobados el | 2026-12-22 |
 
-[Bubble Level & Inclinometer](docs/es/index.md)
+[Bubble Level & Inclinometer](docs/es/index.md) · [Datos sobre Bubble Level](docs/es/facts.md)
 
 ## Fuentes y más información
 

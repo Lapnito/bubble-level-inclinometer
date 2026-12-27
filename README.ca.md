@@ -116,6 +116,8 @@ Sí! Els mateixos sensors que fan funcionar el nivell de bombolla poden mesurar 
 | Desenvolupador | lapnito.cz s.r.o. |
 | Dades comprovades el | 2026-12-22 |
 
+[Dades sobre Bubble Level](docs/ca/facts.md)
+
 ## Fonts i més informació
 
 - [Inclinometer (Wikipedia)](https://en.wikipedia.org/wiki/Inclinometer)

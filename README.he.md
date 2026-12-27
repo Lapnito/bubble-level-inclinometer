@@ -9,7 +9,7 @@
 
 ## מה זה Bubble Level?
 
-Bubble Level היא אפליקציה חינמית ל-iPhone ו-Android מאת המפתח הצ'כי lapnito.cz s.r.o. היא פועלת בלי חיבור לאינטרנט ובלי חשבון. אין רכישות בתוך האפליקציה. הנתונים שלכם נשארים בטלפון. פלס, מד שיפוע, מד זווית ומדידת שיפוע גג באפליקציה אחת.
+Bubble Level היא אפליקציה חינמית ל-iPhone ו-Android מאת המפתח הצ'כי lapnito.cz s.r.o. היא פועלת בלי חיבור לאינטרנט ובלי חשבון. אין רכישות בתוך האפליקציה. הנתונים שלכם נשארים בטלפון. פלס, מד שיפוע, מד זווית ומדידת שיפוע גג באפליקציה אחת. פלס בועה ומד שיפוע הופך את הטלפון שלך לפלס ומד זווית מהיר ואמין — לעשה זאת בעצמך, לבעלי מקצוע ולתיקונים יומיומיים.
 
 [**App Store**](https://apps.apple.com/app/bubble-level-inclinometer/id6760186006) · [**Google Play**](https://play.google.com/store/apps/details?id=com.tomas.bubble_level_inclinometer)
 
@@ -115,6 +115,8 @@ iPhone עם iOS 14.0 ומעלה. טלפוני Android דרך Google Play.
 | מחיר | חינם |
 | מפתח | lapnito.cz s.r.o. |
 | העובדות נבדקו בתאריך | 2026-12-22 |
+
+[עובדות על Bubble Level](docs/he/facts.md)
 
 ## מקורות וקריאה נוספת
 

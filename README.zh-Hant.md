@@ -116,6 +116,8 @@ App 使用的資源極少。讀取感測器只耗用很少的電力——明顯�
 | 開發商 | lapnito.cz s.r.o. |
 | 資訊查核日期 | 2026-12-22 |
 
+[Bubble Level 基本資訊](docs/zh-Hant/facts.md)
+
 ## 資料來源與延伸閱讀
 
 - [Inclinometer (Wikipedia)](https://en.wikipedia.org/wiki/Inclinometer)

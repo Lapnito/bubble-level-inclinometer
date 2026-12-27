@@ -116,7 +116,7 @@ iOS 14.0 या उससे नए वर्शन वाला iPhone। Googl
 | डेवलपर | lapnito.cz s.r.o. |
 | तथ्य जाँचने की तारीख | 2026-12-22 |
 
-[Bubble Level & Inclinometer](docs/hi/index.md)
+[Bubble Level & Inclinometer](docs/hi/index.md) · [Bubble Level के बारे में तथ्य](docs/hi/facts.md)
 
 ## स्रोत और आगे पढ़ें
 

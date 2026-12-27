@@ -113,6 +113,8 @@ Da! Isti senzorji, ki poganjajo libelo, lahko z visoko natančnostjo merijo tudi
 | Razvijalec | lapnito.cz s.r.o. |
 | Dejstva preverjena dne | 2026-12-22 |
 
+[Dejstva o aplikaciji Bubble Level](docs/sl/facts.md)
+
 ## Viri in dodatno branje
 
 - [Inclinometer (Wikipedia)](https://en.wikipedia.org/wiki/Inclinometer)

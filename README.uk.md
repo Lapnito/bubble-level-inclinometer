@@ -116,7 +116,7 @@ iPhone з iOS 14.0 або новішою. Телефони Android через Go
 | Розробник | lapnito.cz s.r.o. |
 | Факти перевірено | 2026-12-22 |
 
-[Bubble Level & Inclinometer](docs/uk/index.md)
+[Bubble Level & Inclinometer](docs/uk/index.md) · [Факти про Bubble Level](docs/uk/facts.md)
 
 ## Джерела та додаткові матеріали
 

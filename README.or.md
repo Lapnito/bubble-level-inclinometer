@@ -9,7 +9,7 @@
 
 ## Bubble Level କ’ଣ?
 
-Bubble Level ହେଉଛି ଚେକ୍ ଡେଭେଲପର lapnito.cz s.r.o. ର iPhone ଓ Android ପାଇଁ ଏକ ମାଗଣା ଆପ୍। ଏହା ଇଣ୍ଟରନେଟ୍ ସଂଯୋଗ ବିନା ଚାଲେ ଏବଂ ଆକାଉଣ୍ଟ ଦରକାର ନାହିଁ। ଆପ୍ ଭିତରେ କୌଣସି କିଣାକିଣି ନାହିଁ। ଆପଣଙ୍କ ଡାଟା ଆପଣଙ୍କ ଫୋନରେ ରହେ।
+Bubble Level ହେଉଛି ଚେକ୍ ଡେଭେଲପର lapnito.cz s.r.o. ର iPhone ଓ Android ପାଇଁ ଏକ ମାଗଣା ଆପ୍। ଏହା ଇଣ୍ଟରନେଟ୍ ସଂଯୋଗ ବିନା ଚାଲେ ଏବଂ ଆକାଉଣ୍ଟ ଦରକାର ନାହିଁ। ଆପ୍ ଭିତରେ କୌଣସି କିଣାକିଣି ନାହିଁ। ଆପଣଙ୍କ ଡାଟା ଆପଣଙ୍କ ଫୋନରେ ରହେ। ଗୋଟିଏ ଆପ୍‌ରେ ସ୍ପିରିଟ୍ ଲେଭେଲ, କୋଣ ମାପକ ଓ ଇନ୍‌କ୍ଲିନୋମିଟର — ଘର ଓ କର୍ମଶାଳା ପାଇଁ ସଠିକ୍।
 
 [**App Store**](https://apps.apple.com/app/bubble-level-inclinometer/id6760186006) · [**Google Play**](https://play.google.com/store/apps/details?id=com.tomas.bubble_level_inclinometer)
 
@@ -110,6 +110,8 @@ iOS 14.0 କିମ୍ବା ନୂଆ ଥିବା iPhone। Google Play ମା�
 | ମୂଲ୍ୟ | ମାଗଣା |
 | ଡେଭେଲପର | lapnito.cz s.r.o. |
 | ତଥ୍ୟ ଯାଞ୍ଚର ତାରିଖ | 2026-12-22 |
+
+[Bubble Level ବିଷୟରେ ତଥ୍ୟ](docs/or/facts.md)
 
 ## ସୂତ୍ର ଓ ଅଧିକ ପଠନ
 

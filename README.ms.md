@@ -116,6 +116,8 @@ Ya! Penderia yang sama yang menggerakkan aras air boleh mengukur sudut dengan ke
 | Pembangun | lapnito.cz s.r.o. |
 | Fakta disemak pada | 2026-12-22 |
 
+[Fakta tentang Bubble Level](docs/ms/facts.md)
+
 ## Sumber dan bacaan lanjut
 
 - [Inclinometer (Wikipedia)](https://en.wikipedia.org/wiki/Inclinometer)

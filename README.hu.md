@@ -9,7 +9,7 @@
 
 ## Mi az a Bubble Level?
 
-A(z) Bubble Level ingyenes alkalmazás a következőkre: iPhone és Android. Fejlesztője a cseh lapnito.cz s.r.o. Internetkapcsolat és fiók nélkül működik. Nincsenek alkalmazáson belüli vásárlások. Az adatai a telefonján maradnak. Vízmérték, dőlésmérő, szögmérő és tetőhajlásszög mérése egy alkalmazásban.
+A(z) Bubble Level ingyenes alkalmazás a következőkre: iPhone és Android. Fejlesztője a cseh lapnito.cz s.r.o. Internetkapcsolat és fiók nélkül működik. Nincsenek alkalmazáson belüli vásárlások. Az adatai a telefonján maradnak. Vízmérték, dőlésmérő, szögmérő és tetőhajlásszög mérése egy alkalmazásban. A Bubble Level & Lejtésmérő gyors, megbízható vízmértékké és szögmérővé alakítja a telefonodat — barkácsoláshoz, szakmához és gyors javításokhoz.
 
 [**App Store**](https://apps.apple.com/app/bubble-level-inclinometer/id6760186006) · [**Google Play**](https://play.google.com/store/apps/details?id=com.tomas.bubble_level_inclinometer)
 
@@ -115,6 +115,8 @@ Igen! Ugyanazok az érzékelők, amelyek a vízmértéket működtetik, nagy pon
 | Ár | ingyenes |
 | Fejlesztő | lapnito.cz s.r.o. |
 | A tények ellenőrizve | 2026-12-22 |
+
+[Tények: Bubble Level](docs/hu/facts.md)
 
 ## Források és további olvasnivaló
 

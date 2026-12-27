@@ -116,7 +116,7 @@ Sim! Os mesmos sensores que operam o nível podem medir ângulos com alta precis
 | Desenvolvedor | lapnito.cz s.r.o. |
 | Dados verificados em | 2026-12-22 |
 
-[Bubble Level & Inclinometer](docs/pt-BR/index.md)
+[Bubble Level & Inclinometer](docs/pt-BR/index.md) · [Dados sobre Bubble Level](docs/pt-BR/facts.md)
 
 ## Fontes e leitura adicional
 

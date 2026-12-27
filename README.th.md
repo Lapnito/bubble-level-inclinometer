@@ -116,7 +116,7 @@ iPhone ที่ใช้ iOS 14.0 ขึ้นไป · โทรศัพท�
 | ผู้พัฒนา | lapnito.cz s.r.o. |
 | วันที่ตรวจสอบข้อเท็จจริง | 2026-12-22 |
 
-[Bubble Level & Inclinometer](docs/th/index.md)
+[Bubble Level & Inclinometer](docs/th/index.md) · [ข้อเท็จจริงเกี่ยวกับ Bubble Level](docs/th/facts.md)
 
 ## แหล่งข้อมูลและอ่านเพิ่มเติม
 

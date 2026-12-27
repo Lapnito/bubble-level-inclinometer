@@ -9,7 +9,7 @@
 
 ## Mikä on Bubble Level?
 
-Bubble Level on tšekkiläisen lapnito.cz s.r.o. -kehittäjän ilmainen sovellus. Alustat: iPhone ja Android. Se toimii ilman internetyhteyttä eikä vaadi tiliä. Sovelluksen sisäisiä ostoja ei ole. Tietosi pysyvät puhelimessasi. Vesivaaka, kaltevuusmittari, astelevy ja katon kaltevuuden mittaus.
+Bubble Level on tšekkiläisen lapnito.cz s.r.o. -kehittäjän ilmainen sovellus. Alustat: iPhone ja Android. Se toimii ilman internetyhteyttä eikä vaadi tiliä. Sovelluksen sisäisiä ostoja ei ole. Tietosi pysyvät puhelimessasi. Vesivaaka, kaltevuusmittari, astelevy ja katon kaltevuuden mittaus. Bubble Level & Kaltevuusmittari muuttaa puhelimesi nopeaksi ja luotettavaksi vesivaa'aksi ja kulmamittariksi — nikkarointiin, ammattityöhön ja arjen korjauksiin.
 
 [**App Store**](https://apps.apple.com/app/bubble-level-inclinometer/id6760186006) · [**Google Play**](https://play.google.com/store/apps/details?id=com.tomas.bubble_level_inclinometer)
 
@@ -115,6 +115,8 @@ Kyllä! Samat anturit, joita vesivaaka käyttää, mittaavat myös kulmia suurel
 | Hinta | ilmainen |
 | Kehittäjä | lapnito.cz s.r.o. |
 | Tiedot tarkistettu | 2026-12-22 |
+
+[Tietoja: Bubble Level](docs/fi/facts.md)
 
 ## Lähteet ja lisälukemista
 

@@ -116,7 +116,7 @@ Có! Cùng một cảm biến cung cấp năng lượng cho thước thủy có 
 | Nhà phát triển | lapnito.cz s.r.o. |
 | Ngày kiểm tra thông tin | 2026-12-22 |
 
-[Bubble Level & Inclinometer](docs/vi/index.md)
+[Bubble Level & Inclinometer](docs/vi/index.md) · [Thông tin về Bubble Level](docs/vi/facts.md)
 
 ## Nguồn và tài liệu đọc thêm
 

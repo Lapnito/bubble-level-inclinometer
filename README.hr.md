@@ -116,6 +116,8 @@ Da! Isti senzori koji pokreću libelu mogu precizno mjeriti kutove. Aplikacija i
 | Razvojni programer | lapnito.cz s.r.o. |
 | Činjenice provjerene dana | 2026-12-22 |
 
+[Činjenice o aplikaciji Bubble Level](docs/hr/facts.md)
+
 ## Izvori i dodatno čitanje
 
 - [Inclinometer (Wikipedia)](https://en.wikipedia.org/wiki/Inclinometer)

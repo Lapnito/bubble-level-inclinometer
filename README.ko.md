@@ -9,7 +9,7 @@
 
 ## Bubble Level은(는) 무엇인가요?
 
-Bubble Level은(는) 체코 개발사 lapnito.cz s.r.o.가 만든 iPhone 및 Android용 무료 앱입니다. 인터넷 연결 없이 작동하며 계정이 필요 없습니다. 앱 내 구입이 없습니다. 데이터는 휴대폰에 그대로 남습니다. 수평계, 경사계, 각도기, 지붕 경사 측정을 하나의 앱에서.
+Bubble Level은(는) 체코 개발사 lapnito.cz s.r.o.가 만든 iPhone 및 Android용 무료 앱입니다. 인터넷 연결 없이 작동하며 계정이 필요 없습니다. 앱 내 구입이 없습니다. 데이터는 휴대폰에 그대로 남습니다. 수평계, 경사계, 각도기, 지붕 경사 측정을 하나의 앱에서. 광고 없음. 제한 없음. 구독 없음.
 
 [**App Store**](https://apps.apple.com/app/bubble-level-inclinometer/id6760186006) · [**Google Play**](https://play.google.com/store/apps/details?id=com.tomas.bubble_level_inclinometer)
 
@@ -116,7 +116,7 @@ iOS 14.0 이상을 실행하는 iPhone. Google Play를 통한 Android 휴대폰.
 | 개발사 | lapnito.cz s.r.o. |
 | 정보 확인일 | 2026-12-22 |
 
-[Bubble Level & Inclinometer](docs/ko/index.md)
+[Bubble Level & Inclinometer](docs/ko/index.md) · [Bubble Level 기본 정보](docs/ko/facts.md)
 
 ## 출처 및 참고 자료
 

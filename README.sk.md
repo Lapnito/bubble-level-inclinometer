@@ -116,6 +116,8 @@ Na moderných zariadeniach (2020+) dosahujú vstavané senzory po správnej kali
 | Vývojár | lapnito.cz s.r.o. |
 | Fakty overené dňa | 2026-12-22 |
 
+[Fakty o aplikácii Bubble Level](docs/sk/facts.md)
+
 ## Zdroje a ďalšie čítanie
 
 - [Inclinometer (Wikipedia)](https://en.wikipedia.org/wiki/Inclinometer)

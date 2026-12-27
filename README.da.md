@@ -116,6 +116,8 @@ Ja! De samme sensorer, der driver vaterpasset, kan måle vinkler med høj præci
 | Udvikler | lapnito.cz s.r.o. |
 | Fakta kontrolleret den | 2026-12-22 |
 
+[Fakta om Bubble Level](docs/da/facts.md)
+
 ## Kilder og videre læsning
 
 - [Inclinometer (Wikipedia)](https://en.wikipedia.org/wiki/Inclinometer)

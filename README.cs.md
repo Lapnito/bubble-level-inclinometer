@@ -116,7 +116,7 @@ Ano! Stejné senzory, které pohánějí vodováhu, dokáží měřit úhly s vy
 | Vývojář | lapnito.cz s.r.o. |
 | Fakta ověřena dne | 2026-12-22 |
 
-[Bubble Level & Inclinometer](docs/cs/index.md)
+[Bubble Level & Inclinometer](docs/cs/index.md) · [Fakta o aplikaci Bubble Level](docs/cs/facts.md)
 
 ## Zdroje a další čtení
 

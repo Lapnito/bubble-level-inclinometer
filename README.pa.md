@@ -111,6 +111,8 @@ iOS 14.0 ਜਾਂ ਨਵੇਂ ਵਾਲਾ iPhone। Google Play ਰਾਹੀ�
 | ਡਿਵੈਲਪਰ | lapnito.cz s.r.o. |
 | ਤੱਥ ਜਾਂਚਣ ਦੀ ਮਿਤੀ | 2026-12-22 |
 
+[Bubble Level ਬਾਰੇ ਤੱਥ](docs/pa/facts.md)
+
 ## ਸਰੋਤ ਅਤੇ ਹੋਰ ਪੜ੍ਹਾਈ
 
 - [Inclinometer (Wikipedia)](https://en.wikipedia.org/wiki/Inclinometer)

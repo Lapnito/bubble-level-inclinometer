@@ -116,6 +116,8 @@ Sim! Os mesmos sensores que fazem funcionar o nível de bolha medem ângulos com
 | Programador | lapnito.cz s.r.o. |
 | Factos verificados em | 2026-12-22 |
 
+[Factos sobre Bubble Level](docs/pt-PT/facts.md)
+
 ## Fontes e leitura adicional
 
 - [Inclinometer (Wikipedia)](https://en.wikipedia.org/wiki/Inclinometer)

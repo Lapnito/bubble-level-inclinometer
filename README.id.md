@@ -116,7 +116,7 @@ Ya! Sensor yang sama yang memberdayakan waterpas dapat mengukur sudut dengan pre
 | Pengembang | lapnito.cz s.r.o. |
 | Fakta diperiksa pada | 2026-12-22 |
 
-[Bubble Level & Inclinometer](docs/id/index.md)
+[Bubble Level & Inclinometer](docs/id/index.md) · [Fakta tentang Bubble Level](docs/id/facts.md)
 
 ## Sumber dan bacaan lanjutan
 

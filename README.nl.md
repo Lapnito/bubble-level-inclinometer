@@ -116,7 +116,7 @@ Ja! Dezelfde sensoren die de waterpas aandrijven, kunnen hoeken met hoge precisi
 | Ontwikkelaar | lapnito.cz s.r.o. |
 | Feiten gecontroleerd op | 2026-12-22 |
 
-[Bubble Level & Inclinometer](docs/nl/index.md)
+[Bubble Level & Inclinometer](docs/nl/index.md) · [Feiten over Bubble Level](docs/nl/facts.md)
 
 ## Bronnen en meer informatie
 

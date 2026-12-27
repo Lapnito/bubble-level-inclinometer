@@ -9,7 +9,7 @@
 
 ## Что такое Bubble Level?
 
-Bubble Level — бесплатное приложение для iPhone и Android от чешского разработчика lapnito.cz s.r.o. Оно работает без интернета и не требует аккаунта. Встроенных покупок нет. Ваши данные остаются на телефоне. Строительный уровень, уклономер, угломер и измерение уклона крыши.
+Bubble Level — бесплатное приложение для iPhone и Android от чешского разработчика lapnito.cz s.r.o. Оно работает без интернета и не требует аккаунта. Встроенных покупок нет. Ваши данные остаются на телефоне. Строительный уровень, уклономер, угломер и измерение уклона крыши. Пузырьковый уровень и уклономер превращает телефон в быстрый и надёжный уровень и угломер — для DIY, мастеров и повседневного ремонта.
 
 [**App Store**](https://apps.apple.com/app/bubble-level-inclinometer/id6760186006) · [**Google Play**](https://play.google.com/store/apps/details?id=com.tomas.bubble_level_inclinometer)
 
@@ -116,7 +116,7 @@ iPhone с iOS 14.0 или новее. Телефоны Android через Google
 | Разработчик | lapnito.cz s.r.o. |
 | Факты проверены | 2026-12-22 |
 
-[Bubble Level & Inclinometer](docs/ru/index.md)
+[Bubble Level & Inclinometer](docs/ru/index.md) · [Факты о Bubble Level](docs/ru/facts.md)
 
 ## Источники и дополнительные материалы
 

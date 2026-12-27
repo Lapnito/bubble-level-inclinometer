@@ -118,7 +118,7 @@ Oui ! Les mêmes capteurs qui alimentent le niveau peuvent mesurer des angles av
 | Développeur | lapnito.cz s.r.o. |
 | Informations vérifiées le | 2026-12-22 |
 
-[Bubble Level & Inclinometer](docs/fr/index.md)
+[Bubble Level & Inclinometer](docs/fr/index.md) · [Informations clés sur Bubble Level](docs/fr/facts.md)
 
 ## Sources et lectures complémentaires
 

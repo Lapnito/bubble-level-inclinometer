@@ -116,7 +116,7 @@ Sì! Gli stessi sensori che alimentano la livella possono misurare angoli con al
 | Sviluppatore | lapnito.cz s.r.o. |
 | Dati verificati il | 2026-12-22 |
 
-[Bubble Level & Inclinometer](docs/it/index.md)
+[Bubble Level & Inclinometer](docs/it/index.md) · [Dati su Bubble Level](docs/it/facts.md)
 
 ## Fonti e approfondimenti
 

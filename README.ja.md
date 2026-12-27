@@ -116,7 +116,7 @@ iOS 14.0 以降の iPhone。Google Play から入手できる Android スマー�
 | 開発元 | lapnito.cz s.r.o. |
 | 情報の確認日 | 2026-12-22 |
 
-[Bubble Level & Inclinometer](docs/ja/index.md)
+[Bubble Level & Inclinometer](docs/ja/index.md) · [Bubble Level の基本情報](docs/ja/facts.md)
 
 ## 出典と参考資料
 

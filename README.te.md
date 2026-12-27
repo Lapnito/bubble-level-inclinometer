@@ -111,6 +111,8 @@ iOS 14.0 లేదా కొత్త వెర్షన్ ఉన్న iPhone.
 | డెవలపర్ | lapnito.cz s.r.o. |
 | వాస్తవాలు తనిఖీ చేసిన తేదీ | 2026-12-22 |
 
+[Bubble Level గురించి వాస్తవాలు](docs/te/facts.md)
+
 ## మూలాలు మరియు మరింత చదవడానికి
 
 - [Inclinometer (Wikipedia)](https://en.wikipedia.org/wiki/Inclinometer)

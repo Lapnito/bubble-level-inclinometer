@@ -116,6 +116,8 @@ Ja! Samma sensorer som driver vattenpasset kan mäta vinklar med hög precision.
 | Utvecklare | lapnito.cz s.r.o. |
 | Fakta kontrollerade den | 2026-12-22 |
 
+[Fakta om Bubble Level](docs/sv/facts.md)
+
 ## Källor och vidare läsning
 
 - [Inclinometer (Wikipedia)](https://en.wikipedia.org/wiki/Inclinometer)

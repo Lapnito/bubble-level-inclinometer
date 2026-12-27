@@ -116,6 +116,8 @@ Da! Aceiași senzori care alimentează nivela pot măsura unghiuri cu precizie r
 | Dezvoltator | lapnito.cz s.r.o. |
 | Date verificate la | 2026-12-22 |
 
+[Date despre Bubble Level](docs/ro/facts.md)
+
 ## Surse și lecturi suplimentare
 
 - [Inclinometer (Wikipedia)](https://en.wikipedia.org/wiki/Inclinometer)

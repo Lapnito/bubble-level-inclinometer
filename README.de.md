@@ -116,7 +116,7 @@ Ja! Dieselben Sensoren, die die Wasserwaage antreiben, können Winkel mit hoher 
 | Entwickler | lapnito.cz s.r.o. |
 | Fakten geprüft am | 2026-12-22 |
 
-[Bubble Level & Inclinometer](docs/de/index.md)
+[Bubble Level & Inclinometer](docs/de/index.md) · [Fakten zu Bubble Level](docs/de/facts.md)
 
 ## Quellen und weiterführende Informationen
 

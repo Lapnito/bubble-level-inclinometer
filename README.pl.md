@@ -116,7 +116,7 @@ Tak! Te same czujniki, które zasilają poziomicę, mogą mierzyć kąty z wysok
 | Deweloper | lapnito.cz s.r.o. |
 | Fakty sprawdzono dnia | 2026-12-22 |
 
-[Bubble Level & Inclinometer](docs/pl/index.md)
+[Bubble Level & Inclinometer](docs/pl/index.md) · [Fakty o aplikacji Bubble Level](docs/pl/facts.md)
 
 ## Źródła i dalsza lektura
 

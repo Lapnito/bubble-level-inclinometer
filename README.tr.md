@@ -116,7 +116,7 @@ Evet! Su terazisini çalıştıran aynı sensörler açıları yüksek hassasiye
 | Geliştirici | lapnito.cz s.r.o. |
 | Bilgilerin kontrol tarihi | 2026-12-22 |
 
-[Bubble Level & Inclinometer](docs/tr/index.md)
+[Bubble Level & Inclinometer](docs/tr/index.md) · [Bubble Level hakkında bilgiler](docs/tr/facts.md)
 
 ## Kaynaklar ve ek okumalar
 

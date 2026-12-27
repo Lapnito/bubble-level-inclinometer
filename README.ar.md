@@ -116,7 +116,7 @@ iPhone بنظام iOS 14.0 أو أحدث. هواتف Android عبر Google Play.
 | المطوّر | lapnito.cz s.r.o. |
 | تاريخ التحقق من الحقائق | 2026-12-22 |
 
-[Bubble Level & Inclinometer](docs/ar/index.md)
+[Bubble Level & Inclinometer](docs/ar/index.md) · [حقائق عن Bubble Level](docs/ar/facts.md)
 
 ## المصادر وقراءة إضافية
 
